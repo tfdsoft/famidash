@@ -2,6 +2,7 @@
 
 RIFFChunkStart "tlbl"
 .asciiz "Stereo Madness"
+.asciiz "Dry Out"
 .asciiz "Cycles"
 .asciiz "Decode ~ Endgame"
 .asciiz "Death SFX"
@@ -20,6 +21,7 @@ RIFFChunkStart "tlbl"
 
 RIFFChunkStart "taut"
 .asciiz "Original by ForeverBound, covered by Zenith302, UserSniper"
+.asciiz "Original by DJVI, covered by UserSniper"
 .asciiz "Original by DJVI, covered by aquamarine.gay, alexmush"
 .asciiz "Original by Waterflame, covered by Vikrinox"
 .asciiz "UserSniper"
@@ -38,15 +40,17 @@ RIFFChunkStart "taut"
 
 RIFFChunkStart "time"
 .if REGION = 0
-.dword 85550, 85933, 79283, 383
-.dword 50, 3167, 683, 100
-.dword 683, 683, 650, 967
-.dword 633, 950, 1150, 1650
+.dword 85550, 81433, 85933, 79283
+.dword 383, 50, 3167, 683
+.dword 100, 683, 683, 650
+.dword 967, 633, 950, 1150
+.dword 1650
 .else
-.dword 102840, 103280, 95280, 460
-.dword 40, 3020, 700, 120
-.dword 820, 820, 680, 920
-.dword 640, 1140, 1100, 1650
+.dword 102840, 97880, 103280, 95280
+.dword 460, 40, 3020, 700
+.dword 120, 820, 820, 680
+.dword 920, 640, 1140, 1100
+.dword 1650
 .endif
 
 RIFFChunkStart "fade"
@@ -54,3 +58,4 @@ RIFFChunkStart "fade"
 .dword 0, 0, 0, 0
 .dword 0, 0, 0, 0
 .dword 0, 0, 0, 0
+.dword 0

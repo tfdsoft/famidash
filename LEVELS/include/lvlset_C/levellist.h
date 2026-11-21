@@ -2,6 +2,7 @@
 // Exported by export_levels.py
 
 const uint8_t difficulty_list[] = {
+	AUTO,	// autoplayarea
 	AUTO,	// movie
 	EASY,	// groundtoretray
 	EASY,	// madness
@@ -40,6 +41,7 @@ const uint8_t difficulty_list[] = {
 };
 
 const uint8_t stars_list[] = {
+	1,	// autoplayarea
 	1,	// movie
 	2,	// groundtoretray
 	2,	// madness

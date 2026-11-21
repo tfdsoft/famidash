@@ -5,6 +5,7 @@
 .segment "RODATA_2"
 
 _level_list_lo:
+	.byte .lobyte(level_data_autoplayarea)
 	.byte .lobyte(level_data_movie)
 	.byte .lobyte(level_data_groundtoretray)
 	.byte .lobyte(level_data_madness)
@@ -42,6 +43,7 @@ _level_list_lo:
 	.byte .lobyte(level_data_futurefunkfix)
 
 _level_list_hi:
+	.byte .hibyte(level_data_autoplayarea) & $1F | $A0
 	.byte .hibyte(level_data_movie) & $1F | $A0
 	.byte .hibyte(level_data_groundtoretray) & $1F | $A0
 	.byte .hibyte(level_data_madness) & $1F | $A0
@@ -79,6 +81,7 @@ _level_list_hi:
 	.byte .hibyte(level_data_futurefunkfix) & $1F | $A0
 
 _level_list_bank:
+	.byte .lobyte(level_data_autoplayarea >> 13)
 	.byte .lobyte(level_data_movie >> 13)
 	.byte .lobyte(level_data_groundtoretray >> 13)
 	.byte .lobyte(level_data_madness >> 13)
@@ -146,6 +149,7 @@ _level_chunk_list_bank:
 .define HIGH_LEVEL_LENGTHS_ENABLED 0
 
 _level_lengths_lo:
+	.byte .lobyte($000089)		; autoplayarea
 	.byte .lobyte($0000BB)		; movie
 	.byte .lobyte($000066)		; groundtoretray
 	.byte .lobyte($00008B)		; madness
@@ -185,6 +189,7 @@ _level_lengths_lo:
 .if MID_LEVEL_LENGTHS_ENABLED
 
 _level_lengths_md:
+	.byte .hibyte($000089)		; autoplayarea
 	.byte .hibyte($0000BB)		; movie
 	.byte .hibyte($000066)		; groundtoretray
 	.byte .hibyte($00008B)		; madness
@@ -224,6 +229,7 @@ _level_lengths_md:
 .if HIGH_LEVEL_LENGTHS_ENABLED
 
 _level_lengths_hi:
+	.byte .bankbyte($000089)		; autoplayarea
 	.byte .bankbyte($0000BB)		; movie
 	.byte .bankbyte($000066)		; groundtoretray
 	.byte .bankbyte($00008B)		; madness

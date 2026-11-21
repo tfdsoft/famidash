@@ -4,7 +4,7 @@
 
 .segment _BGMTEST_BANK
 
-.repeat 73, I
+.repeat 74, I
 .import .ident(.sprintf("_musicSoundTestString%02X", I))
 .endrepeat
 
@@ -13,6 +13,7 @@
 _xbgmtextsUpper_lo:
 .byte	0
 .byte	<_musicSoundTestString00
+.byte	0
 .byte	0
 .byte	0
 .byte	<_musicSoundTestString01
@@ -47,6 +48,7 @@ _xbgmtextsUpper_lo:
 _xbgmtextsUpper_hi:
 .byte	0
 .byte	>_musicSoundTestString00
+.byte	0
 .byte	0
 .byte	0
 .byte	>_musicSoundTestString01
@@ -111,6 +113,7 @@ _xbgmtextsLower_lo:
 .byte	<_musicSoundTestString2C
 .byte	<_musicSoundTestString2D
 .byte	<_musicSoundTestString2E
+.byte	<_musicSoundTestString2F
 
 _xbgmtextsLower_hi:
 .byte	>_musicSoundTestString0F
@@ -145,73 +148,76 @@ _xbgmtextsLower_hi:
 .byte	>_musicSoundTestString2C
 .byte	>_musicSoundTestString2D
 .byte	>_musicSoundTestString2E
+.byte	>_musicSoundTestString2F
 
 _xbgmtextsOriginalArtist_lo:
-.byte	<_musicSoundTestString2F
 .byte	<_musicSoundTestString30
 .byte	<_musicSoundTestString31
+.byte	<_musicSoundTestString32
 .byte	<_musicSoundTestString32
 .byte	<_musicSoundTestString33
 .byte	<_musicSoundTestString34
 .byte	<_musicSoundTestString35
-.byte	<_musicSoundTestString30
 .byte	<_musicSoundTestString36
+.byte	<_musicSoundTestString31
 .byte	<_musicSoundTestString37
 .byte	<_musicSoundTestString38
-.byte	<_musicSoundTestString38
+.byte	<_musicSoundTestString39
 .byte	<_musicSoundTestString39
 .byte	<_musicSoundTestString3A
 .byte	<_musicSoundTestString3B
-.byte	<_musicSoundTestString38
-.byte	<_musicSoundTestString38
 .byte	<_musicSoundTestString3C
+.byte	<_musicSoundTestString39
+.byte	<_musicSoundTestString39
 .byte	<_musicSoundTestString3D
 .byte	<_musicSoundTestString3E
 .byte	<_musicSoundTestString3F
 .byte	<_musicSoundTestString40
 .byte	<_musicSoundTestString41
-.byte	<_musicSoundTestString34
 .byte	<_musicSoundTestString42
+.byte	<_musicSoundTestString35
 .byte	<_musicSoundTestString43
 .byte	<_musicSoundTestString44
 .byte	<_musicSoundTestString45
 .byte	<_musicSoundTestString46
 .byte	<_musicSoundTestString47
-.byte	<_musicSoundTestString47
 .byte	<_musicSoundTestString48
+.byte	<_musicSoundTestString48
+.byte	<_musicSoundTestString49
 
 _xbgmtextsOriginalArtist_hi:
-.byte	>_musicSoundTestString2F
 .byte	>_musicSoundTestString30
 .byte	>_musicSoundTestString31
+.byte	>_musicSoundTestString32
 .byte	>_musicSoundTestString32
 .byte	>_musicSoundTestString33
 .byte	>_musicSoundTestString34
 .byte	>_musicSoundTestString35
-.byte	>_musicSoundTestString30
 .byte	>_musicSoundTestString36
+.byte	>_musicSoundTestString31
 .byte	>_musicSoundTestString37
 .byte	>_musicSoundTestString38
-.byte	>_musicSoundTestString38
+.byte	>_musicSoundTestString39
 .byte	>_musicSoundTestString39
 .byte	>_musicSoundTestString3A
 .byte	>_musicSoundTestString3B
-.byte	>_musicSoundTestString38
-.byte	>_musicSoundTestString38
 .byte	>_musicSoundTestString3C
+.byte	>_musicSoundTestString39
+.byte	>_musicSoundTestString39
 .byte	>_musicSoundTestString3D
 .byte	>_musicSoundTestString3E
 .byte	>_musicSoundTestString3F
 .byte	>_musicSoundTestString40
 .byte	>_musicSoundTestString41
-.byte	>_musicSoundTestString34
 .byte	>_musicSoundTestString42
+.byte	>_musicSoundTestString35
 .byte	>_musicSoundTestString43
 .byte	>_musicSoundTestString44
 .byte	>_musicSoundTestString45
 .byte	>_musicSoundTestString46
 .byte	>_musicSoundTestString47
-.byte	>_musicSoundTestString47
 .byte	>_musicSoundTestString48
+.byte	>_musicSoundTestString48
+.byte	>_musicSoundTestString49
 
 .endif

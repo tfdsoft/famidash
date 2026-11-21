@@ -24,6 +24,21 @@
 			}
 		},
 		{
+			fmsSongName: "Dry Out",
+			lowerText: "DRY OUT",
+			originalArtistText: "DJVI",
+			vsSystemEnabled: true,
+			nsfData: {
+				trackLabel: "Dry Out",
+				trackAuthor: {
+					original: "DJVI",
+					cover: "UserSniper"
+				},
+				durationNTSC: 81433,
+				durationPAL: 97880
+			}
+		},
+		{
 			fmsSongName: "Cycles",
 			lowerText: "CYCLES",
 			originalArtistText: "DJVI",
