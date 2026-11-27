@@ -23,46 +23,46 @@
 	.include "music_6.s"	; Approx. size: 6266 bytes
 	.align 8192
 .segment "DAT_BANK_C3"
-	.include "music_7.s"	; Approx. size: 5971 bytes
+	.include "music_7.s"	; Approx. size: 7055 bytes
 	.align 8192
 .segment "DAT_BANK_C4"
-	.include "music_8.s"	; Approx. size: 5932 bytes
+	.include "music_8.s"	; Approx. size: 6774 bytes
 	.align 8192
 .segment "DAT_BANK_C5"
-	.include "music_9.s"	; Approx. size: 6654 bytes
+	.include "music_9.s"	; Approx. size: 6482 bytes
 	.align 8192
 .segment "DAT_BANK_C6"
-	.include "music_10.s"	; Approx. size: 6864 bytes
+	.include "music_10.s"	; Approx. size: 6773 bytes
 	.align 8192
 .segment "DAT_BANK_C7"
-	.include "music_11.s"	; Approx. size: 6827 bytes
+	.include "music_11.s"	; Approx. size: 6940 bytes
 	.align 8192
 .segment "DAT_BANK_C8"
-	.include "music_12.s"	; Approx. size: 7140 bytes
+	.include "music_12.s"	; Approx. size: 7161 bytes
 	.align 8192
 .segment "DAT_BANK_C9"
-	.include "music_13.s"	; Approx. size: 6735 bytes
+	.include "music_13.s"	; Approx. size: 6792 bytes
 	.align 8192
 .segment "DAT_BANK_CA"
-	.include "music_14.s"	; Approx. size: 6540 bytes
+	.include "music_14.s"	; Approx. size: 6569 bytes
 	.align 8192
 .segment "DAT_BANK_CB"
-	.include "music_15.s"	; Approx. size: 7231 bytes
+	.include "music_15.s"	; Approx. size: 7150 bytes
 	.align 8192
 .segment "DAT_BANK_CC"
-	.include "music_16.s"	; Approx. size: 7013 bytes
+	.include "music_16.s"	; Approx. size: 6836 bytes
 	.align 8192
 .segment "DAT_BANK_CD"
-	.include "music_17.s"	; Approx. size: 6867 bytes
+	.include "music_17.s"	; Approx. size: 6985 bytes
 	.align 8192
 .segment "DAT_BANK_CE"
-	.include "music_18.s"	; Approx. size: 6867 bytes
+	.include "music_18.s"	; Approx. size: 7089 bytes
 	.align 8192
 .segment "DAT_BANK_CF"
-	.include "music_19.s"	; Approx. size: 6855 bytes
+	.include "music_19.s"	; Approx. size: 6740 bytes
 	.align 8192
 .segment "DAT_BANK_D0"
-	.include "music_20.s"	; Approx. size: 6669 bytes
+	.include "music_20.s"	; Approx. size: 6756 bytes
 	.align 8192
 .segment "DAT_BANK_D1"
 	.include "music_21.s"	; Approx. size: 6812 bytes
@@ -80,7 +80,7 @@
 	.include "music_25.s"	; Approx. size: 6702 bytes
 	.align 8192
 .segment "DAT_BANK_D6"
-	.include "music_26.s"	; Approx. size: 6810 bytes
+	.include "music_26.s"	; Approx. size: 6838 bytes
 	.align 8192
 .segment "DAT_BANK_D7"
 	.include "music_27.s"	; Approx. size: 6999 bytes
@@ -95,67 +95,67 @@
 	.include "music_30.s"	; Approx. size: 6527 bytes
 	.align 8192
 .segment "DAT_BANK_DB"
-	.include "music_31.s"	; Approx. size: 6574 bytes
+	.include "music_31.s"	; Approx. size: 6958 bytes
 	.align 8192
 .segment "DAT_BANK_DC"
-	.include "music_32.s"	; Approx. size: 6648 bytes
+	.include "music_32.s"	; Approx. size: 6769 bytes
 	.align 8192
 .segment "DAT_BANK_DD"
-	.include "music_33.s"	; Approx. size: 6834 bytes
+	.include "music_33.s"	; Approx. size: 6604 bytes
 	.align 8192
 .segment "DAT_BANK_DE"
-	.include "music_34.s"	; Approx. size: 7240 bytes
+	.include "music_34.s"	; Approx. size: 6880 bytes
 	.align 8192
 .segment "DAT_BANK_DF"
-	.include "music_35.s"	; Approx. size: 6827 bytes
+	.include "music_35.s"	; Approx. size: 6745 bytes
 	.align 8192
 .segment "DAT_BANK_E0"
-	.include "music_36.s"	; Approx. size: 6950 bytes
+	.include "music_36.s"	; Approx. size: 6902 bytes
 	.align 8192
 .segment "DAT_BANK_E1"
-	.include "music_37.s"	; Approx. size: 7181 bytes
+	.include "music_37.s"	; Approx. size: 7407 bytes
 	.align 8192
 .segment "DAT_BANK_E2"
-	.include "music_38.s"	; Approx. size: 6751 bytes
+	.include "music_38.s"	; Approx. size: 6650 bytes
 	.align 8192
 .segment "DAT_BANK_E3"
-	.include "music_39.s"	; Approx. size: 7124 bytes
+	.include "music_39.s"	; Approx. size: 7268 bytes
 	.align 8192
 .segment "DAT_BANK_E4"
-	.include "music_40.s"	; Approx. size: 6953 bytes
+	.include "music_40.s"	; Approx. size: 6695 bytes
 	.align 8192
 .segment "DAT_BANK_E5"
-	.include "music_41.s"	; Approx. size: 6173 bytes
+	.include "music_41.s"	; Approx. size: 6847 bytes
 	.align 8192
 .segment "DAT_BANK_E6"
-	.include "music_42.s"	; Approx. size: 6640 bytes
+	.include "music_42.s"	; Approx. size: 6849 bytes
 	.align 8192
 .segment "DAT_BANK_E7"
-	.include "music_43.s"	; Approx. size: 6975 bytes
+	.include "music_43.s"	; Approx. size: 7059 bytes
 	.align 8192
 .segment "DAT_BANK_E8"
-	.include "music_44.s"	; Approx. size: 6942 bytes
+	.include "music_44.s"	; Approx. size: 6809 bytes
 	.align 8192
 .segment "DAT_BANK_E9"
-	.include "music_45.s"	; Approx. size: 7275 bytes
+	.include "music_45.s"	; Approx. size: 7069 bytes
 	.align 8192
 .segment "DAT_BANK_EA"
-	.include "music_46.s"	; Approx. size: 6689 bytes
+	.include "music_46.s"	; Approx. size: 6935 bytes
 	.align 8192
 .segment "DAT_BANK_EB"
-	.include "music_47.s"	; Approx. size: 6285 bytes
+	.include "music_47.s"	; Approx. size: 6995 bytes
 	.align 8192
 .segment "DAT_BANK_EC"
-	.include "music_48.s"	; Approx. size: 6505 bytes
+	.include "music_48.s"	; Approx. size: 6741 bytes
 	.align 8192
 .segment "DAT_BANK_ED"
-	.include "music_49.s"	; Approx. size: 6819 bytes
+	.include "music_49.s"	; Approx. size: 6957 bytes
 	.align 8192
 .segment "DAT_BANK_EE"
-	.include "music_50.s"	; Approx. size: 6337 bytes
+	.include "music_50.s"	; Approx. size: 7109 bytes
 	.align 8192
 .segment "DAT_BANK_EF"
-	.include "music_51.s"	; Approx. size: 6694 bytes
+	.include "music_51.s"	; Approx. size: 628 bytes
 	.align 8192
 
 ; DMC banks

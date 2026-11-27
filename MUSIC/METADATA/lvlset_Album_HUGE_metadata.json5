@@ -319,14 +319,12 @@
 			originalArtist: ["FBound  Lunar", "Crafty Jumper"],
 			coveringArtist: ["Zenith302", "UserSniper", "NerdBoy628"]
 		},
-		*/
 		{
 			fmsSongName: "candyland",
 			lowerText: "CANDYLAND",
 			originalArtist: "Tobu",
 			coveringArtist: "NerdBoy628",
 		},
-		/*
 		{
 			fmsSongName: "Carefree Victory (Remix)",
 			upperText: "CAREFREE",
@@ -515,6 +513,12 @@
 			coveringArtist: "Vikrinox",
 		},
 		{
+			fmsSongName: "First Item",
+			lowerText: "FIRST ITEM",
+			originalArtist: "KABEZ",
+			coveringArtist: "KABEZ",
+		},
+		{
 			fmsSongName: "Flow",
 			lowerText: "FLOW",
 			originalArtist: "Creo",
@@ -692,7 +696,6 @@
 			originalArtist: "Ackatos",
 			coveringArtist: "SeaGlowingPro",
 		},
-		*/
 		{
 			fmsSongName: "Mayhem Re-NES",
 			lowerText: "MAYHEM",
@@ -705,6 +708,7 @@
 			originalArtist: "Toby Fox",
 			coveringArtist: "Crafty Jumper",
 		},		
+		*/
 		{
 			fmsSongName: "Meltdown",
 			lowerText: "MELTDOWN",
@@ -846,13 +850,6 @@
 			lowerText: "RAINING TACOS",
 			originalArtist: ["Parry Gripp","BooneBum"],
 			coveringArtist: "SeaGlowingPro",
-		},
-		{
-			fmsSongName: "Select Payment Type",
-			upperText: "SELECT",
-			lowerText: "PAYMENT TYPE",
-			originalArtist: "Crafty Jumper",
-			coveringArtist: "Crafty Jumper",
 		},
 		{
 			fmsSongName: "Shiawase VIP",
@@ -1048,6 +1045,40 @@
 			coveringArtist: "SeaGlowingPro",
 		},
 		{
+			fmsSongName: "Insert Cash",
+			lowerText: "INSERT CASH",
+			originalArtist: "Crafty Jumper",
+			coveringArtist: "Crafty Jumper",
+		},
+		{
+			fmsSongName: "Select Payment Type",
+			upperText: "SELECT",
+			lowerText: "PAYMENT TYPE",
+			originalArtist: "Crafty Jumper",
+			coveringArtist: "Crafty Jumper",
+		},
+		{
+			fmsSongName: "Use Pin Pad",
+			lowerText: "USE PIN PAD",
+			originalArtist: "Crafty Jumper",
+			coveringArtist: "Crafty Jumper",
+		},
+		{
+			fmsSongName: "Complete Transaction",
+			upperText: "COMPLETE",
+			lowerText: "TRANSACTION",
+			originalArtist: "Crafty Jumper",
+			coveringArtist: "Crafty Jumper",
+		},
+		{
+			fmsSongName: "Thank You for Shopping",
+			upperText: "THANK YOU",
+			lowerText: "FOR SHOPPING",
+			originalArtist: "Crafty Jumper",
+			coveringArtist: "Crafty Jumper",
+		},
+		/*
+		{
 			fmsSongName: "ssendaM oeretS",
 			lowerText: "SSENDAM OERETS",
 			originalArtist: "ForeverBound",
@@ -1065,6 +1096,7 @@
 			originalArtist: "Waterflame",
 			coveringArtist: "SeaGlowingPro",
 		},
+		*/
 	],
 
 	artistTextMappingTable: {
