@@ -69,7 +69,7 @@ TMPDIR ?= $(TMPDIR_PREFIX)
 CFG ?= link.ld
 CFG_OVERSIZE ?= link_oversize.ld
 
-CFLAGS = -flto -Os -fnonreentrant -std=gnu23 -Wall -Wextra
+CFLAGS = -flto -Oz -fnonreentrant -std=gnu23 -Wall -Wextra
 LDFLAGS = -mreserve-zp=92 -T $(CFG)
 
 ifneq ($(findstring build,$(MAKECMDGOALS)),)
