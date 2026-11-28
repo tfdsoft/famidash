@@ -185,6 +185,31 @@
 				},
 			]
 		},
+		{
+            level: "pipes",
+            lowerText: "PIPES",
+            decoType: "DECO1",
+            spikeSet: "A",
+            blockSet: "D",
+            sawSet: "A",
+            difficulty: "NORMAL",
+            stars: 3,
+            songID: "song_dastardly",
+            startingGameMode: 0,
+            startingSpeed: 0,
+            startingBackgroundColor: 0x0C,
+            startingGroundColor: 0x1A,
+            parallaxDisable: true,
+            forcePlatformer: true,
+			objectOffsets: [
+				{
+					coordinates: [
+						[109, 15], [212, 5], [275, 7], [279, 8], [283, 9],
+					],
+					offsetX: +8,
+				},
+			]
+        },
 		{ 
 			level: "short_kings",
 			lowerText: "SHORT KINGS",

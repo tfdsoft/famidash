@@ -11,6 +11,7 @@ _level_list_lo:
 	.byte .lobyte(level_data_madness)
 	.byte .lobyte(level_data_feather)
 	.byte .lobyte(level_data_doubletripletrial)
+	.byte .lobyte(level_data_pipes)
 	.byte .lobyte(level_data_short_kings)
 	.byte .lobyte(level_data_nicktoons)
 	.byte .lobyte(level_data_cosmicdolphin)
@@ -49,6 +50,7 @@ _level_list_hi:
 	.byte .hibyte(level_data_madness) & $1F | $A0
 	.byte .hibyte(level_data_feather) & $1F | $A0
 	.byte .hibyte(level_data_doubletripletrial) & $1F | $A0
+	.byte .hibyte(level_data_pipes) & $1F | $A0
 	.byte .hibyte(level_data_short_kings) & $1F | $A0
 	.byte .hibyte(level_data_nicktoons) & $1F | $A0
 	.byte .hibyte(level_data_cosmicdolphin) & $1F | $A0
@@ -87,6 +89,7 @@ _level_list_bank:
 	.byte .lobyte(level_data_madness >> 13)
 	.byte .lobyte(level_data_feather >> 13)
 	.byte .lobyte(level_data_doubletripletrial >> 13)
+	.byte .lobyte(level_data_pipes >> 13)
 	.byte .lobyte(level_data_short_kings >> 13)
 	.byte .lobyte(level_data_nicktoons >> 13)
 	.byte .lobyte(level_data_cosmicdolphin >> 13)
@@ -155,6 +158,7 @@ _level_lengths_lo:
 	.byte .lobyte($00008B)		; madness
 	.byte .lobyte($000080)		; feather
 	.byte .lobyte($00003C)		; doubletripletrial
+	.byte .lobyte($000043)		; pipes
 	.byte .lobyte($000039)		; short_kings
 	.byte .lobyte($000059)		; nicktoons
 	.byte .lobyte($00008F)		; cosmicdolphin
@@ -195,6 +199,7 @@ _level_lengths_md:
 	.byte .hibyte($00008B)		; madness
 	.byte .hibyte($000080)		; feather
 	.byte .hibyte($00003C)		; doubletripletrial
+	.byte .hibyte($000043)		; pipes
 	.byte .hibyte($000039)		; short_kings
 	.byte .hibyte($000059)		; nicktoons
 	.byte .hibyte($00008F)		; cosmicdolphin
@@ -235,6 +240,7 @@ _level_lengths_hi:
 	.byte .bankbyte($00008B)		; madness
 	.byte .bankbyte($000080)		; feather
 	.byte .bankbyte($00003C)		; doubletripletrial
+	.byte .bankbyte($000043)		; pipes
 	.byte .bankbyte($000039)		; short_kings
 	.byte .bankbyte($000059)		; nicktoons
 	.byte .bankbyte($00008F)		; cosmicdolphin

@@ -158,7 +158,7 @@
 	.align 8192
 
 
-; Data bank 09, total bank size: 8020 bytes
+; Data bank 09, total bank size: 8070 bytes
 	.export level_data_chaozimpact
 	level_data_chaozimpact:
 	; Header
@@ -179,12 +179,12 @@
 	; Level data
 		.incbin "EXPORTS/level/chaozimpact.lz.bin" ; Size: 7245
 
-	sprite_data_movie:	; Size: 761
-		.incbin "EXPORTS/sprite/movie.bin"
+	sprite_data_pipes:	; Size: 811
+		.incbin "EXPORTS/sprite/pipes.bin"
 	.align 8192
 
 
-; Data bank 0A, total bank size: 8182 bytes
+; Data bank 0A, total bank size: 7952 bytes
 	.export level_data_rotd
 	level_data_rotd:
 	; Header
@@ -205,32 +205,12 @@
 	; Level data
 		.incbin "EXPORTS/level/rotd.lz.bin" ; Size: 7177
 
-	sprite_data_trolledfix:	; Size: 726
-		.incbin "EXPORTS/sprite/trolledfix.bin"
-	.export level_data_doubletripletrial
-	level_data_doubletripletrial:
-	; Header
-		.byte <sprite_data_doubletripletrial ;_________________ Sprite data ptr, low byte
-		.byte >(sprite_data_doubletripletrial) & $1F | $A0 ;___ Sprite data ptr, high byte
-		.byte <(sprite_data_doubletripletrial >> 13) ;_________ Sprite data bank
-		.byte song_dastardly ;_________________________________ Song ID
-		.byte (4 << 4) | 0 ;___________________________________ Starting game mode and speed
-		.byte ($B0) ;__________________________________________ Spawn Y Position (high byte)
-		.byte ($CF) ;__________________________________________ Y Scroll Position (low byte)
-		.byte (0 << 0) | (0 << 1) ;____________________________ Force platformer, Disable parallax
-		.byte (1 << 7) | _DECO1 ;______________________________ Max Fall Speed is 7?, Deco type
-		.byte _SPIKESA ;_______________________________________ Spike set
-		.byte _BLOCKSB ;_______________________________________ Block set
-		.byte $00 ;____________________________________________ Starting background color
-		.byte $00 ;____________________________________________ Starting ground color
-		.byte 27 ;_____________________________________________ Level height
-	; Level data
-		.incbin "EXPORTS/level/doubletripletrial.lz.bin" ; Size: 251
-
+	sprite_data_movie:	; Size: 761
+		.incbin "EXPORTS/sprite/movie.bin"
 	.align 8192
 
 
-; Data bank 0B, total bank size: 8134 bytes
+; Data bank 0B, total bank size: 8184 bytes
 	.export level_data_ninecircleseasy
 	level_data_ninecircleseasy:
 	; Header
@@ -251,8 +231,8 @@
 	; Level data
 		.incbin "EXPORTS/level/ninecircleseasy.lz.bin" ; Size: 7077
 
-	sprite_data_doubletripletrial:	; Size: 676
-		.incbin "EXPORTS/sprite/doubletripletrial.bin"
+	sprite_data_trolledfix:	; Size: 726
+		.incbin "EXPORTS/sprite/trolledfix.bin"
 	.export level_data_astronomicalexpedition_3
 	level_data_astronomicalexpedition_3:
 	; Level data
@@ -471,7 +451,7 @@
 	.align 8192
 
 
-; Data bank 12, total bank size: 7896 bytes
+; Data bank 12, total bank size: 8161 bytes
 	.export level_data_dorabaebasic7
 	level_data_dorabaebasic7:
 	; Header
@@ -511,6 +491,26 @@
 		.byte 31 ;________________________________________ Level height
 	; Level data
 		.incbin "EXPORTS/level/autoplayarea.lz.bin" ; Size: 2178
+
+	.export level_data_doubletripletrial
+	level_data_doubletripletrial:
+	; Header
+		.byte <sprite_data_doubletripletrial ;_________________ Sprite data ptr, low byte
+		.byte >(sprite_data_doubletripletrial) & $1F | $A0 ;___ Sprite data ptr, high byte
+		.byte <(sprite_data_doubletripletrial >> 13) ;_________ Sprite data bank
+		.byte song_dastardly ;_________________________________ Song ID
+		.byte (4 << 4) | 0 ;___________________________________ Starting game mode and speed
+		.byte ($B0) ;__________________________________________ Spawn Y Position (high byte)
+		.byte ($CF) ;__________________________________________ Y Scroll Position (low byte)
+		.byte (0 << 0) | (0 << 1) ;____________________________ Force platformer, Disable parallax
+		.byte (1 << 7) | _DECO1 ;______________________________ Max Fall Speed is 7?, Deco type
+		.byte _SPIKESA ;_______________________________________ Spike set
+		.byte _BLOCKSB ;_______________________________________ Block set
+		.byte $00 ;____________________________________________ Starting background color
+		.byte $00 ;____________________________________________ Starting ground color
+		.byte 27 ;_____________________________________________ Level height
+	; Level data
+		.incbin "EXPORTS/level/doubletripletrial.lz.bin" ; Size: 251
 
 	.align 8192
 
@@ -631,7 +631,33 @@
 	.align 8192
 
 
-; Data bank 18, total bank size: 8128 bytes
+; Data bank 18, total bank size: 8115 bytes
+	.export level_data_pipes
+	level_data_pipes:
+	; Header
+		.byte <sprite_data_pipes ;_________________ Sprite data ptr, low byte
+		.byte >(sprite_data_pipes) & $1F | $A0 ;___ Sprite data ptr, high byte
+		.byte <(sprite_data_pipes >> 13) ;_________ Sprite data bank
+		.byte song_dastardly ;_____________________ Song ID
+		.byte (0 << 4) | 0 ;_______________________ Starting game mode and speed
+		.byte ($B0) ;______________________________ Spawn Y Position (high byte)
+		.byte ($CF) ;______________________________ Y Scroll Position (low byte)
+		.byte (1 << 0) | (1 << 1) ;________________ Force platformer, Disable parallax
+		.byte (0 << 7) | _DECO1 ;__________________ Max Fall Speed is 7?, Deco type
+		.byte _SPIKESA ;___________________________ Spike set
+		.byte _BLOCKSD ;___________________________ Block set
+		.byte $0C ;________________________________ Starting background color
+		.byte $1A ;________________________________ Starting ground color
+		.byte 27 ;_________________________________ Level height
+	; Level data
+		.incbin "EXPORTS/level/pipes.lz.bin" ; Size: 5310
+
+	sprite_data_dreamer:	; Size: 2791
+		.incbin "EXPORTS/sprite/dreamer.bin"
+	.align 8192
+
+
+; Data bank 19, total bank size: 8128 bytes
 	.export level_data_carefreevictory_4
 	level_data_carefreevictory_4:
 	; Level data
@@ -642,7 +668,7 @@
 	.align 8192
 
 
-; Data bank 19, total bank size: 8187 bytes
+; Data bank 1A, total bank size: 8187 bytes
 	.export level_data_chromaticexpedition
 	level_data_chromaticexpedition:
 	; Header
@@ -686,7 +712,7 @@
 	.align 8192
 
 
-; Data bank 1A, total bank size: 8189 bytes
+; Data bank 1B, total bank size: 8189 bytes
 	.export level_data_storymadness
 	level_data_storymadness:
 	; Header
@@ -730,7 +756,7 @@
 	.align 8192
 
 
-; Data bank 1B, total bank size: 8147 bytes
+; Data bank 1C, total bank size: 8147 bytes
 	sprite_data_endgame:	; Size: 4396
 		.incbin "EXPORTS/sprite/endgame.bin"
 	.export level_data_illusion
@@ -756,7 +782,7 @@
 	.align 8192
 
 
-; Data bank 1C, total bank size: 8183 bytes
+; Data bank 1D, total bank size: 8183 bytes
 	.export level_data_reincarnation
 	level_data_reincarnation:
 	; Header
@@ -785,7 +811,7 @@
 	.align 8192
 
 
-; Data bank 1D, total bank size: 7998 bytes
+; Data bank 1E, total bank size: 7998 bytes
 	.export level_data_greif
 	level_data_greif:
 	; Header
@@ -811,7 +837,7 @@
 	.align 8192
 
 
-; Data bank 1E, total bank size: 8007 bytes
+; Data bank 1F, total bank size: 8007 bytes
 	.export level_data_outerspace
 	level_data_outerspace:
 	; Header
@@ -837,7 +863,7 @@
 	.align 8192
 
 
-; Data bank 1F, total bank size: 8128 bytes
+; Data bank 20, total bank size: 8128 bytes
 	sprite_data_reincarnation:	; Size: 3956
 		.incbin "EXPORTS/sprite/reincarnation.bin"
 	sprite_data_cosmicdolphin:	; Size: 3646
@@ -847,7 +873,7 @@
 	.align 8192
 
 
-; Data bank 20, total bank size: 8138 bytes
+; Data bank 21, total bank size: 8138 bytes
 	sprite_data_illusion:	; Size: 3641
 		.incbin "EXPORTS/sprite/illusion.bin"
 	sprite_data_dorabaebasic8:	; Size: 3456
@@ -857,7 +883,7 @@
 	.align 8192
 
 
-; Data bank 21, total bank size: 8039 bytes
+; Data bank 22, total bank size: 8039 bytes
 	sprite_data_supercycles:	; Size: 3311
 		.incbin "EXPORTS/sprite/supercycles.bin"
 	.export level_data_groundtoretray
@@ -903,7 +929,7 @@
 	.align 8192
 
 
-; Data bank 22, total bank size: 7928 bytes
+; Data bank 23, total bank size: 7928 bytes
 	sprite_data_outerspace:	; Size: 3191
 		.incbin "EXPORTS/sprite/outerspace.bin"
 	sprite_data_solarcircles:	; Size: 2911
@@ -913,9 +939,7 @@
 	.align 8192
 
 
-; Data bank 23, total bank size: 8188 bytes
-	sprite_data_dreamer:	; Size: 2791
-		.incbin "EXPORTS/sprite/dreamer.bin"
+; Data bank 24, total bank size: 7954 bytes
 	sprite_data_unity:	; Size: 1411
 		.incbin "EXPORTS/sprite/unity.bin"
 	.export level_data_somewhereinaforest_0
@@ -943,16 +967,16 @@
 	; Level data
 		.incbin "EXPORTS/level/trolledfix.lz.bin" ; Size: 1315
 
+	sprite_data_hungrymanadventures:	; Size: 1321
+		.incbin "EXPORTS/sprite/hungrymanadventures.bin"
 	sprite_data_thetripletrial:	; Size: 1301
 		.incbin "EXPORTS/sprite/thetripletrial.bin"
+	sprite_data_dastardly:	; Size: 1236
+		.incbin "EXPORTS/sprite/dastardly.bin"
 	.align 8192
 
 
-; Data bank 24, total bank size: 5009 bytes
-	sprite_data_hungrymanadventures:	; Size: 1321
-		.incbin "EXPORTS/sprite/hungrymanadventures.bin"
-	sprite_data_dastardly:	; Size: 1236
-		.incbin "EXPORTS/sprite/dastardly.bin"
+; Data bank 25, total bank size: 3128 bytes
 	sprite_data_feather:	; Size: 1231
 		.incbin "EXPORTS/sprite/feather.bin"
 	.export level_data_madness
@@ -975,7 +999,9 @@
 	; Level data
 		.incbin "EXPORTS/level/madness.lz.bin" ; Size: 1207
 
+	sprite_data_doubletripletrial:	; Size: 676
+		.incbin "EXPORTS/sprite/doubletripletrial.bin"
 	.align 8192
 
 
-LEVEL_BANK_COUNT = 37
+LEVEL_BANK_COUNT = 38

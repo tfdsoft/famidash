@@ -8,6 +8,7 @@ const uint8_t difficulty_list[] = {
 	EASY,	// madness
 	EASY,	// feather
 	EASY,	// doubletripletrial
+	NORMAL,	// pipes
 	NORMAL,	// short_kings
 	NORMAL,	// nicktoons
 	NORMAL,	// cosmicdolphin
@@ -47,6 +48,7 @@ const uint8_t stars_list[] = {
 	2,	// madness
 	2,	// feather
 	2,	// doubletripletrial
+	3,	// pipes
 	3,	// short_kings
 	3,	// nicktoons
 	3,	// cosmicdolphin
