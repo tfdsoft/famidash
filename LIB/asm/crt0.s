@@ -530,7 +530,7 @@ _GAME_CHR:
     
     .incbin "GRAPHICS/Menus/cursors.chr" ; 2kb (96)
 
-    .if ((_LEVELSET = 'D') || (_LEVELSET = 'E'))
+    .if ((_LEVELSET = 'B') || (_LEVELSET = 'C'))
 		.incbin "GRAPHICS/Menus/C-menus.chr"    ; 4kb (98)
 	.else
 		.incbin "GRAPHICS/Menus/menus.chr"    ; 4kb (98)
