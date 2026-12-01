@@ -4,6 +4,8 @@
 // I wanted to make the code super easy to read, so I split it
 // into dozens of files, each containing segments of code.
 //
+// usersniper, nov 11 2026:
+// 		well this aged poorly
 // ============================================================
 
 #if __HUGE_ROM

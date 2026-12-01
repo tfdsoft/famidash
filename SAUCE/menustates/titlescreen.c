@@ -1096,7 +1096,7 @@ const uint8_t G_Table2[]={
 };
 
 const uint8_t menu_irq_table[] = {
-	180,
+	176,
 	irqtable_hscroll, 0x00,
 
 	irqtable_end // always end with 0xff
