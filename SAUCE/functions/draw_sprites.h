@@ -232,7 +232,7 @@ void draw_sprites(){
 }
 
 void trail_loop() {
-	if (kandoframecnt & 1) {
+	//if (kandoframecnt & 1) {
 		tmp6 = currplayer_vel_x << 1;
 		tmp1 = 1;
 		tmp5 = currplayer_relx - tmp6;
@@ -247,7 +247,7 @@ void trail_loop() {
 			tmp5 = tmp5 - tmp6;
 			tmp1++;
 		} while (tmp1 < 8);
-	} else {
+	/*} else {
 		tmp1 = 7;
 		// the following 2 lines of code are equal to tmp5 -= (tmp6 * 7)
 		tmp5 = currplayer_vel_x << 4;
@@ -263,7 +263,7 @@ void trail_loop() {
 			tmp5 = tmp5 + tmp6;
 			tmp1--;
 		} while (tmp1 > 0);
-	}	
+	}	*/
 }
 
 void put_progress_bar_sprite() {
