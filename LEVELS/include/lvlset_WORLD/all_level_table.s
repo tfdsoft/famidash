@@ -5,200 +5,98 @@
 .segment "RODATA_2"
 
 _level_list_lo:
+	.byte .lobyte(level_data_payload)
+	.byte .lobyte(level_data_beastmode)
+	.byte .lobyte(level_data_machina)
+	.byte .lobyte(level_data_years)
+	.byte .lobyte(level_data_frontlines)
+	.byte .lobyte(level_data_spacepirates)
+	.byte .lobyte(level_data_striker)
+	.byte .lobyte(level_data_embers)
+	.byte .lobyte(level_data_round1)
+	.byte .lobyte(level_data_monsterdanceoff)
 	.byte .lobyte(level_data_xx)
-	.byte .lobyte(level_data_problematic)
-	.byte .lobyte(level_data_sonicblaster)
-	.byte .lobyte(level_data_deathmoon)
-	.byte .lobyte(level_data_motion)
-	.byte .lobyte(level_data_endorphinrush)
-	.byte .lobyte(level_data_everymadness)
-	.byte .lobyte(level_data_trythisgd)
-	.byte .lobyte(level_data_hell)
-	.byte .lobyte(level_data_invisiblelight)
-	.byte .lobyte(level_data_pgclubstep)
-	.byte .lobyte(level_data_deadlyclubstep)
-	.byte .lobyte(level_data_thermodynamix)
-	.byte .lobyte(level_data_ninecircles)
-	.byte .lobyte(level_data_fairydust)
-	.byte .lobyte(level_data_stalemate)
-	.byte .lobyte(level_data_eighto)
-	.byte .lobyte(level_data_hi)
-	.byte .lobyte(level_data_eon)
-	.byte .lobyte(level_data_sonicwave)
-	.byte .lobyte(level_data_bloodbath)
-	.byte .lobyte(level_data_cataclysm)
-	.byte .lobyte(level_data_aftermath)
-	.byte .lobyte(level_data_everyend)
-	.byte .lobyte(level_data_luckydraw)
 
 _level_list_hi:
+	.byte .hibyte(level_data_payload) & $1F | $A0
+	.byte .hibyte(level_data_beastmode) & $1F | $A0
+	.byte .hibyte(level_data_machina) & $1F | $A0
+	.byte .hibyte(level_data_years) & $1F | $A0
+	.byte .hibyte(level_data_frontlines) & $1F | $A0
+	.byte .hibyte(level_data_spacepirates) & $1F | $A0
+	.byte .hibyte(level_data_striker) & $1F | $A0
+	.byte .hibyte(level_data_embers) & $1F | $A0
+	.byte .hibyte(level_data_round1) & $1F | $A0
+	.byte .hibyte(level_data_monsterdanceoff) & $1F | $A0
 	.byte .hibyte(level_data_xx) & $1F | $A0
-	.byte .hibyte(level_data_problematic) & $1F | $A0
-	.byte .hibyte(level_data_sonicblaster) & $1F | $A0
-	.byte .hibyte(level_data_deathmoon) & $1F | $A0
-	.byte .hibyte(level_data_motion) & $1F | $A0
-	.byte .hibyte(level_data_endorphinrush) & $1F | $A0
-	.byte .hibyte(level_data_everymadness) & $1F | $A0
-	.byte .hibyte(level_data_trythisgd) & $1F | $A0
-	.byte .hibyte(level_data_hell) & $1F | $A0
-	.byte .hibyte(level_data_invisiblelight) & $1F | $A0
-	.byte .hibyte(level_data_pgclubstep) & $1F | $A0
-	.byte .hibyte(level_data_deadlyclubstep) & $1F | $A0
-	.byte .hibyte(level_data_thermodynamix) & $1F | $A0
-	.byte .hibyte(level_data_ninecircles) & $1F | $A0
-	.byte .hibyte(level_data_fairydust) & $1F | $A0
-	.byte .hibyte(level_data_stalemate) & $1F | $A0
-	.byte .hibyte(level_data_eighto) & $1F | $A0
-	.byte .hibyte(level_data_hi) & $1F | $A0
-	.byte .hibyte(level_data_eon) & $1F | $A0
-	.byte .hibyte(level_data_sonicwave) & $1F | $A0
-	.byte .hibyte(level_data_bloodbath) & $1F | $A0
-	.byte .hibyte(level_data_cataclysm) & $1F | $A0
-	.byte .hibyte(level_data_aftermath) & $1F | $A0
-	.byte .hibyte(level_data_everyend) & $1F | $A0
-	.byte .hibyte(level_data_luckydraw) & $1F | $A0
 
 _level_list_bank:
+	.byte .lobyte(level_data_payload >> 13)
+	.byte .lobyte(level_data_beastmode >> 13)
+	.byte .lobyte(level_data_machina >> 13)
+	.byte .lobyte(level_data_years >> 13)
+	.byte .lobyte(level_data_frontlines >> 13)
+	.byte .lobyte(level_data_spacepirates >> 13)
+	.byte .lobyte(level_data_striker >> 13)
+	.byte .lobyte(level_data_embers >> 13)
+	.byte .lobyte(level_data_round1 >> 13)
+	.byte .lobyte(level_data_monsterdanceoff >> 13)
 	.byte .lobyte(level_data_xx >> 13)
-	.byte .lobyte(level_data_problematic >> 13)
-	.byte .lobyte(level_data_sonicblaster >> 13)
-	.byte .lobyte(level_data_deathmoon >> 13)
-	.byte .lobyte(level_data_motion >> 13)
-	.byte .lobyte(level_data_endorphinrush >> 13)
-	.byte .lobyte(level_data_everymadness >> 13)
-	.byte .lobyte(level_data_trythisgd >> 13)
-	.byte .lobyte(level_data_hell >> 13)
-	.byte .lobyte(level_data_invisiblelight >> 13)
-	.byte .lobyte(level_data_pgclubstep >> 13)
-	.byte .lobyte(level_data_deadlyclubstep >> 13)
-	.byte .lobyte(level_data_thermodynamix >> 13)
-	.byte .lobyte(level_data_ninecircles >> 13)
-	.byte .lobyte(level_data_fairydust >> 13)
-	.byte .lobyte(level_data_stalemate >> 13)
-	.byte .lobyte(level_data_eighto >> 13)
-	.byte .lobyte(level_data_hi >> 13)
-	.byte .lobyte(level_data_eon >> 13)
-	.byte .lobyte(level_data_sonicwave >> 13)
-	.byte .lobyte(level_data_bloodbath >> 13)
-	.byte .lobyte(level_data_cataclysm >> 13)
-	.byte .lobyte(level_data_aftermath >> 13)
-	.byte .lobyte(level_data_everyend >> 13)
-	.byte .lobyte(level_data_luckydraw >> 13)
 
 _level_chunk_list_lo:
-	.byte .lobyte(level_data_deathmoon_0)
-	.byte .lobyte(level_data_motion_1)
-	.byte .lobyte(level_data_trythisgd_2)
-	.byte .lobyte(level_data_eon_3)
-	.byte .lobyte(level_data_sonicwave_4)
-	.byte .lobyte(level_data_everyend_5)
-	.byte .lobyte(level_data_everyend_6)
+
 
 _level_chunk_list_hi:
-	.byte .hibyte(level_data_deathmoon_0) & $1F | $A0
-	.byte .hibyte(level_data_motion_1) & $1F | $A0
-	.byte .hibyte(level_data_trythisgd_2) & $1F | $A0
-	.byte .hibyte(level_data_eon_3) & $1F | $A0
-	.byte .hibyte(level_data_sonicwave_4) & $1F | $A0
-	.byte .hibyte(level_data_everyend_5) & $1F | $A0
-	.byte .hibyte(level_data_everyend_6) & $1F | $A0
+
 
 _level_chunk_list_bank:
-	.byte .lobyte(level_data_deathmoon_0 >> 13)
-	.byte .lobyte(level_data_motion_1 >> 13)
-	.byte .lobyte(level_data_trythisgd_2 >> 13)
-	.byte .lobyte(level_data_eon_3 >> 13)
-	.byte .lobyte(level_data_sonicwave_4 >> 13)
-	.byte .lobyte(level_data_everyend_5 >> 13)
-	.byte .lobyte(level_data_everyend_6 >> 13)
 
-.define MID_LEVEL_LENGTHS_ENABLED 1
+
+.define MID_LEVEL_LENGTHS_ENABLED 0
 .define HIGH_LEVEL_LENGTHS_ENABLED 0
 
 _level_lengths_lo:
+	.byte .lobyte($000029)		; payload
+	.byte .lobyte($000031)		; beastmode
+	.byte .lobyte($000033)		; machina
+	.byte .lobyte($000033)		; years
+	.byte .lobyte($00002D)		; frontlines
+	.byte .lobyte($000039)		; spacepirates
+	.byte .lobyte($000039)		; striker
+	.byte .lobyte($00002B)		; embers
+	.byte .lobyte($000033)		; round1
+	.byte .lobyte($000037)		; monsterdanceoff
 	.byte .lobyte($000090)		; xx
-	.byte .lobyte($000068)		; problematic
-	.byte .lobyte($0000A5)		; sonicblaster
-	.byte .lobyte($000124)		; deathmoon
-	.byte .lobyte($0000A6)		; motion
-	.byte .lobyte($00008B)		; endorphinrush
-	.byte .lobyte($000090)		; everymadness
-	.byte .lobyte($0000D4)		; trythisgd
-	.byte .lobyte($0000A1)		; hell
-	.byte .lobyte($000097)		; invisiblelight
-	.byte .lobyte($000094)		; pgclubstep
-	.byte .lobyte($000093)		; deadlyclubstep
-	.byte .lobyte($00008D)		; thermodynamix
-	.byte .lobyte($0000BB)		; ninecircles
-	.byte .lobyte($000082)		; fairydust
-	.byte .lobyte($000091)		; stalemate
-	.byte .lobyte($000078)		; eighto
-	.byte .lobyte($00009A)		; hi
-	.byte .lobyte($000286)		; eon
-	.byte .lobyte($0000FB)		; sonicwave
-	.byte .lobyte($0000D4)		; bloodbath
-	.byte .lobyte($00007D)		; cataclysm
-	.byte .lobyte($00007B)		; aftermath
-	.byte .lobyte($0002DC)		; everyend
-	.byte .lobyte($000087)		; luckydraw
 
 .if MID_LEVEL_LENGTHS_ENABLED
 
 _level_lengths_md:
+	.byte .hibyte($000029)		; payload
+	.byte .hibyte($000031)		; beastmode
+	.byte .hibyte($000033)		; machina
+	.byte .hibyte($000033)		; years
+	.byte .hibyte($00002D)		; frontlines
+	.byte .hibyte($000039)		; spacepirates
+	.byte .hibyte($000039)		; striker
+	.byte .hibyte($00002B)		; embers
+	.byte .hibyte($000033)		; round1
+	.byte .hibyte($000037)		; monsterdanceoff
 	.byte .hibyte($000090)		; xx
-	.byte .hibyte($000068)		; problematic
-	.byte .hibyte($0000A5)		; sonicblaster
-	.byte .hibyte($000124)		; deathmoon
-	.byte .hibyte($0000A6)		; motion
-	.byte .hibyte($00008B)		; endorphinrush
-	.byte .hibyte($000090)		; everymadness
-	.byte .hibyte($0000D4)		; trythisgd
-	.byte .hibyte($0000A1)		; hell
-	.byte .hibyte($000097)		; invisiblelight
-	.byte .hibyte($000094)		; pgclubstep
-	.byte .hibyte($000093)		; deadlyclubstep
-	.byte .hibyte($00008D)		; thermodynamix
-	.byte .hibyte($0000BB)		; ninecircles
-	.byte .hibyte($000082)		; fairydust
-	.byte .hibyte($000091)		; stalemate
-	.byte .hibyte($000078)		; eighto
-	.byte .hibyte($00009A)		; hi
-	.byte .hibyte($000286)		; eon
-	.byte .hibyte($0000FB)		; sonicwave
-	.byte .hibyte($0000D4)		; bloodbath
-	.byte .hibyte($00007D)		; cataclysm
-	.byte .hibyte($00007B)		; aftermath
-	.byte .hibyte($0002DC)		; everyend
-	.byte .hibyte($000087)		; luckydraw
 
 .if HIGH_LEVEL_LENGTHS_ENABLED
 
 _level_lengths_hi:
+	.byte .bankbyte($000029)		; payload
+	.byte .bankbyte($000031)		; beastmode
+	.byte .bankbyte($000033)		; machina
+	.byte .bankbyte($000033)		; years
+	.byte .bankbyte($00002D)		; frontlines
+	.byte .bankbyte($000039)		; spacepirates
+	.byte .bankbyte($000039)		; striker
+	.byte .bankbyte($00002B)		; embers
+	.byte .bankbyte($000033)		; round1
+	.byte .bankbyte($000037)		; monsterdanceoff
 	.byte .bankbyte($000090)		; xx
-	.byte .bankbyte($000068)		; problematic
-	.byte .bankbyte($0000A5)		; sonicblaster
-	.byte .bankbyte($000124)		; deathmoon
-	.byte .bankbyte($0000A6)		; motion
-	.byte .bankbyte($00008B)		; endorphinrush
-	.byte .bankbyte($000090)		; everymadness
-	.byte .bankbyte($0000D4)		; trythisgd
-	.byte .bankbyte($0000A1)		; hell
-	.byte .bankbyte($000097)		; invisiblelight
-	.byte .bankbyte($000094)		; pgclubstep
-	.byte .bankbyte($000093)		; deadlyclubstep
-	.byte .bankbyte($00008D)		; thermodynamix
-	.byte .bankbyte($0000BB)		; ninecircles
-	.byte .bankbyte($000082)		; fairydust
-	.byte .bankbyte($000091)		; stalemate
-	.byte .bankbyte($000078)		; eighto
-	.byte .bankbyte($00009A)		; hi
-	.byte .bankbyte($000286)		; eon
-	.byte .bankbyte($0000FB)		; sonicwave
-	.byte .bankbyte($0000D4)		; bloodbath
-	.byte .bankbyte($00007D)		; cataclysm
-	.byte .bankbyte($00007B)		; aftermath
-	.byte .bankbyte($0002DC)		; everyend
-	.byte .bankbyte($000087)		; luckydraw
 
 .endif
 .endif

@@ -4,7 +4,7 @@
 
 .segment _BGMTEST_BANK
 
-.repeat 51, I
+.repeat 23, I
 .import .ident(.sprintf("_musicSoundTestString%02X", I))
 .endrepeat
 
@@ -14,61 +14,38 @@ _xbgmtextsUpper_lo:
 .byte	0
 .byte	0
 .byte	0
+.byte	0
+.byte	0
+.byte	0
+.byte	0
+.byte	0
+.byte	0
+.byte	0
 .byte	<_musicSoundTestString00
 .byte	0
 .byte	<_musicSoundTestString01
-.byte	<_musicSoundTestString01
-.byte	<_musicSoundTestString01
-.byte	0
-.byte	0
-.byte	0
-.byte	0
-.byte	0
-.byte	0
-.byte	0
-.byte	0
-.byte	0
-.byte	<_musicSoundTestString02
-.byte	0
-.byte	<_musicSoundTestString03
-.byte	0
-.byte	0
-.byte	<_musicSoundTestString04
-.byte	0
-.byte	0
-.byte	0
 .byte	0
 
 _xbgmtextsUpper_hi:
 .byte	0
 .byte	0
 .byte	0
+.byte	0
+.byte	0
+.byte	0
+.byte	0
+.byte	0
+.byte	0
+.byte	0
 .byte	>_musicSoundTestString00
 .byte	0
 .byte	>_musicSoundTestString01
-.byte	>_musicSoundTestString01
-.byte	>_musicSoundTestString01
-.byte	0
-.byte	0
-.byte	0
-.byte	0
-.byte	0
-.byte	0
-.byte	0
-.byte	0
-.byte	0
-.byte	>_musicSoundTestString02
-.byte	0
-.byte	>_musicSoundTestString03
-.byte	0
-.byte	0
-.byte	>_musicSoundTestString04
-.byte	0
-.byte	0
-.byte	0
 .byte	0
 
 _xbgmtextsLower_lo:
+.byte	<_musicSoundTestString02
+.byte	<_musicSoundTestString03
+.byte	<_musicSoundTestString04
 .byte	<_musicSoundTestString05
 .byte	<_musicSoundTestString06
 .byte	<_musicSoundTestString07
@@ -80,24 +57,11 @@ _xbgmtextsLower_lo:
 .byte	<_musicSoundTestString0D
 .byte	<_musicSoundTestString0E
 .byte	<_musicSoundTestString0F
-.byte	<_musicSoundTestString10
-.byte	<_musicSoundTestString11
-.byte	<_musicSoundTestString12
-.byte	<_musicSoundTestString13
-.byte	<_musicSoundTestString14
-.byte	<_musicSoundTestString15
-.byte	<_musicSoundTestString16
-.byte	<_musicSoundTestString17
-.byte	<_musicSoundTestString18
-.byte	<_musicSoundTestString19
-.byte	<_musicSoundTestString1A
-.byte	<_musicSoundTestString1B
-.byte	<_musicSoundTestString1C
-.byte	<_musicSoundTestString1D
-.byte	<_musicSoundTestString1E
-.byte	<_musicSoundTestString1F
 
 _xbgmtextsLower_hi:
+.byte	>_musicSoundTestString02
+.byte	>_musicSoundTestString03
+.byte	>_musicSoundTestString04
 .byte	>_musicSoundTestString05
 .byte	>_musicSoundTestString06
 .byte	>_musicSoundTestString07
@@ -109,79 +73,37 @@ _xbgmtextsLower_hi:
 .byte	>_musicSoundTestString0D
 .byte	>_musicSoundTestString0E
 .byte	>_musicSoundTestString0F
+
+_xbgmtextsOriginalArtist_lo:
+.byte	<_musicSoundTestString10
+.byte	<_musicSoundTestString11
+.byte	<_musicSoundTestString11
+.byte	<_musicSoundTestString11
+.byte	<_musicSoundTestString11
+.byte	<_musicSoundTestString11
+.byte	<_musicSoundTestString12
+.byte	<_musicSoundTestString12
+.byte	<_musicSoundTestString11
+.byte	<_musicSoundTestString11
+.byte	<_musicSoundTestString13
+.byte	<_musicSoundTestString14
+.byte	<_musicSoundTestString15
+.byte	<_musicSoundTestString16
+
+_xbgmtextsOriginalArtist_hi:
 .byte	>_musicSoundTestString10
 .byte	>_musicSoundTestString11
+.byte	>_musicSoundTestString11
+.byte	>_musicSoundTestString11
+.byte	>_musicSoundTestString11
+.byte	>_musicSoundTestString11
 .byte	>_musicSoundTestString12
+.byte	>_musicSoundTestString12
+.byte	>_musicSoundTestString11
+.byte	>_musicSoundTestString11
 .byte	>_musicSoundTestString13
 .byte	>_musicSoundTestString14
 .byte	>_musicSoundTestString15
 .byte	>_musicSoundTestString16
-.byte	>_musicSoundTestString17
-.byte	>_musicSoundTestString18
-.byte	>_musicSoundTestString19
-.byte	>_musicSoundTestString1A
-.byte	>_musicSoundTestString1B
-.byte	>_musicSoundTestString1C
-.byte	>_musicSoundTestString1D
-.byte	>_musicSoundTestString1E
-.byte	>_musicSoundTestString1F
-
-_xbgmtextsOriginalArtist_lo:
-.byte	<_musicSoundTestString20
-.byte	<_musicSoundTestString21
-.byte	<_musicSoundTestString22
-.byte	<_musicSoundTestString23
-.byte	<_musicSoundTestString24
-.byte	<_musicSoundTestString25
-.byte	<_musicSoundTestString25
-.byte	<_musicSoundTestString25
-.byte	<_musicSoundTestString26
-.byte	<_musicSoundTestString27
-.byte	<_musicSoundTestString28
-.byte	<_musicSoundTestString29
-.byte	<_musicSoundTestString25
-.byte	<_musicSoundTestString25
-.byte	<_musicSoundTestString2A
-.byte	<_musicSoundTestString26
-.byte	<_musicSoundTestString2B
-.byte	<_musicSoundTestString2C
-.byte	<_musicSoundTestString26
-.byte	<_musicSoundTestString2D
-.byte	<_musicSoundTestString26
-.byte	<_musicSoundTestString2E
-.byte	<_musicSoundTestString2F
-.byte	<_musicSoundTestString30
-.byte	<_musicSoundTestString31
-.byte	<_musicSoundTestString21
-.byte	<_musicSoundTestString32
-
-_xbgmtextsOriginalArtist_hi:
-.byte	>_musicSoundTestString20
-.byte	>_musicSoundTestString21
-.byte	>_musicSoundTestString22
-.byte	>_musicSoundTestString23
-.byte	>_musicSoundTestString24
-.byte	>_musicSoundTestString25
-.byte	>_musicSoundTestString25
-.byte	>_musicSoundTestString25
-.byte	>_musicSoundTestString26
-.byte	>_musicSoundTestString27
-.byte	>_musicSoundTestString28
-.byte	>_musicSoundTestString29
-.byte	>_musicSoundTestString25
-.byte	>_musicSoundTestString25
-.byte	>_musicSoundTestString2A
-.byte	>_musicSoundTestString26
-.byte	>_musicSoundTestString2B
-.byte	>_musicSoundTestString2C
-.byte	>_musicSoundTestString26
-.byte	>_musicSoundTestString2D
-.byte	>_musicSoundTestString26
-.byte	>_musicSoundTestString2E
-.byte	>_musicSoundTestString2F
-.byte	>_musicSoundTestString30
-.byte	>_musicSoundTestString31
-.byte	>_musicSoundTestString21
-.byte	>_musicSoundTestString32
 
 .endif

@@ -3,31 +3,17 @@
 
 #define LEVELSET 'D'
 
-#define OFFICIAL_LEVEL_COUNT 0
-#define COMMUNITY_LEVEL_COUNT 25
+#define OFFICIAL_LEVEL_COUNT 10
+#define COMMUNITY_LEVEL_COUNT 1
 
-#define level_xx 0
-#define level_problematic 1
-#define level_sonicblaster 2
-#define level_deathmoon 3
-#define level_motion 4
-#define level_endorphinrush 5
-#define level_everymadness 6
-#define level_trythisgd 7
-#define level_hell 8
-#define level_invisiblelight 9
-#define level_pgclubstep 10
-#define level_deadlyclubstep 11
-#define level_thermodynamix 12
-#define level_ninecircles 13
-#define level_fairydust 14
-#define level_stalemate 15
-#define level_eighto 16
-#define level_hi 17
-#define level_eon 18
-#define level_sonicwave 19
-#define level_bloodbath 20
-#define level_cataclysm 21
-#define level_aftermath 22
-#define level_everyend 23
-#define level_luckydraw 24
+#define level_payload 0
+#define level_beastmode 1
+#define level_machina 2
+#define level_years 3
+#define level_frontlines 4
+#define level_spacepirates 5
+#define level_striker 6
+#define level_embers 7
+#define level_round1 8
+#define level_monsterdanceoff 9
+#define level_xx 10

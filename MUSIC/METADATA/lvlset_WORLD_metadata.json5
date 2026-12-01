@@ -9,9 +9,55 @@
 			
 		},
 		{
-			fmsSongName: "Clubstep",
-			lowerText: "CLUBSTEP",
-			originalArtistText: "DJ NATE",
+			fmsSongName: "Payload",
+			lowerText: "PAYLOAD",
+			originalArtistText: "DEX ARSON",
+		},
+		{
+			fmsSongName: "Beast Mode",
+			lowerText: "BEAST MODE",
+			originalArtistText: "DEX ARSON",
+		},
+		{
+			fmsSongName: "Machina",
+			lowerText: "MACHINA",
+			originalArtistText: "DEX ARSON",
+		},
+		{
+			fmsSongName: "Years",
+			lowerText: "YEARS",
+			originalArtistText: "DEX ARSON",
+		},
+		{
+			fmsSongName: "Frontlines",
+			lowerText: "FRONTLINES",
+			originalArtistText: "DEX ARSON",
+		},
+		{
+			fmsSongName: "Space Pirates",
+			lowerText: "SPACE PIRATES",
+			originalArtistText: "WATERFLAME",
+		},
+		{
+			fmsSongName: "Striker",
+			lowerText: "STRIKER",
+			originalArtistText: "WATERFLAME",
+		},
+		{
+			fmsSongName: "Embers",
+			lowerText: "EMBERS",
+			originalArtistText: "DEX ARSON",
+		},
+		{
+			fmsSongName: "Round 1",
+			lowerText: "ROUND 1",
+			originalArtistText: "DEX ARSON",
+		},
+		{
+			fmsSongName: "Monster Dance Off",
+			upperText: "MONSTER",
+			lowerText: "DANCE OFF",
+			originalArtistText: "F777",
 		},
 		{
 			fmsSongName: "Practice",
@@ -35,125 +81,9 @@
 			originalArtistText: "KEVIN MACLEOD",	
 		},
 		{
-			fmsSongName: "Hell",
-			lowerText: "ACCELERATE",
-			originalArtistText: "ACID NOTATION",
-		},
-		{
-			fmsSongName: "atthespeedoflight",
-			upperText: "AT THE SPEED",
-			lowerText: "OF LIGHT PT 1",
-			originalArtistText: "DIMRAIN47",
-		},
-		{
-			fmsSongName: "atthespeedoflight2",
-			upperText: "AT THE SPEED",
-			lowerText: "OF LIGHT PT 2",
-			originalArtistText: "DIMRAIN47",
-		},
-		{
-			fmsSongName: "atthespeedoflight3",
-			upperText: "AT THE SPEED",
-			lowerText: "OF LIGHT PT 3",
-			originalArtistText: "DIMRAIN47",
-		},
-		{
-			fmsSongName: "Blacklight",
-			lowerText: "BLACKLIGHT",
-			originalArtistText: "RUKKUS",
-		},
-		{
-			fmsSongName: "Death Moon",
-			lowerText: "DEATH MOON",
-			originalArtistText: "SOUNDHOLICK",
-		},
-		{
-			fmsSongName: "eighto",
-			lowerText: "EIGHTO",
-			originalArtistText: "JOMEKKA",
-		},
-		{
-			fmsSongName: "endorphins",
-			lowerText: "ENDORPHINS",
-			originalArtistText: "DUOCORE",
-		},
-		{
-			fmsSongName: "Every End PT1",
-			lowerText: "EVERY END PT1",
-			originalArtistText: "DIMRAIN47",
-		},
-		{
-			fmsSongName: "Every End PT2",
-			lowerText: "EVERY END PT2",
-			originalArtistText: "DIMRAIN47",
-		},
-		{
-			fmsSongName: "Every Madness",
-			lowerText: "EVERY MADNESS",
-			originalArtistText: "CLOUD54",
-		},
-		{
-			fmsSongName: "Fairydust",
-			lowerText: "FAIRYDUST",
-			originalArtistText: "RUKKUS",
-		},
-		{
 			fmsSongName: "holography",
 			lowerText: "HOLOGRAPHY",
 			originalArtistText: "GARLAGAN",
-		},
-		{
-			fmsSongName: "Miami Hotline Vol. 3",
-			upperText: "MIAMI HOTLINE",
-			lowerText: "VOL 3",
-			originalArtistText: "DEMONICITY",
-		},
-		{
-			fmsSongName: "Nine Circles",
-			lowerText: "NINE CIRCLES",
-			originalArtistText: "RUKKUS",
-		},
-		{
-			fmsSongName: "crackdown",
-			upperText: "OKIBA",
-			lowerText: "CRACKDOWN",
-			originalArtistText: "BOSSFIGHT",
-		},
-		{
-			fmsSongName: "Problematic",
-			lowerText: "PROBLEMATIC",
-			originalArtistText: "RUKKUS",
-		},
-		{
-			fmsSongName: "Pursuit",
-			lowerText: "PURSUIT",
-			originalArtistText: "BOOM KITTY",		
-		},
-		{
-			fmsSongName: "Sonic blaster",
-			upperText: "SONIC",
-			lowerText: "BLASTER",
-			originalArtistText: "F777",
-		},
-		{
-			fmsSongName: "Stalemate",
-			lowerText: "STALEMATE",
-			originalArtistText: "KAYOSZX",
-		},
-		{
-			fmsSongName: "EON",
-			lowerText: "THE ANGEL",
-			originalArtistText: "CACOLA",
-		},
-		{
-			fmsSongName: "Thermodynamix",
-			lowerText: "THERMODYNAMIX",
-			originalArtistText: "DJ NATE",
-		},	
-		{
-			fmsSongName: "Try This",
-			lowerText: "TRY THIS",
-			originalArtistText: "PEGBOARD NERDS",
 		},
 	],
 	SFX: [

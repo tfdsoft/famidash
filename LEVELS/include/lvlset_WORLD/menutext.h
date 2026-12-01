@@ -1,36 +1,18 @@
 
 // Exported by export_levels.py
 
-const char levelText00[ 5] = "SONIC";
-const char levelText01[ 9] = "ENDORPHIN";
-const char levelText02[ 5] = "EVERY";
-const char levelText03[ 9] = "INVISIBLE";
-const char levelText04[ 6] = "DEADLY";
-const char levelText05[ 1] = "X";
-const char levelText06[11] = "PROBLEMATIC";
-const char levelText07[ 7] = "BLASTER";
-const char levelText08[10] = "DEATH MOON";
-const char levelText09[ 6] = "MOTION";
-const char levelText0A[ 4] = "RUSH";
-const char levelText0B[ 7] = "MADNESS";
-const char levelText0C[11] = "TRY THIS GD";
-const char levelText0D[ 4] = "HELL";
-const char levelText0E[ 5] = "LIGHT";
-const char levelText0F[11] = "PG CLUBSTEP";
-const char levelText10[ 8] = "CLUBSTEP";
-const char levelText11[13] = "THERMODYNAMIX";
-const char levelText12[12] = "NINE CIRCLES";
-const char levelText13[ 9] = "FAIRYDUST";
-const char levelText14[ 9] = "STALEMATE";
-const char levelText15[ 2] = "8O";
-const char levelText16[ 2] = "HI";
-const char levelText17[ 3] = "EON";
-const char levelText18[10] = "SONIC WAVE";
-const char levelText19[ 9] = "BLOODBATH";
-const char levelText1A[ 9] = "CATACLYSM";
-const char levelText1B[ 9] = "AFTERMATH";
-const char levelText1C[ 9] = "EVERY END";
-const char levelText1D[10] = "LUCKY DRAW";
+const char levelText00[ 7] = "MONSTER";
+const char levelText01[ 7] = "PAYLOAD";
+const char levelText02[10] = "BEAST MODE";
+const char levelText03[ 7] = "MACHINA";
+const char levelText04[ 5] = "YEARS";
+const char levelText05[10] = "FRONTLINES";
+const char levelText06[13] = "SPACE PIRATES";
+const char levelText07[ 7] = "STRIKER";
+const char levelText08[ 6] = "EMBERS";
+const char levelText09[ 7] = "ROUND 1";
+const char levelText0A[ 9] = "DANCE OFF";
+const char levelText0B[ 1] = "X";
 
 
 extern const uint8_t levelTextsUpper_lo[];
@@ -42,32 +24,22 @@ extern const uint8_t levelTextsLower_hi[];
 const uint8_t levelTextsUpperSize[] = {
 	0,
 	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
 	sizeof(levelText00),
-	0,
-	0,
-	sizeof(levelText01),
-	sizeof(levelText02),
-	0,
-	0,
-	sizeof(levelText03),
-	0,
-	sizeof(levelText04),
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
 	0,
 };
 
 const uint8_t levelTextsLowerSize[] = {
+	sizeof(levelText01),
+	sizeof(levelText02),
+	sizeof(levelText03),
+	sizeof(levelText04),
 	sizeof(levelText05),
 	sizeof(levelText06),
 	sizeof(levelText07),
@@ -75,22 +47,4 @@ const uint8_t levelTextsLowerSize[] = {
 	sizeof(levelText09),
 	sizeof(levelText0A),
 	sizeof(levelText0B),
-	sizeof(levelText0C),
-	sizeof(levelText0D),
-	sizeof(levelText0E),
-	sizeof(levelText0F),
-	sizeof(levelText10),
-	sizeof(levelText11),
-	sizeof(levelText12),
-	sizeof(levelText13),
-	sizeof(levelText14),
-	sizeof(levelText15),
-	sizeof(levelText16),
-	sizeof(levelText17),
-	sizeof(levelText18),
-	sizeof(levelText19),
-	sizeof(levelText1A),
-	sizeof(levelText1B),
-	sizeof(levelText1C),
-	sizeof(levelText1D),
 };
