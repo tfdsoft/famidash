@@ -660,7 +660,7 @@ _level_lengths_lo:
 	.byte .lobyte($0000BF)		; deadlocked
 	.byte .lobyte($000093)		; fingerdash
 	.byte .lobyte($0000B3)		; dash
-	.byte .lobyte($000041)		; explorers
+	.byte .lobyte($000050)		; explorers
 	.byte .lobyte($00002F)		; thetower
 	.byte .lobyte($00001B)		; thesewers
 	.byte .lobyte($000027)		; thecellar
@@ -837,7 +837,7 @@ _level_lengths_md:
 	.byte .hibyte($0000BF)		; deadlocked
 	.byte .hibyte($000093)		; fingerdash
 	.byte .hibyte($0000B3)		; dash
-	.byte .hibyte($000041)		; explorers
+	.byte .hibyte($000050)		; explorers
 	.byte .hibyte($00002F)		; thetower
 	.byte .hibyte($00001B)		; thesewers
 	.byte .hibyte($000027)		; thecellar
@@ -1014,7 +1014,7 @@ _level_lengths_hi:
 	.byte .bankbyte($0000BF)		; deadlocked
 	.byte .bankbyte($000093)		; fingerdash
 	.byte .bankbyte($0000B3)		; dash
-	.byte .bankbyte($000041)		; explorers
+	.byte .bankbyte($000050)		; explorers
 	.byte .bankbyte($00002F)		; thetower
 	.byte .bankbyte($00001B)		; thesewers
 	.byte .bankbyte($000027)		; thecellar

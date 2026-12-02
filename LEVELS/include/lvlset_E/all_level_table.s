@@ -142,7 +142,7 @@ _level_lengths_lo:
 	.byte .lobyte($00009F)		; goldenhaze
 	.byte .lobyte($000077)		; gameover
 	.byte .lobyte($000097)		; demonpyrophoric
-	.byte .lobyte($000041)		; explorers
+	.byte .lobyte($000050)		; explorers
 	.byte .lobyte($0000A1)		; toeiiv2
 	.byte .lobyte($0000A8)		; demoncryogenic
 	.byte .lobyte($0000C1)		; azuronxolax
@@ -176,7 +176,7 @@ _level_lengths_md:
 	.byte .hibyte($00009F)		; goldenhaze
 	.byte .hibyte($000077)		; gameover
 	.byte .hibyte($000097)		; demonpyrophoric
-	.byte .hibyte($000041)		; explorers
+	.byte .hibyte($000050)		; explorers
 	.byte .hibyte($0000A1)		; toeiiv2
 	.byte .hibyte($0000A8)		; demoncryogenic
 	.byte .hibyte($0000C1)		; azuronxolax
@@ -210,7 +210,7 @@ _level_lengths_hi:
 	.byte .bankbyte($00009F)		; goldenhaze
 	.byte .bankbyte($000077)		; gameover
 	.byte .bankbyte($000097)		; demonpyrophoric
-	.byte .bankbyte($000041)		; explorers
+	.byte .bankbyte($000050)		; explorers
 	.byte .bankbyte($0000A1)		; toeiiv2
 	.byte .bankbyte($0000A8)		; demoncryogenic
 	.byte .bankbyte($0000C1)		; azuronxolax

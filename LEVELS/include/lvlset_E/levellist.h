@@ -10,7 +10,7 @@ const uint8_t difficulty_list[] = {
 	MEDIUMDEMON,	// goldenhaze
 	MEDIUMDEMON,	// gameover
 	MEDIUMDEMON,	// demonpyrophoric
-	HARDDEMON,	// explorers
+	DEMON,	// explorers
 	HARDDEMON,	// toeiiv2
 	HARDDEMON,	// demoncryogenic
 	HARDDEMON,	// azuronxolax

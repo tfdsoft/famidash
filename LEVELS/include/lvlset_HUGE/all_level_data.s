@@ -1409,7 +1409,7 @@
 	.align 8192
 
 
-; Data bank 3E, total bank size: 8185 bytes
+; Data bank 3E, total bank size: 8187 bytes
 	.export level_data_invisiblelight
 	level_data_invisiblelight:
 	; Header
@@ -1430,8 +1430,26 @@
 	; Level data
 		.incbin "EXPORTS/level/invisiblelight.lz.bin" ; Size: 6760
 
-	sprite_data_explorers:	; Size: 1411
-		.incbin "EXPORTS/sprite/explorers.bin"
+	.export level_data_backontrack
+	level_data_backontrack:
+	; Header
+		.byte <sprite_data_backontrack ;_________________ Sprite data ptr, low byte
+		.byte >(sprite_data_backontrack) & $1F | $A0 ;___ Sprite data ptr, high byte
+		.byte <(sprite_data_backontrack >> 13) ;_________ Sprite data bank
+		.byte song_back_on_track ;_______________________ Song ID
+		.byte (0 << 4) | 0 ;_____________________________ Starting game mode and speed
+		.byte ($B0) ;____________________________________ Spawn Y Position (high byte)
+		.byte ($CF) ;____________________________________ Y Scroll Position (low byte)
+		.byte (0 << 0) | (0 << 1) ;______________________ Force platformer, Disable parallax
+		.byte (1 << 7) | _DECO1 ;________________________ Max Fall Speed is 7?, Deco type
+		.byte _SPIKESA ;_________________________________ Spike set
+		.byte _BLOCKSA ;_________________________________ Block set
+		.byte $14 ;______________________________________ Starting background color
+		.byte $14 ;______________________________________ Starting ground color
+		.byte 27 ;_______________________________________ Level height
+	; Level data
+		.incbin "EXPORTS/level/backontrack.lz.bin" ; Size: 1399
+
 	.align 8192
 
 
@@ -1750,7 +1768,7 @@
 	.align 8192
 
 
-; Data bank 4B, total bank size: 8036 bytes
+; Data bank 4B, total bank size: 8050 bytes
 	.export level_data_xx
 	level_data_xx:
 	; Header
@@ -1771,26 +1789,8 @@
 	; Level data
 		.incbin "EXPORTS/level/xx.lz.bin" ; Size: 6190
 
-	.export level_data_bestautomaticlvl
-	level_data_bestautomaticlvl:
-	; Header
-		.byte <sprite_data_bestautomaticlvl ;_________________ Sprite data ptr, low byte
-		.byte >(sprite_data_bestautomaticlvl) & $1F | $A0 ;___ Sprite data ptr, high byte
-		.byte <(sprite_data_bestautomaticlvl >> 13) ;_________ Sprite data bank
-		.byte song_dry_out ;__________________________________ Song ID
-		.byte (0 << 4) | 0 ;__________________________________ Starting game mode and speed
-		.byte ($B0) ;_________________________________________ Spawn Y Position (high byte)
-		.byte ($CF) ;_________________________________________ Y Scroll Position (low byte)
-		.byte (0 << 0) | (0 << 1) ;___________________________ Force platformer, Disable parallax
-		.byte (1 << 7) | _DECO1 ;_____________________________ Max Fall Speed is 7?, Deco type
-		.byte _SPIKESA ;______________________________________ Spike set
-		.byte _BLOCKSA ;______________________________________ Block set
-		.byte $16 ;___________________________________________ Starting background color
-		.byte $10 ;___________________________________________ Starting ground color
-		.byte 36 ;____________________________________________ Level height
-	; Level data
-		.incbin "EXPORTS/level/bestautomaticlvl.lz.bin" ; Size: 1818
-
+	sprite_data_deadlocked:	; Size: 1846
+		.incbin "EXPORTS/sprite/deadlocked.bin"
 	.align 8192
 
 
@@ -1968,7 +1968,7 @@
 	.align 8192
 
 
-; Data bank 52, total bank size: 8141 bytes
+; Data bank 52, total bank size: 8156 bytes
 	.export level_data_toe2
 	level_data_toe2:
 	; Header
@@ -1989,12 +1989,12 @@
 	; Level data
 		.incbin "EXPORTS/level/toe2.lz.bin" ; Size: 6041
 
-	sprite_data_cycles:	; Size: 2086
-		.incbin "EXPORTS/sprite/cycles.bin"
+	sprite_data_somewhereinaforest:	; Size: 2101
+		.incbin "EXPORTS/sprite/somewhereinaforest.bin"
 	.align 8192
 
 
-; Data bank 53, total bank size: 8152 bytes
+; Data bank 53, total bank size: 8164 bytes
 	.export level_data_element111rg
 	level_data_element111rg:
 	; Header
@@ -2014,32 +2014,6 @@
 		.byte 27 ;________________________________________ Level height
 	; Level data
 		.incbin "EXPORTS/level/element111rg.lz.bin" ; Size: 6037
-
-	sprite_data_somewhereinaforest:	; Size: 2101
-		.incbin "EXPORTS/sprite/somewhereinaforest.bin"
-	.align 8192
-
-
-; Data bank 54, total bank size: 8150 bytes
-	.export level_data_bloodbathbutno
-	level_data_bloodbathbutno:
-	; Header
-		.byte <sprite_data_bloodbathbutno ;_________________ Sprite data ptr, low byte
-		.byte >(sprite_data_bloodbathbutno) & $1F | $A0 ;___ Sprite data ptr, high byte
-		.byte <(sprite_data_bloodbathbutno >> 13) ;_________ Sprite data bank
-		.byte song_atthespeedoflight2 ;_____________________ Song ID
-		.byte (1 << 4) | 0 ;________________________________ Starting game mode and speed
-		.byte ($B0) ;_______________________________________ Spawn Y Position (high byte)
-		.byte ($CF) ;_______________________________________ Y Scroll Position (low byte)
-		.byte (0 << 0) | (1 << 1) ;_________________________ Force platformer, Disable parallax
-		.byte (0 << 7) | _DECO1 ;___________________________ Max Fall Speed is 7?, Deco type
-		.byte _SPIKESA ;____________________________________ Spike set
-		.byte _BLOCKSB ;____________________________________ Block set
-		.byte $0F ;_________________________________________ Starting background color
-		.byte $0F ;_________________________________________ Starting ground color
-		.byte 40 ;__________________________________________ Level height
-	; Level data
-		.incbin "EXPORTS/level/bloodbathbutno.lz.bin" ; Size: 6023
 
 	.export level_data_leveleasy
 	level_data_leveleasy:
@@ -2064,22 +2038,66 @@
 	.align 8192
 
 
-; Data bank 55, total bank size: 8142 bytes
-	sprite_data_danceofviolins:	; Size: 6021
-		.incbin "EXPORTS/sprite/danceofviolins.bin"
+; Data bank 54, total bank size: 8158 bytes
+	.export level_data_bloodbathbutno
+	level_data_bloodbathbutno:
+	; Header
+		.byte <sprite_data_bloodbathbutno ;_________________ Sprite data ptr, low byte
+		.byte >(sprite_data_bloodbathbutno) & $1F | $A0 ;___ Sprite data ptr, high byte
+		.byte <(sprite_data_bloodbathbutno >> 13) ;_________ Sprite data bank
+		.byte song_atthespeedoflight2 ;_____________________ Song ID
+		.byte (1 << 4) | 0 ;________________________________ Starting game mode and speed
+		.byte ($B0) ;_______________________________________ Spawn Y Position (high byte)
+		.byte ($CF) ;_______________________________________ Y Scroll Position (low byte)
+		.byte (0 << 0) | (1 << 1) ;_________________________ Force platformer, Disable parallax
+		.byte (0 << 7) | _DECO1 ;___________________________ Max Fall Speed is 7?, Deco type
+		.byte _SPIKESA ;____________________________________ Spike set
+		.byte _BLOCKSB ;____________________________________ Block set
+		.byte $0F ;_________________________________________ Starting background color
+		.byte $0F ;_________________________________________ Starting ground color
+		.byte 40 ;__________________________________________ Level height
+	; Level data
+		.incbin "EXPORTS/level/bloodbathbutno.lz.bin" ; Size: 6023
+
 	sprite_data_problematic:	; Size: 2121
 		.incbin "EXPORTS/sprite/problematic.bin"
 	.align 8192
 
 
-; Data bank 56, total bank size: 8140 bytes
+; Data bank 55, total bank size: 8152 bytes
+	sprite_data_danceofviolins:	; Size: 6021
+		.incbin "EXPORTS/sprite/danceofviolins.bin"
+	sprite_data_blastprocessing:	; Size: 2131
+		.incbin "EXPORTS/sprite/blastprocessing.bin"
+	.align 8192
+
+
+; Data bank 56, total bank size: 8144 bytes
 	.export level_data_newdashcity_11
 	level_data_newdashcity_11:
 	; Level data
 		.incbin "EXPORTS/level/newdashcity.lz.1.bin" ; Size: 6009
 
-	sprite_data_blastprocessing:	; Size: 2131
-		.incbin "EXPORTS/sprite/blastprocessing.bin"
+	.export level_data_thesecrethollow
+	level_data_thesecrethollow:
+	; Header
+		.byte <sprite_data_thesecrethollow ;_________________ Sprite data ptr, low byte
+		.byte >(sprite_data_thesecrethollow) & $1F | $A0 ;___ Sprite data ptr, high byte
+		.byte <(sprite_data_thesecrethollow >> 13) ;_________ Sprite data bank
+		.byte song_scheming_weasel ;_________________________ Song ID
+		.byte (0 << 4) | 4 ;_________________________________ Starting game mode and speed
+		.byte ($40) ;________________________________________ Spawn Y Position (high byte)
+		.byte ($CF) ;________________________________________ Y Scroll Position (low byte)
+		.byte (1 << 0) | (1 << 1) ;__________________________ Force platformer, Disable parallax
+		.byte (1 << 7) | _DECO1 ;____________________________ Max Fall Speed is 7?, Deco type
+		.byte _SPIKESA ;_____________________________________ Spike set
+		.byte _BLOCKSB ;_____________________________________ Block set
+		.byte $03 ;__________________________________________ Starting background color
+		.byte $0F ;__________________________________________ Starting ground color
+		.byte 51 ;___________________________________________ Level height
+	; Level data
+		.incbin "EXPORTS/level/thesecrethollow.lz.bin" ; Size: 2121
+
 	.align 8192
 
 
@@ -3904,12 +3922,12 @@
 		.incbin "EXPORTS/sprite/thisismylevel.bin"
 	sprite_data_trythisgd:	; Size: 3031
 		.incbin "EXPORTS/sprite/trythisgd.bin"
-	sprite_data_fofii_fofii_fofii:	; Size: 2086
-		.incbin "EXPORTS/sprite/fofii_fofii_fofii.bin"
+	sprite_data_cycles:	; Size: 2086
+		.incbin "EXPORTS/sprite/cycles.bin"
 	.align 8192
 
 
-; Data bank 9B, total bank size: 8141 bytes
+; Data bank 9B, total bank size: 8153 bytes
 	.export level_data_cycles
 	level_data_cycles:
 	; Header
@@ -3932,25 +3950,25 @@
 
 	sprite_data_dorabaebasic10:	; Size: 2996
 		.incbin "EXPORTS/sprite/dorabaebasic10.bin"
-	.export level_data_thesecrethollow
-	level_data_thesecrethollow:
+	.export level_data_explorers
+	level_data_explorers:
 	; Header
-		.byte <sprite_data_thesecrethollow ;_________________ Sprite data ptr, low byte
-		.byte >(sprite_data_thesecrethollow) & $1F | $A0 ;___ Sprite data ptr, high byte
-		.byte <(sprite_data_thesecrethollow >> 13) ;_________ Sprite data bank
-		.byte song_scheming_weasel ;_________________________ Song ID
-		.byte (0 << 4) | 4 ;_________________________________ Starting game mode and speed
-		.byte ($40) ;________________________________________ Spawn Y Position (high byte)
-		.byte ($CF) ;________________________________________ Y Scroll Position (low byte)
-		.byte (1 << 0) | (1 << 1) ;__________________________ Force platformer, Disable parallax
-		.byte (1 << 7) | _DECO1 ;____________________________ Max Fall Speed is 7?, Deco type
-		.byte _SPIKESA ;_____________________________________ Spike set
-		.byte _BLOCKSB ;_____________________________________ Block set
-		.byte $03 ;__________________________________________ Starting background color
-		.byte $0F ;__________________________________________ Starting ground color
-		.byte 51 ;___________________________________________ Level height
+		.byte <sprite_data_explorers ;_________________ Sprite data ptr, low byte
+		.byte >(sprite_data_explorers) & $1F | $A0 ;___ Sprite data ptr, high byte
+		.byte <(sprite_data_explorers >> 13) ;_________ Sprite data bank
+		.byte song_explorers ;_________________________ Song ID
+		.byte (0 << 4) | 0 ;___________________________ Starting game mode and speed
+		.byte ($B0) ;__________________________________ Spawn Y Position (high byte)
+		.byte ($CF) ;__________________________________ Y Scroll Position (low byte)
+		.byte (0 << 0) | (1 << 1) ;____________________ Force platformer, Disable parallax
+		.byte (0 << 7) | _DECO1 ;______________________ Max Fall Speed is 7?, Deco type
+		.byte _SPIKESA ;_______________________________ Spike set
+		.byte _BLOCKSB ;_______________________________ Block set
+		.byte $03 ;____________________________________ Starting background color
+		.byte $03 ;____________________________________ Starting ground color
+		.byte 27 ;_____________________________________ Level height
 	; Level data
-		.incbin "EXPORTS/level/thesecrethollow.lz.bin" ; Size: 2121
+		.incbin "EXPORTS/level/explorers.lz.bin" ; Size: 2133
 
 	.align 8192
 
@@ -4299,7 +4317,9 @@
 	.align 8192
 
 
-; Data bank A8, total bank size: 8029 bytes
+; Data bank A8, total bank size: 8058 bytes
+	sprite_data_fofii_fofii_fofii:	; Size: 2086
+		.incbin "EXPORTS/sprite/fofii_fofii_fofii.bin"
 	sprite_data_element111rg:	; Size: 2086
 		.incbin "EXPORTS/sprite/element111rg.bin"
 	.export level_data_cantletgo
@@ -4322,28 +4342,26 @@
 	; Level data
 		.incbin "EXPORTS/level/cantletgo.lz.bin" ; Size: 2040
 
-	.export level_data_explorers
-	level_data_explorers:
+	.export level_data_bestautomaticlvl
+	level_data_bestautomaticlvl:
 	; Header
-		.byte <sprite_data_explorers ;_________________ Sprite data ptr, low byte
-		.byte >(sprite_data_explorers) & $1F | $A0 ;___ Sprite data ptr, high byte
-		.byte <(sprite_data_explorers >> 13) ;_________ Sprite data bank
-		.byte song_explorers ;_________________________ Song ID
-		.byte (0 << 4) | 0 ;___________________________ Starting game mode and speed
-		.byte ($B0) ;__________________________________ Spawn Y Position (high byte)
-		.byte ($CF) ;__________________________________ Y Scroll Position (low byte)
-		.byte (0 << 0) | (1 << 1) ;____________________ Force platformer, Disable parallax
-		.byte (1 << 7) | _DECO1 ;______________________ Max Fall Speed is 7?, Deco type
-		.byte _SPIKESA ;_______________________________ Spike set
-		.byte _BLOCKSB ;_______________________________ Block set
-		.byte $03 ;____________________________________ Starting background color
-		.byte $03 ;____________________________________ Starting ground color
-		.byte 27 ;_____________________________________ Level height
+		.byte <sprite_data_bestautomaticlvl ;_________________ Sprite data ptr, low byte
+		.byte >(sprite_data_bestautomaticlvl) & $1F | $A0 ;___ Sprite data ptr, high byte
+		.byte <(sprite_data_bestautomaticlvl >> 13) ;_________ Sprite data bank
+		.byte song_dry_out ;__________________________________ Song ID
+		.byte (0 << 4) | 0 ;__________________________________ Starting game mode and speed
+		.byte ($B0) ;_________________________________________ Spawn Y Position (high byte)
+		.byte ($CF) ;_________________________________________ Y Scroll Position (low byte)
+		.byte (0 << 0) | (0 << 1) ;___________________________ Force platformer, Disable parallax
+		.byte (1 << 7) | _DECO1 ;_____________________________ Max Fall Speed is 7?, Deco type
+		.byte _SPIKESA ;______________________________________ Spike set
+		.byte _BLOCKSA ;______________________________________ Block set
+		.byte $16 ;___________________________________________ Starting background color
+		.byte $10 ;___________________________________________ Starting ground color
+		.byte 36 ;____________________________________________ Level height
 	; Level data
-		.incbin "EXPORTS/level/explorers.lz.bin" ; Size: 2029
+		.incbin "EXPORTS/level/bestautomaticlvl.lz.bin" ; Size: 1818
 
-	sprite_data_deadlocked:	; Size: 1846
-		.incbin "EXPORTS/sprite/deadlocked.bin"
 	.align 8192
 
 
@@ -4429,7 +4447,7 @@
 	.align 8192
 
 
-; Data bank AB, total bank size: 7994 bytes
+; Data bank AB, total bank size: 8012 bytes
 	.export level_data_movie
 	level_data_movie:
 	; Header
@@ -4457,28 +4475,10 @@
 
 	sprite_data_fingerdash:	; Size: 1491
 		.incbin "EXPORTS/sprite/fingerdash.bin"
+	sprite_data_explorers:	; Size: 1431
+		.incbin "EXPORTS/sprite/explorers.bin"
 	sprite_data_subtleoddities:	; Size: 1426
 		.incbin "EXPORTS/sprite/subtleoddities.bin"
-	.export level_data_backontrack
-	level_data_backontrack:
-	; Header
-		.byte <sprite_data_backontrack ;_________________ Sprite data ptr, low byte
-		.byte >(sprite_data_backontrack) & $1F | $A0 ;___ Sprite data ptr, high byte
-		.byte <(sprite_data_backontrack >> 13) ;_________ Sprite data bank
-		.byte song_back_on_track ;_______________________ Song ID
-		.byte (0 << 4) | 0 ;_____________________________ Starting game mode and speed
-		.byte ($B0) ;____________________________________ Spawn Y Position (high byte)
-		.byte ($CF) ;____________________________________ Y Scroll Position (low byte)
-		.byte (0 << 0) | (0 << 1) ;______________________ Force platformer, Disable parallax
-		.byte (1 << 7) | _DECO1 ;________________________ Max Fall Speed is 7?, Deco type
-		.byte _SPIKESA ;_________________________________ Spike set
-		.byte _BLOCKSA ;_________________________________ Block set
-		.byte $14 ;______________________________________ Starting background color
-		.byte $14 ;______________________________________ Starting ground color
-		.byte 27 ;_______________________________________ Level height
-	; Level data
-		.incbin "EXPORTS/level/backontrack.lz.bin" ; Size: 1399
-
 	sprite_data_doubletripletrial:	; Size: 676
 		.incbin "EXPORTS/sprite/doubletripletrial.bin"
 	.align 8192
