@@ -1499,7 +1499,7 @@
             startingBackgroundColor: 0x03,
             startingGroundColor: 0x0F,
             spawnYPositionHi: 0xA0,
-            scrollYPosition: 0x0280,
+            scrollYPosition: 0x0160,
             parallaxDisable: true,
             forcePlatformer: true,
             maxFallSpeed_is_7: 0x01,
@@ -1534,7 +1534,7 @@
 			parallaxDisable: true,
 			forcePlatformer: true,
 			spawnYPositionHi: 0xA0,
-			scrollYPosition: 0x0280,
+			scrollYPosition: 0x0260,
 			objectOffsets: [
 				{
 					coordinates: [15,38],

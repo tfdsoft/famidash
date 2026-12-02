@@ -1105,7 +1105,7 @@
 	.align 8192
 
 
-; Data bank 22, total bank size: 7901 bytes
+; Data bank 22, total bank size: 7904 bytes
 	sprite_data_firetemple:	; Size: 1111
 		.incbin "EXPORTS/sprite/firetemple.bin"
 	sprite_data_leveleasy:	; Size: 1081
@@ -1132,7 +1132,7 @@
 		.byte $0F ;____________________________________ Starting ground color
 		.byte 48 ;_____________________________________ Level height
 	; Level data
-		.incbin "EXPORTS/level/thesewers.lz.bin" ; Size: 940
+		.incbin "EXPORTS/level/thesewers.lz.bin" ; Size: 943
 
 	sprite_data_backontrack:	; Size: 911
 		.incbin "EXPORTS/sprite/backontrack.bin"

@@ -1154,7 +1154,7 @@
 	.align 8192
 
 
-; Data bank 35, total bank size: 8147 bytes
+; Data bank 35, total bank size: 8148 bytes
 	.export level_data_rotd
 	level_data_rotd:
 	; Header
@@ -1175,8 +1175,26 @@
 	; Level data
 		.incbin "EXPORTS/level/rotd.lz.bin" ; Size: 7177
 
-	sprite_data_denouement:	; Size: 956
-		.incbin "EXPORTS/sprite/denouement.bin"
+	.export level_data_thesewers
+	level_data_thesewers:
+	; Header
+		.byte <sprite_data_thesewers ;_________________ Sprite data ptr, low byte
+		.byte >(sprite_data_thesewers) & $1F | $A0 ;___ Sprite data ptr, high byte
+		.byte <(sprite_data_thesewers >> 13) ;_________ Sprite data bank
+		.byte song_scheming_weasel ;___________________ Song ID
+		.byte (0 << 4) | 0 ;___________________________ Starting game mode and speed
+		.byte ($A0) ;__________________________________ Spawn Y Position (high byte)
+		.byte ($60) ;__________________________________ Y Scroll Position (low byte)
+		.byte (1 << 0) | (1 << 1) ;____________________ Force platformer, Disable parallax
+		.byte (1 << 7) | _EXTRASPRITES1 ;______________ Max Fall Speed is 7?, Deco type
+		.byte _SPIKESA ;_______________________________ Spike set
+		.byte _BLOCKSB ;_______________________________ Block set
+		.byte $1A ;____________________________________ Starting background color
+		.byte $0F ;____________________________________ Starting ground color
+		.byte 48 ;_____________________________________ Level height
+	; Level data
+		.incbin "EXPORTS/level/thesewers.lz.bin" ; Size: 943
+
 	.align 8192
 
 
@@ -4207,7 +4225,7 @@
 		.byte song_desert_city ;______________________ Song ID
 		.byte (0 << 4) | 0 ;__________________________ Starting game mode and speed
 		.byte ($A0) ;_________________________________ Spawn Y Position (high byte)
-		.byte ($80) ;_________________________________ Y Scroll Position (low byte)
+		.byte ($60) ;_________________________________ Y Scroll Position (low byte)
 		.byte (1 << 0) | (1 << 1) ;___________________ Force platformer, Disable parallax
 		.byte (1 << 7) | _EXTRASPRITES1 ;_____________ Max Fall Speed is 7?, Deco type
 		.byte _SPIKESA ;______________________________ Spike set
@@ -4634,27 +4652,9 @@
 	.align 8192
 
 
-; Data bank B0, total bank size: 7953 bytes
-	.export level_data_thesewers
-	level_data_thesewers:
-	; Header
-		.byte <sprite_data_thesewers ;_________________ Sprite data ptr, low byte
-		.byte >(sprite_data_thesewers) & $1F | $A0 ;___ Sprite data ptr, high byte
-		.byte <(sprite_data_thesewers >> 13) ;_________ Sprite data bank
-		.byte song_scheming_weasel ;___________________ Song ID
-		.byte (0 << 4) | 0 ;___________________________ Starting game mode and speed
-		.byte ($A0) ;__________________________________ Spawn Y Position (high byte)
-		.byte ($80) ;__________________________________ Y Scroll Position (low byte)
-		.byte (1 << 0) | (1 << 1) ;____________________ Force platformer, Disable parallax
-		.byte (1 << 7) | _EXTRASPRITES1 ;______________ Max Fall Speed is 7?, Deco type
-		.byte _SPIKESA ;_______________________________ Spike set
-		.byte _BLOCKSB ;_______________________________ Block set
-		.byte $1A ;____________________________________ Starting background color
-		.byte $0F ;____________________________________ Starting ground color
-		.byte 48 ;_____________________________________ Level height
-	; Level data
-		.incbin "EXPORTS/level/thesewers.lz.bin" ; Size: 940
-
+; Data bank B0, total bank size: 7955 bytes
+	sprite_data_denouement:	; Size: 956
+		.incbin "EXPORTS/sprite/denouement.bin"
 	sprite_data_backontrack:	; Size: 911
 		.incbin "EXPORTS/sprite/backontrack.bin"
 	sprite_data_kratos:	; Size: 906

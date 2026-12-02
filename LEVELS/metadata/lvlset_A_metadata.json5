@@ -1472,7 +1472,7 @@
             startingBackgroundColor: 0x03,
             startingGroundColor: 0x0F,
             spawnYPositionHi: 0xA0,
-            scrollYPosition: 0x0260,
+            scrollYPosition: 0x0160,
 			forcePlatformer: true,
             parallaxDisable: true,
             maxFallSpeed_is_7: 0x01,
