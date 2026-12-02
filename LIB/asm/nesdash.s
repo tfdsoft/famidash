@@ -4042,29 +4042,46 @@ SSDPCM_getbyte:
 			LDY #99		;	100% is reserved for complete levels only
 		:				;__
 
-		LDA _practice_point_count	;
-		BEQ :+					;
-			LDA #levelsInTable	;	Calculate whether to store 
-		:						;	the new completeness in the
-		CLC						;	normal or practice table
-		ADC _level				;
-		TAX						;__
-
+		; This code is temporary, created to be compatible above all
+		; TODO: Future architecture:
+		; 4 level completeness tables immediately next to one another,
+		; size of each sections 0x100,
+		; so that the high byte is incremented per the variables
+		; + combined coin state in one table
+		;
+		; - dajinkosa, dec '26
 		lda _invisblocks
-		beq noinvis
-		TYA						;
-		CMP _invisible_level_completeness_normal, X
-		BCC :+					;	Update value if bigger than last one
-			STA _invisible_level_completeness_normal, X
-		:						;__
-		RTS
+		beq :+
+			LDA #<_invisible_level_completeness_normal
+			LDX #>_invisible_level_completeness_normal
+			bne @write
+		:
+			LDA #<_level_completeness_normal
+			LDX #>_level_completeness_normal
+		@write:
+		STX ptr1+1
 
+		.if levelsInTable >= $100
+			.error "_update_level_completeness will not work properly. please rewrite it"
+		.endif
 
-noinvis:
-		TYA						;
-		CMP _level_completeness_normal, X
+		;__	Calculate whether to store the new completeness in the normal or practice table
+		LDX _practice_point_count
+		BEQ :+
+			CLC
+			ADC #levelsInTable
+			BCC :+
+				INC ptr1+1
+		:
+		STA ptr1
+
+		TYA
+
+		LDY _level
+
+		CMP (ptr1), Y			;
 		BCC :+					;	Update value if bigger than last one
-			STA _level_completeness_normal, X
+			STA (ptr1), Y		;
 		:						;__
 		RTS
 
