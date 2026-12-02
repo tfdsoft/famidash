@@ -5,7 +5,7 @@
 	.include "music_0.s"	; Approx. size: 6400 bytes
 	.align 8192
 .segment "DAT_BANK_28"
-	.include "music_1.s"	; Approx. size: 6442 bytes
+	.include "music_1.s"	; Approx. size: 6443 bytes
 	.align 8192
 .segment "DAT_BANK_29"
 	.include "music_2.s"	; Approx. size: 6897 bytes
