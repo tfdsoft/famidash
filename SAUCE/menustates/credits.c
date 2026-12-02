@@ -66,8 +66,8 @@ void state_credits(){
 		vram_unrle(Credits3);
 	#endif
 
-	multi_vram_buffer_horz(ver, sizeof(ver)-1, NTADR_A(1,24));
-	multi_vram_buffer_horz(verNum, sizeof(verNum), NTADR_A(6,24));
+	multi_vram_buffer_horz(ver, sizeof(ver)-1, NTADR_A(1,4));
+	multi_vram_buffer_horz(verNum, sizeof(verNum), NTADR_A(6,4));
 
 	ppu_on_all();
 	ppu_wait_nmi();
