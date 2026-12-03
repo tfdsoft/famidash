@@ -4061,14 +4061,17 @@ SSDPCM_getbyte:
 		@write:
 		STX ptr1+1
 
-		.if levelsInTable <> $100
-			.error "_update_level_completeness will not work properly with a non-0x100 table size. Please rewrite it"
+		.if levelsInTable >= $100
+			.error "_update_level_completeness will not work properly. please rewrite it"
 		.endif
 
 		;__	Calculate whether to store the new completeness in the normal or practice table
 		LDX _practice_point_count
 		BEQ :+
-			INC ptr1+1
+			CLC
+			ADC #levelsInTable
+			BCC :+
+				INC ptr1+1
 		:
 		STA ptr1
 
