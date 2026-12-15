@@ -5,7 +5,6 @@ const uint8_t difficulty_list[] = {
 	AUTO,	// autoplayarea
 	AUTO,	// movie
 	EASY,	// groundtoretray
-	EASY,	// madness
 	EASY,	// feather
 	EASY,	// doubletripletrial
 	NORMAL,	// pipes
@@ -39,13 +38,13 @@ const uint8_t difficulty_list[] = {
 	DEMON,	// chaozimpact
 	DEMON,	// solarcircles
 	DEMON,	// futurefunkfix
+	DEMON,	// finalfantasy
 };
 
 const uint8_t stars_list[] = {
 	1,	// autoplayarea
 	1,	// movie
 	2,	// groundtoretray
-	2,	// madness
 	2,	// feather
 	2,	// doubletripletrial
 	3,	// pipes
@@ -79,4 +78,5 @@ const uint8_t stars_list[] = {
 	10,	// chaozimpact
 	10,	// solarcircles
 	10,	// futurefunkfix
+	10,	// finalfantasy
 };

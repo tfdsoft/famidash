@@ -15,7 +15,7 @@
 .export _music_data_famidash_music8:=music_data_famidash_music8
 
 music_data_famidash_music8:
-	.byte 3
+	.byte 4
 	.word @instruments
 	.word @samples-5
 ; 00 : Clownparty Remix
@@ -40,6 +40,13 @@ music_data_famidash_music8:
 	.word @song2ch4
 	.word 348,290
 ; The DPCM aligner used to be here
+; 04 : Youve been Trolled
+	.word @song4ch0
+	.word @song4ch1
+	.word @song4ch2
+	.word @song4ch3
+	.word @song4ch4
+	.word 227,189
 
 .export music_data_famidash_music8
 .global FAMISTUDIO_DPCM_PTR
@@ -167,32 +174,37 @@ music_data_famidash_music8:
 
 @samples:
 	.byte $11+.lobyte(FAMISTUDIO_DPCM_PTR),$47,$0f,$40,$00 ; 00 fdbass A# (Pitch:15)
-	.byte $23+.lobyte(FAMISTUDIO_DPCM_PTR),$45,$0f,$40,$00 ; 01 fdbass B (Pitch:15)
-	.byte $35+.lobyte(FAMISTUDIO_DPCM_PTR),$47,$09,$40,$00 ; 02 fdbass C (Pitch:9)
-	.byte $35+.lobyte(FAMISTUDIO_DPCM_PTR),$47,$0a,$40,$00 ; 03 fdbass C (Pitch:10)
-	.byte $35+.lobyte(FAMISTUDIO_DPCM_PTR),$47,$0c,$40,$00 ; 04 fdbass C (Pitch:12)
-	.byte $35+.lobyte(FAMISTUDIO_DPCM_PTR),$47,$0d,$40,$00 ; 05 fdbass C (Pitch:13)
-	.byte $35+.lobyte(FAMISTUDIO_DPCM_PTR),$47,$0e,$40,$00 ; 06 fdbass C (Pitch:14)
-	.byte $35+.lobyte(FAMISTUDIO_DPCM_PTR),$47,$0f,$40,$00 ; 07 fdbass C (Pitch:15)
-	.byte $47+.lobyte(FAMISTUDIO_DPCM_PTR),$47,$09,$40,$00 ; 08 fdbass C# (Pitch:9)
-	.byte $47+.lobyte(FAMISTUDIO_DPCM_PTR),$47,$0a,$40,$00 ; 09 fdbass C# (Pitch:10)
-	.byte $47+.lobyte(FAMISTUDIO_DPCM_PTR),$47,$0b,$40,$00 ; 0a fdbass C# (Pitch:11)
-	.byte $47+.lobyte(FAMISTUDIO_DPCM_PTR),$47,$0d,$40,$00 ; 0b fdbass C# (Pitch:13)
-	.byte $47+.lobyte(FAMISTUDIO_DPCM_PTR),$47,$0f,$40,$00 ; 0c fdbass C# (Pitch:15)
-	.byte $59+.lobyte(FAMISTUDIO_DPCM_PTR),$46,$07,$40,$00 ; 0d fdbass D (Pitch:7)
-	.byte $59+.lobyte(FAMISTUDIO_DPCM_PTR),$46,$08,$40,$00 ; 0e fdbass D (Pitch:8)
-	.byte $59+.lobyte(FAMISTUDIO_DPCM_PTR),$46,$0a,$40,$00 ; 0f fdbass D (Pitch:10)
-	.byte $59+.lobyte(FAMISTUDIO_DPCM_PTR),$46,$0b,$40,$00 ; 10 fdbass D (Pitch:11)
-	.byte $59+.lobyte(FAMISTUDIO_DPCM_PTR),$46,$0c,$40,$00 ; 11 fdbass D (Pitch:12)
-	.byte $59+.lobyte(FAMISTUDIO_DPCM_PTR),$46,$0e,$40,$00 ; 12 fdbass D (Pitch:14)
-	.byte $59+.lobyte(FAMISTUDIO_DPCM_PTR),$46,$0f,$40,$00 ; 13 fdbass D (Pitch:15)
-	.byte $6b+.lobyte(FAMISTUDIO_DPCM_PTR),$2b,$0e,$40,$00 ; 14 fdkick (Pitch:14)
-	.byte $0f+.lobyte(FAMISTUDIO_DPCM_PTR),$38,$0f,$40,$01 ; 15 is a (Pitch:15)
-	.byte $2c+.lobyte(FAMISTUDIO_DPCM_PTR),$6d,$0f,$40,$01 ; 16 machine (Pitch:15)
-	.byte $48+.lobyte(FAMISTUDIO_DPCM_PTR),$7e,$0b,$40,$01 ; 17 MUSIC_PCM_DS-geo (Pitch:11)
-	.byte $00+.lobyte(FAMISTUDIO_DPCM_PTR),$41,$0f,$34,$00 ; 18 snare (Pitch:15)
-	.byte $00+.lobyte(FAMISTUDIO_DPCM_PTR),$39,$0f,$40,$01 ; 19 this (Pitch:15)
-	.byte $1e+.lobyte(FAMISTUDIO_DPCM_PTR),$37,$0f,$40,$01 ; 1a time (Pitch:15)
+	.byte $23+.lobyte(FAMISTUDIO_DPCM_PTR),$45,$0d,$40,$00 ; 01 fdbass B (Pitch:13)
+	.byte $23+.lobyte(FAMISTUDIO_DPCM_PTR),$45,$0f,$40,$00 ; 02 fdbass B (Pitch:15)
+	.byte $35+.lobyte(FAMISTUDIO_DPCM_PTR),$47,$09,$40,$00 ; 03 fdbass C (Pitch:9)
+	.byte $35+.lobyte(FAMISTUDIO_DPCM_PTR),$47,$0a,$40,$00 ; 04 fdbass C (Pitch:10)
+	.byte $35+.lobyte(FAMISTUDIO_DPCM_PTR),$47,$0c,$40,$00 ; 05 fdbass C (Pitch:12)
+	.byte $35+.lobyte(FAMISTUDIO_DPCM_PTR),$47,$0d,$40,$00 ; 06 fdbass C (Pitch:13)
+	.byte $35+.lobyte(FAMISTUDIO_DPCM_PTR),$47,$0e,$40,$00 ; 07 fdbass C (Pitch:14)
+	.byte $35+.lobyte(FAMISTUDIO_DPCM_PTR),$47,$0f,$40,$00 ; 08 fdbass C (Pitch:15)
+	.byte $47+.lobyte(FAMISTUDIO_DPCM_PTR),$47,$08,$40,$00 ; 09 fdbass C# (Pitch:8)
+	.byte $47+.lobyte(FAMISTUDIO_DPCM_PTR),$47,$09,$40,$00 ; 0a fdbass C# (Pitch:9)
+	.byte $47+.lobyte(FAMISTUDIO_DPCM_PTR),$47,$0a,$40,$00 ; 0b fdbass C# (Pitch:10)
+	.byte $47+.lobyte(FAMISTUDIO_DPCM_PTR),$47,$0b,$40,$00 ; 0c fdbass C# (Pitch:11)
+	.byte $47+.lobyte(FAMISTUDIO_DPCM_PTR),$47,$0c,$40,$00 ; 0d fdbass C# (Pitch:12)
+	.byte $47+.lobyte(FAMISTUDIO_DPCM_PTR),$47,$0d,$40,$00 ; 0e fdbass C# (Pitch:13)
+	.byte $47+.lobyte(FAMISTUDIO_DPCM_PTR),$47,$0e,$40,$00 ; 0f fdbass C# (Pitch:14)
+	.byte $47+.lobyte(FAMISTUDIO_DPCM_PTR),$47,$0f,$40,$00 ; 10 fdbass C# (Pitch:15)
+	.byte $59+.lobyte(FAMISTUDIO_DPCM_PTR),$46,$07,$40,$00 ; 11 fdbass D (Pitch:7)
+	.byte $59+.lobyte(FAMISTUDIO_DPCM_PTR),$46,$08,$40,$00 ; 12 fdbass D (Pitch:8)
+	.byte $59+.lobyte(FAMISTUDIO_DPCM_PTR),$46,$0a,$40,$00 ; 13 fdbass D (Pitch:10)
+	.byte $59+.lobyte(FAMISTUDIO_DPCM_PTR),$46,$0b,$40,$00 ; 14 fdbass D (Pitch:11)
+	.byte $59+.lobyte(FAMISTUDIO_DPCM_PTR),$46,$0c,$40,$00 ; 15 fdbass D (Pitch:12)
+	.byte $59+.lobyte(FAMISTUDIO_DPCM_PTR),$46,$0d,$40,$00 ; 16 fdbass D (Pitch:13)
+	.byte $59+.lobyte(FAMISTUDIO_DPCM_PTR),$46,$0e,$40,$00 ; 17 fdbass D (Pitch:14)
+	.byte $59+.lobyte(FAMISTUDIO_DPCM_PTR),$46,$0f,$40,$00 ; 18 fdbass D (Pitch:15)
+	.byte $6b+.lobyte(FAMISTUDIO_DPCM_PTR),$2b,$0e,$40,$00 ; 19 fdkick (Pitch:14)
+	.byte $0f+.lobyte(FAMISTUDIO_DPCM_PTR),$38,$0f,$40,$01 ; 1a is a (Pitch:15)
+	.byte $2c+.lobyte(FAMISTUDIO_DPCM_PTR),$6d,$0f,$40,$01 ; 1b machine (Pitch:15)
+	.byte $48+.lobyte(FAMISTUDIO_DPCM_PTR),$7e,$0b,$40,$01 ; 1c MUSIC_PCM_DS-geo (Pitch:11)
+	.byte $00+.lobyte(FAMISTUDIO_DPCM_PTR),$41,$0f,$34,$00 ; 1d snare (Pitch:15)
+	.byte $00+.lobyte(FAMISTUDIO_DPCM_PTR),$39,$0f,$40,$01 ; 1e this (Pitch:15)
+	.byte $1e+.lobyte(FAMISTUDIO_DPCM_PTR),$37,$0f,$40,$01 ; 1f time (Pitch:15)
 
 @song0ch0:
 	.byte $46, $06, $9f, $9f, $9f, $9f, $9f, $9f, $9f, $9f, $9f, $9f, $9f, $9f, $9f, $9f, $9f, $9f
@@ -494,21 +506,21 @@ music_data_famidash_music8:
 	.word @song0ref1327
 	.byte $33, $81, $00, $81, $33, $81, $8e, $2f, $85, $2f, $9d, $44, $00
 @song0ch4:
-	.byte $0e, $9d, $04, $9d, $09, $9d, $8f, $0f, $8d, $0e, $9d, $04, $9d, $09, $9d, $8f, $0f, $8d, $0e, $9d, $04, $9d, $09, $9d
-	.byte $8f, $0f, $8d, $0e, $9d, $04, $9d, $09, $9d, $8f, $0f, $8d, $0e, $9d, $0a, $9d, $04, $9d, $8f, $03, $8d, $0e, $9d, $0a
-	.byte $9d, $04, $9d, $8f, $03, $8d
+	.byte $12, $9d, $05, $9d, $0b, $9d, $8f, $13, $8d, $12, $9d, $05, $9d, $0b, $9d, $8f, $13, $8d, $12, $9d, $05, $9d, $0b, $9d
+	.byte $8f, $13, $8d, $12, $9d, $05, $9d, $0b, $9d, $8f, $13, $8d, $12, $9d, $0c, $9d, $05, $9d, $8f, $04, $8d, $12, $9d, $0c
+	.byte $9d, $05, $9d, $8f, $04, $8d
 @song0ref1521:
-	.byte $15, $85, $19, $85, $15, $85, $19, $85, $15, $85, $19, $85, $15, $85, $19, $85, $15, $85, $19, $85, $15, $85, $19, $85
+	.byte $1a, $85, $1e, $85, $1a, $85, $1e, $85, $1a, $85, $1e, $85, $1a, $85, $1e, $85, $1a, $85, $1e, $85, $1a, $85, $1e, $85
 	.byte $41, $18
 	.word @song0ref1521
-	.byte $15, $85, $19, $81, $15, $15, $81, $15, $15, $81, $19, $85, $15, $15, $15, $15, $19, $81, $15, $15, $81, $15, $15, $81
-	.byte $19, $81, $19, $81
+	.byte $1a, $85, $1e, $81, $1a, $1a, $81, $1a, $1a, $81, $1e, $85, $1a, $1a, $1a, $1a, $1e, $81, $1a, $1a, $81, $1a, $1a, $81
+	.byte $1e, $81, $1e, $81
 	.byte $41, $18
 	.word @song0ref1521
 	.byte $41, $18
 	.word @song0ref1521
 @song0ref1582:
-	.byte $15, $85, $19, $85, $15, $85, $19, $85, $15, $85, $19, $85, $15, $85, $19, $85, $15, $8d, $19, $83, $19, $83, $19, $19
+	.byte $1a, $85, $1e, $85, $1a, $85, $1e, $85, $1a, $85, $1e, $85, $1a, $85, $1e, $85, $1a, $8d, $1e, $83, $1e, $83, $1e, $1e
 	.byte $41, $18
 	.word @song0ref1521
 	.byte $41, $18
@@ -539,8 +551,8 @@ music_data_famidash_music8:
 	.word @song0ref1521
 	.byte $41, $18
 	.word @song0ref1521
-	.byte $15, $85, $19, $85, $15, $85, $19, $85, $15, $85, $19, $85, $15, $85, $19, $85, $00, $85, $19, $85, $00, $85, $19, $85
-	.byte $15, $15, $15, $15, $19, $15, $15, $15, $15, $81, $15, $81, $19, $85, $0e, $9d, $44, $00
+	.byte $1a, $85, $1e, $85, $1a, $85, $1e, $85, $1a, $85, $1e, $85, $1a, $85, $1e, $85, $00, $85, $1e, $85, $00, $85, $1e, $85
+	.byte $1a, $1a, $1a, $1a, $1e, $1a, $1a, $1a, $1a, $81, $1a, $81, $1e, $85, $12, $9d, $44, $00
 @song1ch0:
 	.byte $46, $06, $78, $a2, $29, $83, $29, $83, $29, $81, $7a, $30, $85, $2c, $81, $33, $89, $7c, $83
 @song1ref20:
@@ -768,17 +780,17 @@ music_data_famidash_music8:
 @song1ch4:
 	.byte $ff, $ff, $83
 @song1ref1428:
-	.byte $0f, $81, $00, $81, $0f, $81, $00, $81, $0f, $81, $00, $81, $0f, $81, $00, $81, $04, $81, $00, $81, $04, $81, $00, $81
-	.byte $04, $81, $10, $81, $11, $81, $00, $81, $0e, $81, $00, $81, $0e, $81, $00, $81, $0e, $81, $00, $81, $0e, $81, $00, $81
-	.byte $10, $81, $00, $81, $10, $81, $00, $81, $11, $81, $04, $81, $09, $81, $00, $81
+	.byte $13, $81, $00, $81, $13, $81, $00, $81, $13, $81, $00, $81, $13, $81, $00, $81, $05, $81, $00, $81, $05, $81, $00, $81
+	.byte $05, $81, $14, $81, $15, $81, $00, $81, $12, $81, $00, $81, $12, $81, $00, $81, $12, $81, $00, $81, $12, $81, $00, $81
+	.byte $14, $81, $00, $81, $14, $81, $00, $81, $15, $81, $05, $81, $0b, $81, $00, $81
 	.byte $41, $1e
 	.word @song1ref1428
-	.byte $15, $81, $0e, $81, $15, $81, $0e, $81, $15, $81, $0e, $81, $15, $81, $0e, $81, $15, $81, $15, $10, $15, $00, $15, $10
-	.byte $15, $15, $15, $15, $15, $15, $15, $15
+	.byte $1a, $81, $12, $81, $1a, $81, $12, $81, $1a, $81, $12, $81, $1a, $81, $12, $81, $1a, $81, $1a, $14, $1a, $00, $1a, $14
+	.byte $1a, $1a, $1a, $1a, $1a, $1a, $1a, $1a
 @song1ref1527:
-	.byte $15, $81, $06, $81, $15, $81, $06, $81, $15, $81, $06, $81, $15, $81, $06, $81, $15, $81, $07, $81, $15, $81, $07, $81
-	.byte $15, $81, $07, $81, $15, $13, $02, $81, $15, $81, $12, $81, $15, $81, $12, $81, $15, $81, $12, $81, $15, $81, $12, $81
-	.byte $15, $81, $10, $81, $15, $81, $10, $81, $15, $81, $10, $81, $15, $04, $09, $81
+	.byte $1a, $81, $07, $81, $1a, $81, $07, $81, $1a, $81, $07, $81, $1a, $81, $07, $81, $1a, $81, $08, $81, $1a, $81, $08, $81
+	.byte $1a, $81, $08, $81, $1a, $18, $03, $81, $1a, $81, $16, $81, $1a, $81, $16, $81, $1a, $81, $16, $81, $1a, $81, $16, $81
+	.byte $1a, $81, $14, $81, $1a, $81, $14, $81, $1a, $81, $14, $81, $1a, $05, $0b, $81
 	.byte $41, $40
 	.word @song1ref1527
 	.byte $41, $40
@@ -786,16 +798,16 @@ music_data_famidash_music8:
 	.byte $41, $40
 	.word @song1ref1527
 @song1ref1600:
-	.byte $00, $81, $06, $81, $00, $81, $06, $81, $00, $81, $06, $81, $00, $81, $06, $81, $00, $81, $07, $81, $00, $81, $07, $81
-	.byte $00, $81, $07, $81, $13, $81, $02, $81, $00, $81, $12, $81, $00, $81, $12, $81, $00, $81, $12, $81, $00, $81, $12, $81
-	.byte $00, $81, $10, $81, $00, $81, $10, $81, $00, $81, $10, $81, $04, $81, $09, $81
+	.byte $00, $81, $07, $81, $00, $81, $07, $81, $00, $81, $07, $81, $00, $81, $07, $81, $00, $81, $08, $81, $00, $81, $08, $81
+	.byte $00, $81, $08, $81, $18, $81, $03, $81, $00, $81, $16, $81, $00, $81, $16, $81, $00, $81, $16, $81, $00, $81, $16, $81
+	.byte $00, $81, $14, $81, $00, $81, $14, $81, $00, $81, $14, $81, $05, $81, $0b, $81
 	.byte $41, $40
 	.word @song1ref1600
 	.byte $41, $40
 	.word @song1ref1600
 	.byte $41, $38
 	.word @song1ref1600
-	.byte $15, $81, $10, $15, $04, $81, $15, $81
+	.byte $1a, $81, $14, $1a, $05, $81, $1a, $81
 	.byte $41, $40
 	.word @song1ref1527
 	.byte $41, $40
@@ -1065,48 +1077,48 @@ music_data_famidash_music8:
 @song2ch4:
 	.byte $bf, $bf, $bf, $bf
 @song2ref1454:
-	.byte $52, $94, $83, $12, $85, $12, $85, $12, $85, $12, $85, $0b, $85, $0b, $85, $0b, $85, $0b, $81, $83, $0c, $85, $0c, $85
-	.byte $0c, $85, $0c, $85, $05, $85, $05, $85, $05, $85, $05, $81
+	.byte $52, $94, $83, $16, $85, $16, $85, $16, $85, $16, $85, $0d, $85, $0d, $85, $0d, $85, $0d, $81, $83, $0f, $85, $0f, $85
+	.byte $0f, $85, $0f, $85, $06, $85, $06, $85, $06, $85, $06, $81
 	.byte $41, $22
 	.word @song2ref1454
 	.byte $83, $00, $81, $bf, $bf, $bf, $bf, $97
 @song2ref1501:
-	.byte $15, $81, $12
+	.byte $1a, $81, $16
 @song2ref1504:
-	.byte $81, $15, $81, $12, $81, $15, $81, $12, $81, $15, $81
+	.byte $81, $1a, $81, $16, $81, $1a, $81, $16, $81, $1a, $81
 @song2ref1515:
-	.byte $12, $81, $15, $81, $0b, $81, $15, $81, $0b, $81, $15, $81, $0b, $81, $15, $81, $0b, $81, $15, $81, $0c, $81, $15, $81
-	.byte $0c, $81, $15, $81, $0c, $81, $15, $81, $0c, $81, $15, $81, $05, $81, $15, $81, $05, $81, $15, $81, $05, $81, $15, $81
-	.byte $05
+	.byte $16, $81, $1a, $81, $0d, $81, $1a, $81, $0d, $81, $1a, $81, $0d, $81, $1a, $81, $0d, $81, $1a, $81, $0f, $81, $1a, $81
+	.byte $0f, $81, $1a, $81, $0f, $81, $1a, $81, $0f, $81, $1a, $81, $06, $81, $1a, $81, $06, $81, $1a, $81, $06, $81, $1a, $81
+	.byte $06
 	.byte $41, $0f
 	.word @song2ref1504
 	.byte $41, $2e
 	.word @song2ref1515
 	.byte $00
 @song2ref1571:
-	.byte $81, $05
+	.byte $81, $06
 @song2ref1573:
-	.byte $81, $15, $81, $12, $81, $19, $81, $12, $81, $15, $81, $12, $81, $19, $81, $12, $81, $15, $81, $0b, $81, $19, $81, $0b
-	.byte $81, $15, $81, $0b, $81, $19, $81, $0b, $81, $15, $81, $0c, $81, $19, $81, $0c, $81, $15, $81, $0c, $81, $19, $81, $0c
-	.byte $81, $15, $81, $05, $81, $19, $81, $05, $81, $15, $81, $05, $81, $19
+	.byte $81, $1a, $81, $16, $81, $1e, $81, $16, $81, $1a, $81, $16, $81, $1e, $81, $16, $81, $1a, $81, $0d, $81, $1e, $81, $0d
+	.byte $81, $1a, $81, $0d, $81, $1e, $81, $0d, $81, $1a, $81, $0f, $81, $1e, $81, $0f, $81, $1a, $81, $0f, $81, $1e, $81, $0f
+	.byte $81, $1a, $81, $06, $81, $1e, $81, $06, $81, $1a, $81, $06, $81, $1e
 	.byte $41, $40
 	.word @song2ref1571
 @song2ref1638:
-	.byte $81, $05
+	.byte $81, $06
 @song2ref1640:
-	.byte $81, $00, $81, $12, $81, $00, $81, $12, $81, $00, $81, $12, $81, $00, $81, $12, $81, $00, $81, $0b, $81, $00, $81, $0b
-	.byte $81, $00, $81, $0b, $81, $00, $81, $0b, $81, $00, $81, $0c, $81, $00, $81, $0c, $81, $00, $81, $0c, $81, $00, $81, $0c
-	.byte $81, $00, $81, $05, $81, $00, $81, $05, $81, $00, $81, $05, $81, $00
+	.byte $81, $00, $81, $16, $81, $00, $81, $16, $81, $00, $81, $16, $81, $00, $81, $16, $81, $00, $81, $0d, $81, $00, $81, $0d
+	.byte $81, $00, $81, $0d, $81, $00, $81, $0d, $81, $00, $81, $0f, $81, $00, $81, $0f, $81, $00, $81, $0f, $81, $00, $81, $0f
+	.byte $81, $00, $81, $06, $81, $00, $81, $06, $81, $00, $81, $06, $81, $00
 	.byte $41, $35
 	.word @song2ref1638
-	.byte $08, $81, $00, $81, $08, $81, $00, $81, $08, $81, $00, $81, $08
+	.byte $09, $81, $00, $81, $09, $81, $00, $81, $09, $81, $00, $81, $09
 	.byte $41, $3e
 	.word @song2ref1640
 	.byte $41, $40
 	.word @song2ref1638
 	.byte $41, $40
 	.word @song2ref1638
-	.byte $81, $05, $81, $15, $8d
+	.byte $81, $06, $81, $1a, $8d
 	.byte $41, $3f
 	.word @song2ref1501
 	.byte $41, $0f
@@ -1117,19 +1129,136 @@ music_data_famidash_music8:
 	.word @song2ref1573
 	.byte $41, $40
 	.word @song2ref1571
-	.byte $81, $05, $81, $00, $bd, $44, $00
-@song3ch0:
-	.byte $46, $01
-@song3ch0loop:
-	.byte $97, $97, $97, $42
-	.word @song3ch0loop
-@song3ch3:
-@song3ch2:
-@song3ch1:
-@song3ch1loop:
-	.byte $97, $97, $97, $42
-	.word @song3ch1loop
-@song3ch4:
-@song3ch4loop:
-	.byte $19, $15, $14, $0d, $08, $02, $01, $1a, $16, $1b, $17, $18, $00, $95, $97, $42
-	.word @song3ch4loop
+	.byte $81, $06, $81, $00, $bd, $44, $00
+; The DPCM aligner used to be here
+@song4ch0:
+	.byte $46, $06, $7a, $51, $fe, $30, $8c, $18, $8d, $7a, $51, $fe, $30, $1b, $8d, $7a
+@song4ref17:
+	.byte $20, $83, $50, $0f, $2c, $29, $18, $81, $1b, $81, $1f, $83, $50, $16, $2b, $27, $18, $81, $1b, $81, $1d, $83, $1b, $18
+	.byte $81, $14, $81, $0f, $85, $18
+@song4ref47:
+	.byte $81, $1b, $81, $1d, $81, $50, $0c, $29, $27, $1b, $1a
+	.byte $41, $08
+	.word @song4ref47
+	.byte $81, $1b, $81, $1d, $83, $1b, $1d, $81, $20, $81, $1d, $81, $50, $0c, $29, $27, $1b, $1a, $81, $1b, $81, $22, $83, $50
+	.byte $0e, $2e, $2b, $1a, $81, $1b, $81, $21, $83, $50, $14, $2d, $29, $19, $81, $1b, $81, $20, $83, $22, $1f, $81, $1d, $81
+	.byte $1f, $85, $1b, $81, $1b, $81, $1d, $81, $1b, $81, $20, $81, $1b, $81, $1d, $81, $1b, $81, $1a, $81, $1b, $81, $51, $fc
+	.byte $50, $1d, $83, $7a, $51, $f6, $50, $1d, $7a, $51, $fa, $40, $1d, $81, $7a, $20, $81, $1d, $81, $50, $0c, $29, $27, $1b
+	.byte $18, $81, $1b, $81
+	.byte $41, $17
+	.word @song4ref17
+	.byte $7f, $94, $20, $81, $20, $81, $20, $81, $20, $81, $20, $20, $83, $20, $81, $22, $81, $24, $81, $20, $81, $22, $91, $7a
+	.byte $8c, $1d, $81, $1c, $81, $1d, $81, $51, $fb, $50, $24, $81, $7a, $51, $fd, $50, $24, $85, $7a, $24, $81, $50, $02, $30
+	.byte $2f, $81, $22, $81, $20, $81, $1d, $81, $51, $fb, $50, $22, $81, $7a, $51, $fd, $50, $22, $85, $7a, $22, $81, $50, $03
+	.byte $2e, $2d, $81, $20, $81, $1d, $81, $16, $81, $22, $85, $51, $fd, $70, $1b, $81, $7a, $51, $fd, $70, $1b, $81, $7a, $51
+	.byte $fe, $60, $24, $85, $7a, $24, $27, $24, $81, $20, $8b, $7f, $92, $37, $38, $8d, $00, $9d, $44, $00
+@song4ch1:
+	.byte $9f, $94
+@song4ref283:
+	.byte $14, $81, $1b, $81, $14, $81, $1b, $81, $13, $81, $1b, $81, $13, $81, $1b, $81, $11, $81, $1b, $81, $11, $81, $1b, $81
+@song4ref307:
+	.byte $0f, $81, $1b, $81, $0f, $81, $1b, $81
+	.byte $41, $08
+	.word @song4ref283
+@song4ref318:
+	.byte $15, $81, $1b, $81, $15, $81, $1b, $81, $19, $85, $00, $85, $1b, $85, $1b, $85
+@song4ref334:
+	.byte $16, $81, $1d, $81, $16, $81, $1d, $81, $15, $81, $1d, $81, $15, $81, $1d, $81, $14, $81, $1d, $81, $14, $81, $1d, $81
+	.byte $13, $81, $1d, $81, $13, $81, $1d
+@song4ref365:
+	.byte $81, $11, $81, $1d, $81, $11, $81, $1d, $81, $10, $81, $1c, $81, $10, $81, $1c, $81, $0f, $85, $00, $85, $1b, $85, $1b
+	.byte $85
+	.byte $41, $20
+	.word @song4ref283
+	.byte $41, $08
+	.word @song4ref283
+	.byte $41, $08
+	.word @song4ref318
+	.byte $41, $08
+	.word @song4ref334
+	.byte $41, $08
+	.word @song4ref334
+	.byte $1c, $85, $1d, $85, $1e, $85, $1f, $85, $1b, $81, $1b, $81, $18, $81, $1d, $91
+@song4ref421:
+	.byte $19, $85, $00, $85, $1b, $85, $00, $85, $14, $8d, $00, $8d, $9f, $44, $00
+@song4ch2:
+	.byte $9f, $8c
+@song4ref439:
+	.byte $14, $81, $20, $81, $14, $81, $20, $81, $13, $81, $1f, $81, $13, $81, $1f
+	.byte $41, $09
+	.word @song4ref365
+	.byte $41, $08
+	.word @song4ref307
+	.byte $41, $08
+	.word @song4ref439
+@song4ref463:
+	.byte $15, $81, $21, $81, $15, $81, $21, $81, $19
+@song4ref472:
+	.byte $81, $00, $89
+@song4ref475:
+	.byte $1b, $81, $00, $81, $1b, $81, $00, $81
+@song4ref483:
+	.byte $16, $81, $22, $81, $16, $81, $22, $81
+	.byte $41, $08
+	.word @song4ref463
+	.byte $41, $0f
+	.word @song4ref439
+	.byte $41, $11
+	.word @song4ref365
+	.byte $14
+	.byte $41, $0b
+	.word @song4ref472
+	.byte $41, $0f
+	.word @song4ref439
+	.byte $41, $09
+	.word @song4ref365
+	.byte $41, $08
+	.word @song4ref307
+	.byte $41, $08
+	.word @song4ref439
+	.byte $41, $08
+	.word @song4ref463
+	.byte $41, $08
+	.word @song4ref483
+	.byte $41, $08
+	.word @song4ref483
+	.byte $18, $81, $00, $81, $1a, $81, $00, $81
+	.byte $41, $08
+	.word @song4ref475
+	.byte $20, $81, $1b, $81, $00, $81, $1d, $89, $00, $85
+	.byte $41, $09
+	.word @song4ref421
+	.byte $85, $00, $95, $9f, $44, $00
+@song4ch3:
+@song4ref556:
+	.byte $9f, $9f, $9f, $9f, $9f, $9f, $9f, $9f
+	.byte $41, $08
+	.word @song4ref556
+	.byte $9f, $9f, $44, $00
+@song4ch4:
+	.byte $9f
+@song4ref573:
+	.byte $05, $81, $08, $81, $05, $81, $08, $81, $0b, $81, $17, $81, $0b, $81, $17, $81, $13, $81, $07, $81, $13, $81, $07, $81
+	.byte $12, $81, $16, $81, $12, $81, $16, $81
+	.byte $41, $08
+	.word @song4ref573
+@song4ref608:
+	.byte $0c, $81, $10, $81, $0c, $81, $10
+@song4ref615:
+	.byte $81, $1a, $85, $00, $85, $1a, $85, $1a, $85
+@song4ref624:
+	.byte $14, $81, $18, $81, $14, $81, $18, $81
+	.byte $41, $08
+	.word @song4ref608
+	.byte $41, $18
+	.word @song4ref573
+	.byte $0a, $81, $02, $81, $0a, $81, $02
+	.byte $41, $09
+	.word @song4ref615
+	.byte $41, $20
+	.word @song4ref573
+	.byte $08, $85, $03, $85, $19, $85, $03, $85, $18, $81, $18, $81
+	.byte $41, $08
+	.word @song4ref624
+	.byte $14, $81, $18, $81, $15, $85, $0e, $85, $16, $85, $17, $85, $05, $81, $08, $81, $05, $81, $07, $89, $00, $85, $09, $85
+	.byte $00, $85, $19, $85, $00, $85, $03, $85, $00, $85, $05, $85, $00, $85, $9f, $44, $00

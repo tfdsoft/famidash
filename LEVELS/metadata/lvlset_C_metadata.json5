@@ -113,6 +113,7 @@
 				},
 			]
 		},
+		/*
 		{
 			level: "madness",
 			lowerText: "MADNESS^",
@@ -139,6 +140,7 @@
 				},
 			]	
 		},
+		*/
 		{ 
             level: "feather",
             lowerText: "FEATHER",
@@ -462,7 +464,6 @@
             startingGroundColor: 0x0F,
             parallaxDisable: true,
 			maxFallSpeed_is_7: 0x01,
-			maxFallSpeed: 0x07,
 			objectOffsets: [
 				{
 					coordinates: [
@@ -1489,6 +1490,23 @@
 				},			
 			]
 		},
+		{
+            level: "finalfantasy",
+            lowerText: "FINAL FANTASY",
+            decoType: "DECO1",
+            spikeSet: "A",
+            blockSet: "A",
+            sawSet: "A",
+            difficulty: "DEMON",
+            stars: 10,
+            songID: "song_her_name_is_lady_cut",
+            startingGameMode: 0,
+            startingSpeed: 1,
+            startingBackgroundColor: 0x0F,
+            startingGroundColor: 0x0F,
+            parallaxDisable: true,
+			maxFallSpeed_is_7: 0x01,
+        },
 	],
 	globalObjectOffsets: [
 		/*	Format:
