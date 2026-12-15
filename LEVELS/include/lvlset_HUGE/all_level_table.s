@@ -39,7 +39,6 @@ _level_list_lo:
 	.byte .lobyte(level_data_groundtoretray)
 	.byte .lobyte(level_data_sonar)
 	.byte .lobyte(level_data_darkparadise)
-	.byte .lobyte(level_data_madness)
 	.byte .lobyte(level_data_feather)
 	.byte .lobyte(level_data_doubletripletrial)
 	.byte .lobyte(level_data_xmaschallenge)
@@ -214,7 +213,6 @@ _level_list_hi:
 	.byte .hibyte(level_data_groundtoretray) & $1F | $A0
 	.byte .hibyte(level_data_sonar) & $1F | $A0
 	.byte .hibyte(level_data_darkparadise) & $1F | $A0
-	.byte .hibyte(level_data_madness) & $1F | $A0
 	.byte .hibyte(level_data_feather) & $1F | $A0
 	.byte .hibyte(level_data_doubletripletrial) & $1F | $A0
 	.byte .hibyte(level_data_xmaschallenge) & $1F | $A0
@@ -389,7 +387,6 @@ _level_list_bank:
 	.byte .lobyte(level_data_groundtoretray >> 13)
 	.byte .lobyte(level_data_sonar >> 13)
 	.byte .lobyte(level_data_darkparadise >> 13)
-	.byte .lobyte(level_data_madness >> 13)
 	.byte .lobyte(level_data_feather >> 13)
 	.byte .lobyte(level_data_doubletripletrial >> 13)
 	.byte .lobyte(level_data_xmaschallenge >> 13)
@@ -672,7 +669,6 @@ _level_lengths_lo:
 	.byte .lobyte($000066)		; groundtoretray
 	.byte .lobyte($00008B)		; sonar
 	.byte .lobyte($000064)		; darkparadise
-	.byte .lobyte($00008B)		; madness
 	.byte .lobyte($000080)		; feather
 	.byte .lobyte($00003C)		; doubletripletrial
 	.byte .lobyte($000018)		; xmaschallenge
@@ -849,7 +845,6 @@ _level_lengths_md:
 	.byte .hibyte($000066)		; groundtoretray
 	.byte .hibyte($00008B)		; sonar
 	.byte .hibyte($000064)		; darkparadise
-	.byte .hibyte($00008B)		; madness
 	.byte .hibyte($000080)		; feather
 	.byte .hibyte($00003C)		; doubletripletrial
 	.byte .hibyte($000018)		; xmaschallenge
@@ -1026,7 +1021,6 @@ _level_lengths_hi:
 	.byte .bankbyte($000066)		; groundtoretray
 	.byte .bankbyte($00008B)		; sonar
 	.byte .bankbyte($000064)		; darkparadise
-	.byte .bankbyte($00008B)		; madness
 	.byte .bankbyte($000080)		; feather
 	.byte .bankbyte($00003C)		; doubletripletrial
 	.byte .bankbyte($000018)		; xmaschallenge

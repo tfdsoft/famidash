@@ -1871,6 +1871,7 @@
 			startingGroundColor: 0x01,
 			parallaxDisable: true
 		},
+		/*
 		{
 			level: "madness",
 			lowerText: "MADNESS^",
@@ -1897,6 +1898,7 @@
 				},
 			]	
 		},
+		*/
 		{ 
             level: "feather",
             lowerText: "FEATHER",
@@ -3494,7 +3496,7 @@
 		},
 		{
 			level: "worldlyadventures",
-			upperText: "WOR",
+			upperText: "WORLDLY",
 			lowerText: "ADVENTURES",
 			decoType: "DECO1",
 			spikeSet: "A",

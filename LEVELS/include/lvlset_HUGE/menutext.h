@@ -29,7 +29,7 @@ const char levelText18[ 9] = "CHROMATIC";
 const char levelText19[10] = "GENERATION";
 const char levelText1A[ 7] = "SCARLET";
 const char levelText1B[ 4] = "TINY";
-const char levelText1C[ 3] = "WOR";
+const char levelText1C[ 7] = "WORLDLY";
 const char levelText1D[ 7] = "THIS IS";
 const char levelText1E[ 9] = "FUNNYGAME";
 const char levelText1F[ 4] = "FIRE";
@@ -99,128 +99,127 @@ const char levelText5E[13] = "SPIKE OF DOOM";
 const char levelText5F[ 6] = "RETRAY";
 const char levelText60[ 5] = "SONAR";
 const char levelText61[13] = "DARK PARADISE";
-const char levelText62[ 8] = "MADNESS^";
-const char levelText63[ 7] = "FEATHER";
-const char levelText64[ 5] = "TRIAL";
-const char levelText65[11] = "SHORT KINGS";
-const char levelText66[ 9] = "NICKTOONS";
-const char levelText67[ 7] = "DOLPHIN";
-const char levelText68[10] = "LEVEL EASY";
-const char levelText69[ 6] = "BASIC4";
-const char levelText6A[ 5] = "NINOX";
-const char levelText6B[ 6] = "BASIC6";
-const char levelText6C[11] = "IN A FOREST";
-const char levelText6D[ 7] = "DREAMER";
-const char levelText6E[ 8] = "ILLUSION";
-const char levelText6F[10] = "THIS LEVEL";
-const char levelText70[ 6] = "BASIC7";
-const char levelText71[13] = "STORY MADNESS";
-const char levelText72[ 5] = "SPACE";
-const char levelText73[ 9] = "CHRISTMAS";
-const char levelText74[10] = "OUTERSPACE";
-const char levelText75[11] = "DESTRUCTION";
-const char levelText76[ 6] = "CHIPPE";
-const char levelText77[ 7] = "SUBZERO";
-const char levelText78[ 9] = "MOONLIGHT";
-const char levelText79[11] = "FOFII FOFII";
-const char levelText7A[12] = "PAYMENT TYPE";
-const char levelText7B[ 6] = "BASIC8";
-const char levelText7C[10] = "PYROPHORIC";
-const char levelText7D[ 9] = "CRYOGENIC";
-const char levelText7E[10] = "EXPEDITION";
-const char levelText7F[ 6] = "OCEANE";
-const char levelText80[ 7] = "ENDGAME";
-const char levelText81[13] = "REINCARNATION";
-const char levelText82[ 5] = "RETRO";
-const char levelText83[ 5] = "SURGE";
-const char levelText84[ 5] = "TUNES";
-const char levelText85[10] = "KAPPACLYSM";
-const char levelText86[ 8] = "MY LEVEL";
-const char levelText87[ 8] = "SUNSHINE";
-const char levelText88[10] = "REVOLUTION";
-const char levelText89[ 7] = "HOLIDAY";
-const char levelText8A[ 4] = "AURA";
-const char levelText8B[ 4] = "DUST";
-const char levelText8C[ 4] = "ROTD";
-const char levelText8D[ 4] = "RACE";
-const char levelText8E[12] = "FACTORY TIME";
-const char levelText8F[14] = "THE STEAMWORKS";
-const char levelText90[ 4] = "EASY";
-const char levelText91[ 7] = "VICTORY";
-const char levelText92[ 5] = "CAVER";
-const char levelText93[10] = "POWER TRIP";
-const char levelText94[ 9] = "THE WOODS";
-const char levelText95[13] = "RAINING TACOS";
-const char levelText96[ 8] = "OVERAWED";
-const char levelText97[ 6] = "BUT NO";
-const char levelText98[ 7] = "TYLENOL";
-const char levelText99[ 5] = "GREIF";
-const char levelText9A[ 7] = "BASIC10";
-const char levelText9B[ 4] = "MARS";
-const char levelText9C[ 5] = "UNITY";
-const char levelText9D[ 6] = "AKRILE";
-const char levelText9E[ 8] = "ODDITIES";
-const char levelText9F[ 7] = "VIOLINS";
-const char levelTextA0[ 4] = "CITY";
-const char levelTextA1[ 9] = "DASTARDLY";
-const char levelTextA2[ 7] = "TROLLED";
-const char levelTextA3[ 9] = "BIRDBRAIN";
-const char levelTextA4[10] = "EASY LEVEL";
-const char levelTextA5[ 6] = "TETRIX";
-const char levelTextA6[ 9] = "HIGH LIFE";
-const char levelTextA7[10] = "EXCITEMENT";
-const char levelTextA8[ 4] = "ROAD";
-const char levelTextA9[ 9] = "NIGHTMARE";
-const char levelTextAA[ 4] = "PARK";
-const char levelTextAB[ 1] = "X";
-const char levelTextAC[11] = "PROBLEMATIC";
-const char levelTextAD[ 7] = "CIRCLES";
-const char levelTextAE[ 7] = "BLASTER";
-const char levelTextAF[ 6] = "DECODE";
-const char levelTextB0[10] = "DEATH MOON";
-const char levelTextB1[13] = "CLUTTERFUNK 2";
-const char levelTextB2[ 6] = "MOTION";
-const char levelTextB3[11] = "SPEED RACER";
-const char levelTextB4[ 4] = "RUSH";
-const char levelTextB5[ 7] = "RESPITE";
-const char levelTextB6[12] = "CHAOZ IMPACT";
-const char levelTextB7[10] = "SUNSLAMMER";
-const char levelTextB8[11] = "SHENANIGANS";
-const char levelTextB9[11] = "TRY THIS GD";
-const char levelTextBA[11] = "GOLDEN HAZE";
-const char levelTextBB[ 4] = "HELL";
-const char levelTextBC[ 9] = "GAME OVER";
-const char levelTextBD[13] = "SOLAR CIRCLES";
-const char levelTextBE[ 5] = "LIGHT";
-const char levelTextBF[ 6] = "TEMPLE";
-const char levelTextC0[ 9] = "TOE II V2";
-const char levelTextC1[11] = "PG CLUBSTEP";
-const char levelTextC2[13] = "THERMODYNAMIX";
-const char levelTextC3[11] = "AZURONXOLAX";
-const char levelTextC4[ 9] = "FAIRYDUST";
-const char levelTextC5[10] = "JAWBREAKER";
-const char levelTextC6[11] = "FUTURE FUNK";
-const char levelTextC7[10] = "DENOUEMENT";
-const char levelTextC8[ 9] = "STALEMATE";
-const char levelTextC9[ 2] = "8O";
-const char levelTextCA[ 9] = "ACROPOLIS";
-const char levelTextCB[ 2] = "HI";
-const char levelTextCC[ 3] = "EON";
-const char levelTextCD[ 9] = "LANDSCAPE";
-const char levelTextCE[ 8] = "DIABLO X";
-const char levelTextCF[10] = "SONIC WAVE";
-const char levelTextD0[ 4] = "STYX";
-const char levelTextD1[ 9] = "CATACLYSM";
-const char levelTextD2[ 9] = "AFTERMATH";
-const char levelTextD3[ 9] = "WCROPOLIX";
-const char levelTextD4[11] = "SHARDSCAPES";
-const char levelTextD5[ 6] = "111 RG";
-const char levelTextD6[14] = "SLAUGHTERHOUSE";
-const char levelTextD7[ 6] = "KRATOS";
-const char levelTextD8[10] = "NULLSCAPES";
-const char levelTextD9[ 9] = "EVERY END";
-const char levelTextDA[10] = "HELIOPOLIS";
-const char levelTextDB[10] = "LUCKY DRAW";
+const char levelText62[ 7] = "FEATHER";
+const char levelText63[ 5] = "TRIAL";
+const char levelText64[11] = "SHORT KINGS";
+const char levelText65[ 9] = "NICKTOONS";
+const char levelText66[ 7] = "DOLPHIN";
+const char levelText67[10] = "LEVEL EASY";
+const char levelText68[ 6] = "BASIC4";
+const char levelText69[ 5] = "NINOX";
+const char levelText6A[ 6] = "BASIC6";
+const char levelText6B[11] = "IN A FOREST";
+const char levelText6C[ 7] = "DREAMER";
+const char levelText6D[ 8] = "ILLUSION";
+const char levelText6E[10] = "THIS LEVEL";
+const char levelText6F[ 6] = "BASIC7";
+const char levelText70[13] = "STORY MADNESS";
+const char levelText71[ 5] = "SPACE";
+const char levelText72[ 9] = "CHRISTMAS";
+const char levelText73[10] = "OUTERSPACE";
+const char levelText74[11] = "DESTRUCTION";
+const char levelText75[ 6] = "CHIPPE";
+const char levelText76[ 7] = "SUBZERO";
+const char levelText77[ 9] = "MOONLIGHT";
+const char levelText78[11] = "FOFII FOFII";
+const char levelText79[12] = "PAYMENT TYPE";
+const char levelText7A[ 6] = "BASIC8";
+const char levelText7B[10] = "PYROPHORIC";
+const char levelText7C[ 9] = "CRYOGENIC";
+const char levelText7D[10] = "EXPEDITION";
+const char levelText7E[ 6] = "OCEANE";
+const char levelText7F[ 7] = "ENDGAME";
+const char levelText80[13] = "REINCARNATION";
+const char levelText81[ 5] = "RETRO";
+const char levelText82[ 5] = "SURGE";
+const char levelText83[ 5] = "TUNES";
+const char levelText84[10] = "KAPPACLYSM";
+const char levelText85[ 8] = "MY LEVEL";
+const char levelText86[ 8] = "SUNSHINE";
+const char levelText87[10] = "REVOLUTION";
+const char levelText88[ 7] = "HOLIDAY";
+const char levelText89[ 4] = "AURA";
+const char levelText8A[ 4] = "DUST";
+const char levelText8B[ 4] = "ROTD";
+const char levelText8C[ 4] = "RACE";
+const char levelText8D[12] = "FACTORY TIME";
+const char levelText8E[14] = "THE STEAMWORKS";
+const char levelText8F[ 4] = "EASY";
+const char levelText90[ 7] = "VICTORY";
+const char levelText91[ 5] = "CAVER";
+const char levelText92[10] = "POWER TRIP";
+const char levelText93[ 9] = "THE WOODS";
+const char levelText94[13] = "RAINING TACOS";
+const char levelText95[ 8] = "OVERAWED";
+const char levelText96[ 6] = "BUT NO";
+const char levelText97[ 7] = "TYLENOL";
+const char levelText98[ 5] = "GREIF";
+const char levelText99[ 7] = "BASIC10";
+const char levelText9A[ 4] = "MARS";
+const char levelText9B[ 5] = "UNITY";
+const char levelText9C[ 6] = "AKRILE";
+const char levelText9D[ 8] = "ODDITIES";
+const char levelText9E[ 7] = "VIOLINS";
+const char levelText9F[ 4] = "CITY";
+const char levelTextA0[ 9] = "DASTARDLY";
+const char levelTextA1[ 7] = "TROLLED";
+const char levelTextA2[ 9] = "BIRDBRAIN";
+const char levelTextA3[10] = "EASY LEVEL";
+const char levelTextA4[ 6] = "TETRIX";
+const char levelTextA5[ 9] = "HIGH LIFE";
+const char levelTextA6[10] = "EXCITEMENT";
+const char levelTextA7[ 4] = "ROAD";
+const char levelTextA8[ 9] = "NIGHTMARE";
+const char levelTextA9[ 4] = "PARK";
+const char levelTextAA[ 1] = "X";
+const char levelTextAB[11] = "PROBLEMATIC";
+const char levelTextAC[ 7] = "CIRCLES";
+const char levelTextAD[ 7] = "BLASTER";
+const char levelTextAE[ 6] = "DECODE";
+const char levelTextAF[10] = "DEATH MOON";
+const char levelTextB0[13] = "CLUTTERFUNK 2";
+const char levelTextB1[ 6] = "MOTION";
+const char levelTextB2[11] = "SPEED RACER";
+const char levelTextB3[ 4] = "RUSH";
+const char levelTextB4[ 7] = "RESPITE";
+const char levelTextB5[12] = "CHAOZ IMPACT";
+const char levelTextB6[10] = "SUNSLAMMER";
+const char levelTextB7[11] = "SHENANIGANS";
+const char levelTextB8[11] = "TRY THIS GD";
+const char levelTextB9[11] = "GOLDEN HAZE";
+const char levelTextBA[ 4] = "HELL";
+const char levelTextBB[ 9] = "GAME OVER";
+const char levelTextBC[13] = "SOLAR CIRCLES";
+const char levelTextBD[ 5] = "LIGHT";
+const char levelTextBE[ 6] = "TEMPLE";
+const char levelTextBF[ 9] = "TOE II V2";
+const char levelTextC0[11] = "PG CLUBSTEP";
+const char levelTextC1[13] = "THERMODYNAMIX";
+const char levelTextC2[11] = "AZURONXOLAX";
+const char levelTextC3[ 9] = "FAIRYDUST";
+const char levelTextC4[10] = "JAWBREAKER";
+const char levelTextC5[11] = "FUTURE FUNK";
+const char levelTextC6[10] = "DENOUEMENT";
+const char levelTextC7[ 9] = "STALEMATE";
+const char levelTextC8[ 2] = "8O";
+const char levelTextC9[ 9] = "ACROPOLIS";
+const char levelTextCA[ 2] = "HI";
+const char levelTextCB[ 3] = "EON";
+const char levelTextCC[ 9] = "LANDSCAPE";
+const char levelTextCD[ 8] = "DIABLO X";
+const char levelTextCE[10] = "SONIC WAVE";
+const char levelTextCF[ 4] = "STYX";
+const char levelTextD0[ 9] = "CATACLYSM";
+const char levelTextD1[ 9] = "AFTERMATH";
+const char levelTextD2[ 9] = "WCROPOLIX";
+const char levelTextD3[11] = "SHARDSCAPES";
+const char levelTextD4[ 6] = "111 RG";
+const char levelTextD5[14] = "SLAUGHTERHOUSE";
+const char levelTextD6[ 6] = "KRATOS";
+const char levelTextD7[10] = "NULLSCAPES";
+const char levelTextD8[ 9] = "EVERY END";
+const char levelTextD9[10] = "HELIOPOLIS";
+const char levelTextDA[10] = "LUCKY DRAW";
 
 
 extern const uint8_t levelTextsUpper_lo[];
@@ -262,7 +261,6 @@ const uint8_t levelTextsUpperSize[] = {
 	sizeof(levelText0B),
 	0,
 	sizeof(levelText0C),
-	0,
 	0,
 	0,
 	0,
@@ -442,8 +440,8 @@ const uint8_t levelTextsLowerSize[] = {
 	sizeof(levelText61),
 	sizeof(levelText62),
 	sizeof(levelText63),
-	sizeof(levelText64),
 	sizeof(levelText5C),
+	sizeof(levelText64),
 	sizeof(levelText65),
 	sizeof(levelText66),
 	sizeof(levelText67),
@@ -454,8 +452,8 @@ const uint8_t levelTextsLowerSize[] = {
 	sizeof(levelText6C),
 	sizeof(levelText6D),
 	sizeof(levelText6E),
-	sizeof(levelText6F),
 	sizeof(levelText4D),
+	sizeof(levelText6F),
 	sizeof(levelText70),
 	sizeof(levelText71),
 	sizeof(levelText72),
@@ -477,8 +475,8 @@ const uint8_t levelTextsLowerSize[] = {
 	sizeof(levelText82),
 	sizeof(levelText83),
 	sizeof(levelText84),
-	sizeof(levelText85),
 	sizeof(levelText4D),
+	sizeof(levelText85),
 	sizeof(levelText86),
 	sizeof(levelText87),
 	sizeof(levelText88),
@@ -488,8 +486,8 @@ const uint8_t levelTextsLowerSize[] = {
 	sizeof(levelText8C),
 	sizeof(levelText8D),
 	sizeof(levelText8E),
+	sizeof(levelText7D),
 	sizeof(levelText8F),
-	sizeof(levelText7E),
 	sizeof(levelText90),
 	sizeof(levelText91),
 	sizeof(levelText92),
@@ -507,8 +505,8 @@ const uint8_t levelTextsLowerSize[] = {
 	sizeof(levelText9E),
 	sizeof(levelText9F),
 	sizeof(levelTextA0),
+	sizeof(levelText63),
 	sizeof(levelTextA1),
-	sizeof(levelText64),
 	sizeof(levelTextA2),
 	sizeof(levelTextA3),
 	sizeof(levelTextA4),
@@ -517,9 +515,9 @@ const uint8_t levelTextsLowerSize[] = {
 	sizeof(levelTextA7),
 	sizeof(levelTextA8),
 	sizeof(levelTextA9),
-	sizeof(levelTextAA),
-	sizeof(levelTextAA),
+	sizeof(levelTextA9),
 	sizeof(levelText49),
+	sizeof(levelTextAA),
 	sizeof(levelTextAB),
 	sizeof(levelTextAC),
 	sizeof(levelTextAD),
@@ -531,8 +529,8 @@ const uint8_t levelTextsLowerSize[] = {
 	sizeof(levelTextB3),
 	sizeof(levelTextB4),
 	sizeof(levelTextB5),
-	sizeof(levelTextB6),
 	sizeof(levelText41),
+	sizeof(levelTextB6),
 	sizeof(levelTextB7),
 	sizeof(levelTextB8),
 	sizeof(levelTextB9),
@@ -541,18 +539,18 @@ const uint8_t levelTextsLowerSize[] = {
 	sizeof(levelTextBC),
 	sizeof(levelTextBD),
 	sizeof(levelTextBE),
+	sizeof(levelText7B),
 	sizeof(levelTextBF),
-	sizeof(levelText7C),
+	sizeof(levelTextBE),
 	sizeof(levelTextC0),
-	sizeof(levelTextBF),
-	sizeof(levelTextC1),
 	sizeof(levelText4E),
+	sizeof(levelTextC1),
+	sizeof(levelText7C),
 	sizeof(levelTextC2),
-	sizeof(levelText7D),
-	sizeof(levelTextC3),
-	sizeof(levelTextBF),
-	sizeof(levelTextBF),
+	sizeof(levelTextBE),
+	sizeof(levelTextBE),
 	sizeof(levelText23),
+	sizeof(levelTextC3),
 	sizeof(levelTextC4),
 	sizeof(levelTextC5),
 	sizeof(levelTextC6),
@@ -565,12 +563,12 @@ const uint8_t levelTextsLowerSize[] = {
 	sizeof(levelTextCD),
 	sizeof(levelTextCE),
 	sizeof(levelTextCF),
-	sizeof(levelTextD0),
 	sizeof(levelText27),
+	sizeof(levelTextD0),
 	sizeof(levelTextD1),
 	sizeof(levelTextD2),
-	sizeof(levelTextD3),
 	sizeof(levelText4E),
+	sizeof(levelTextD3),
 	sizeof(levelTextD4),
 	sizeof(levelTextD5),
 	sizeof(levelTextD6),
@@ -578,5 +576,4 @@ const uint8_t levelTextsLowerSize[] = {
 	sizeof(levelTextD8),
 	sizeof(levelTextD9),
 	sizeof(levelTextDA),
-	sizeof(levelTextDB),
 };

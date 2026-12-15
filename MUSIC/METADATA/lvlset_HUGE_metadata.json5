@@ -340,13 +340,13 @@
 			originalArtist: "Waterflame",
 			coveringArtist: ["ElAngel378", "Crafty Jumper"],
 		},
+		/*
 		{
 			fmsSongName: "C Madness",
 			lowerText: "C MADNESS",
 			originalArtist: ["FBound  Lunar", "Crafty Jumper"],
 			coveringArtist: ["Zenith302", "UserSniper", "NerdBoy628"]
 		},
-		/*
 		{
 			fmsSongName: "candyland",
 			lowerText: "CANDYLAND",

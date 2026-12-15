@@ -5,7 +5,7 @@
 
 .export _levelTextsUpper_lo, _levelTextsUpper_hi, _levelTextsLower_lo, _levelTextsLower_hi
 
-.repeat 220, I
+.repeat 219, I
 .import .ident(.sprintf("_levelText%02X", I))
 .endrepeat
 
@@ -42,7 +42,6 @@ _levelTextsUpper_lo:
 .byte	<_levelText0B
 .byte	0
 .byte	<_levelText0C
-.byte	0
 .byte	0
 .byte	0
 .byte	0
@@ -217,7 +216,6 @@ _levelTextsUpper_hi:
 .byte	>_levelText0B
 .byte	0
 .byte	>_levelText0C
-.byte	0
 .byte	0
 .byte	0
 .byte	0
@@ -396,8 +394,8 @@ _levelTextsLower_lo:
 .byte	<_levelText61
 .byte	<_levelText62
 .byte	<_levelText63
-.byte	<_levelText64
 .byte	<_levelText5C
+.byte	<_levelText64
 .byte	<_levelText65
 .byte	<_levelText66
 .byte	<_levelText67
@@ -408,8 +406,8 @@ _levelTextsLower_lo:
 .byte	<_levelText6C
 .byte	<_levelText6D
 .byte	<_levelText6E
-.byte	<_levelText6F
 .byte	<_levelText4D
+.byte	<_levelText6F
 .byte	<_levelText70
 .byte	<_levelText71
 .byte	<_levelText72
@@ -431,8 +429,8 @@ _levelTextsLower_lo:
 .byte	<_levelText82
 .byte	<_levelText83
 .byte	<_levelText84
-.byte	<_levelText85
 .byte	<_levelText4D
+.byte	<_levelText85
 .byte	<_levelText86
 .byte	<_levelText87
 .byte	<_levelText88
@@ -442,8 +440,8 @@ _levelTextsLower_lo:
 .byte	<_levelText8C
 .byte	<_levelText8D
 .byte	<_levelText8E
+.byte	<_levelText7D
 .byte	<_levelText8F
-.byte	<_levelText7E
 .byte	<_levelText90
 .byte	<_levelText91
 .byte	<_levelText92
@@ -461,8 +459,8 @@ _levelTextsLower_lo:
 .byte	<_levelText9E
 .byte	<_levelText9F
 .byte	<_levelTextA0
+.byte	<_levelText63
 .byte	<_levelTextA1
-.byte	<_levelText64
 .byte	<_levelTextA2
 .byte	<_levelTextA3
 .byte	<_levelTextA4
@@ -471,9 +469,9 @@ _levelTextsLower_lo:
 .byte	<_levelTextA7
 .byte	<_levelTextA8
 .byte	<_levelTextA9
-.byte	<_levelTextAA
-.byte	<_levelTextAA
+.byte	<_levelTextA9
 .byte	<_levelText49
+.byte	<_levelTextAA
 .byte	<_levelTextAB
 .byte	<_levelTextAC
 .byte	<_levelTextAD
@@ -485,8 +483,8 @@ _levelTextsLower_lo:
 .byte	<_levelTextB3
 .byte	<_levelTextB4
 .byte	<_levelTextB5
-.byte	<_levelTextB6
 .byte	<_levelText41
+.byte	<_levelTextB6
 .byte	<_levelTextB7
 .byte	<_levelTextB8
 .byte	<_levelTextB9
@@ -495,18 +493,18 @@ _levelTextsLower_lo:
 .byte	<_levelTextBC
 .byte	<_levelTextBD
 .byte	<_levelTextBE
+.byte	<_levelText7B
 .byte	<_levelTextBF
-.byte	<_levelText7C
+.byte	<_levelTextBE
 .byte	<_levelTextC0
-.byte	<_levelTextBF
-.byte	<_levelTextC1
 .byte	<_levelText4E
+.byte	<_levelTextC1
+.byte	<_levelText7C
 .byte	<_levelTextC2
-.byte	<_levelText7D
-.byte	<_levelTextC3
-.byte	<_levelTextBF
-.byte	<_levelTextBF
+.byte	<_levelTextBE
+.byte	<_levelTextBE
 .byte	<_levelText23
+.byte	<_levelTextC3
 .byte	<_levelTextC4
 .byte	<_levelTextC5
 .byte	<_levelTextC6
@@ -519,12 +517,12 @@ _levelTextsLower_lo:
 .byte	<_levelTextCD
 .byte	<_levelTextCE
 .byte	<_levelTextCF
-.byte	<_levelTextD0
 .byte	<_levelText27
+.byte	<_levelTextD0
 .byte	<_levelTextD1
 .byte	<_levelTextD2
-.byte	<_levelTextD3
 .byte	<_levelText4E
+.byte	<_levelTextD3
 .byte	<_levelTextD4
 .byte	<_levelTextD5
 .byte	<_levelTextD6
@@ -532,7 +530,6 @@ _levelTextsLower_lo:
 .byte	<_levelTextD8
 .byte	<_levelTextD9
 .byte	<_levelTextDA
-.byte	<_levelTextDB
 
 _levelTextsLower_hi:
 .byte	>_levelText41
@@ -571,8 +568,8 @@ _levelTextsLower_hi:
 .byte	>_levelText61
 .byte	>_levelText62
 .byte	>_levelText63
-.byte	>_levelText64
 .byte	>_levelText5C
+.byte	>_levelText64
 .byte	>_levelText65
 .byte	>_levelText66
 .byte	>_levelText67
@@ -583,8 +580,8 @@ _levelTextsLower_hi:
 .byte	>_levelText6C
 .byte	>_levelText6D
 .byte	>_levelText6E
-.byte	>_levelText6F
 .byte	>_levelText4D
+.byte	>_levelText6F
 .byte	>_levelText70
 .byte	>_levelText71
 .byte	>_levelText72
@@ -606,8 +603,8 @@ _levelTextsLower_hi:
 .byte	>_levelText82
 .byte	>_levelText83
 .byte	>_levelText84
-.byte	>_levelText85
 .byte	>_levelText4D
+.byte	>_levelText85
 .byte	>_levelText86
 .byte	>_levelText87
 .byte	>_levelText88
@@ -617,8 +614,8 @@ _levelTextsLower_hi:
 .byte	>_levelText8C
 .byte	>_levelText8D
 .byte	>_levelText8E
+.byte	>_levelText7D
 .byte	>_levelText8F
-.byte	>_levelText7E
 .byte	>_levelText90
 .byte	>_levelText91
 .byte	>_levelText92
@@ -636,8 +633,8 @@ _levelTextsLower_hi:
 .byte	>_levelText9E
 .byte	>_levelText9F
 .byte	>_levelTextA0
+.byte	>_levelText63
 .byte	>_levelTextA1
-.byte	>_levelText64
 .byte	>_levelTextA2
 .byte	>_levelTextA3
 .byte	>_levelTextA4
@@ -646,9 +643,9 @@ _levelTextsLower_hi:
 .byte	>_levelTextA7
 .byte	>_levelTextA8
 .byte	>_levelTextA9
-.byte	>_levelTextAA
-.byte	>_levelTextAA
+.byte	>_levelTextA9
 .byte	>_levelText49
+.byte	>_levelTextAA
 .byte	>_levelTextAB
 .byte	>_levelTextAC
 .byte	>_levelTextAD
@@ -660,8 +657,8 @@ _levelTextsLower_hi:
 .byte	>_levelTextB3
 .byte	>_levelTextB4
 .byte	>_levelTextB5
-.byte	>_levelTextB6
 .byte	>_levelText41
+.byte	>_levelTextB6
 .byte	>_levelTextB7
 .byte	>_levelTextB8
 .byte	>_levelTextB9
@@ -670,18 +667,18 @@ _levelTextsLower_hi:
 .byte	>_levelTextBC
 .byte	>_levelTextBD
 .byte	>_levelTextBE
+.byte	>_levelText7B
 .byte	>_levelTextBF
-.byte	>_levelText7C
+.byte	>_levelTextBE
 .byte	>_levelTextC0
-.byte	>_levelTextBF
-.byte	>_levelTextC1
 .byte	>_levelText4E
+.byte	>_levelTextC1
+.byte	>_levelText7C
 .byte	>_levelTextC2
-.byte	>_levelText7D
-.byte	>_levelTextC3
-.byte	>_levelTextBF
-.byte	>_levelTextBF
+.byte	>_levelTextBE
+.byte	>_levelTextBE
 .byte	>_levelText23
+.byte	>_levelTextC3
 .byte	>_levelTextC4
 .byte	>_levelTextC5
 .byte	>_levelTextC6
@@ -694,12 +691,12 @@ _levelTextsLower_hi:
 .byte	>_levelTextCD
 .byte	>_levelTextCE
 .byte	>_levelTextCF
-.byte	>_levelTextD0
 .byte	>_levelText27
+.byte	>_levelTextD0
 .byte	>_levelTextD1
 .byte	>_levelTextD2
-.byte	>_levelTextD3
 .byte	>_levelText4E
+.byte	>_levelTextD3
 .byte	>_levelTextD4
 .byte	>_levelTextD5
 .byte	>_levelTextD6
@@ -707,4 +704,3 @@ _levelTextsLower_hi:
 .byte	>_levelTextD8
 .byte	>_levelTextD9
 .byte	>_levelTextDA
-.byte	>_levelTextDB
