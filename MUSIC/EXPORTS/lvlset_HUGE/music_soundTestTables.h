@@ -93,196 +93,198 @@ const char musicSoundTestString57[12] = "OF$LIGHT$PT3";
 const char musicSoundTestString58[ 7] = "HEV$MIX";
 const char musicSoundTestString59[10] = "BLACKLIGHT";
 const char musicSoundTestString5A[ 7] = "ALT$CUT";
-const char musicSoundTestString5B[13] = "VICTORY$REMIX";
-const char musicSoundTestString5C[ 8] = "CARELESS";
-const char musicSoundTestString5D[13] = "CHAOZ$FANTASY";
-const char musicSoundTestString5E[12] = "CHAOZ$IMPACT";
-const char musicSoundTestString5F[ 9] = "CHECK$OUT";
-const char musicSoundTestString60[ 5] = "REMIX";
-const char musicSoundTestString61[13] = "CLUTTERFUNK$2";
-const char musicSoundTestString62[14] = "COSMIC$DOLPHIN";
-const char musicSoundTestString63[ 9] = "CRYOGENIC";
-const char musicSoundTestString64[11] = "THE$VIOLINS";
-const char musicSoundTestString65[10] = "DEATH$MOON";
-const char musicSoundTestString66[ 9] = "DEEP$SWIM";
-const char musicSoundTestString67[10] = "RICHARDSON";
-const char musicSoundTestString68[ 5] = "NIGHT";
-const char musicSoundTestString69[ 6] = "8O$CUT";
-const char musicSoundTestString6A[10] = "MY$VERSION";
-const char musicSoundTestString6B[ 7] = "ENDGAME";
-const char musicSoundTestString6C[10] = "ENDORPHINS";
-const char musicSoundTestString6D[ 6] = "PART$1";
-const char musicSoundTestString6E[ 6] = "PART$2";
-const char musicSoundTestString6F[10] = "EXCITEMENT";
-const char musicSoundTestString70[12] = "FACTORY$TIME";
-const char musicSoundTestString71[ 9] = "FAIRYDUST";
-const char musicSoundTestString72[ 7] = "FANTASY";
-const char musicSoundTestString73[12] = "FINAL$BATTLE";
-const char musicSoundTestString74[ 9] = "FIRE$AURA";
-const char musicSoundTestString75[ 4] = "FLOW";
-const char musicSoundTestString76[13] = "WCROPOLIX$CUT";
-const char musicSoundTestString77[14] = "GLITCH$GREMLIN";
-const char musicSoundTestString78[ 5] = "GLORY";
-const char musicSoundTestString79[ 3] = "CUT";
-const char musicSoundTestString7A[ 6] = "RETRAY";
-const char musicSoundTestString7B[ 5] = "SPACE";
-const char musicSoundTestString7C[13] = "HAUNTED$WOODS";
-const char musicSoundTestString7D[10] = "HOLOGRAPHY";
-const char musicSoundTestString7E[12] = "INFILTRATION";
-const char musicSoundTestString7F[ 5] = "POWER";
-const char musicSoundTestString80[10] = "JAWBREAKER";
-const char musicSoundTestString81[12] = "SUNSHINE$CUT";
-const char musicSoundTestString82[ 8] = "KESOBOMB";
-const char musicSoundTestString83[ 6] = "KRATOS";
-const char musicSoundTestString84[ 4] = "LOAD";
-const char musicSoundTestString85[ 4] = "LOST";
-const char musicSoundTestString86[11] = "MAGIC$TOUCH";
-const char musicSoundTestString87[12] = "RAINBOW$ROAD";
-const char musicSoundTestString88[ 8] = "MELTDOWN";
-const char musicSoundTestString89[ 9] = "MEOWSTUFF";
-const char musicSoundTestString8A[ 5] = "VOL$3";
-const char musicSoundTestString8B[ 8] = "MIDNIGHT";
-const char musicSoundTestString8C[13] = "NEW$DASH$CITY";
-const char musicSoundTestString8D[12] = "NINE$CIRCLES";
-const char musicSoundTestString8E[ 5] = "NINOX";
-const char musicSoundTestString8F[11] = "OFF$TO$MARS";
-const char musicSoundTestString90[ 9] = "EVOLUTION";
-const char musicSoundTestString91[10] = "POWER$TRIP";
-const char musicSoundTestString92[11] = "PROBLEMATIC";
-const char musicSoundTestString93[ 7] = "PURSUIT";
-const char musicSoundTestString94[12] = "LEGACY$REMIX";
-const char musicSoundTestString95[13] = "PYROPHORIC$XL";
-const char musicSoundTestString96[ 7] = "TYLENOL";
-const char musicSoundTestString97[13] = "RAINING$TACOS";
-const char musicSoundTestString98[12] = "PAYMENT$TYPE";
-const char musicSoundTestString99[ 7] = "INFERNO";
-const char musicSoundTestString9A[ 9] = "SLOW$DOWN";
-const char musicSoundTestString9B[ 4] = "SNOW";
-const char musicSoundTestString9C[10] = "SOLAR$WIND";
-const char musicSoundTestString9D[11] = "IN$A$FOREST";
-const char musicSoundTestString9E[13] = "SONIC$BLASTER";
-const char musicSoundTestString9F[12] = "SPACE$BATTLE";
-const char musicSoundTestStringA0[ 9] = "GREIF$CUT";
-const char musicSoundTestStringA1[ 9] = "MADNESS$2";
-const char musicSoundTestStringA2[ 8] = "ODDITIES";
-const char musicSoundTestStringA3[10] = "SUNSLAMMER";
-const char musicSoundTestStringA4[ 9] = "SUPERNOVA";
-const char musicSoundTestStringA5[12] = "TETRIS$REMIX";
-const char musicSoundTestStringA6[ 9] = "THE$ANGEL";
-const char musicSoundTestStringA7[ 7] = "OF$TIME";
-const char musicSoundTestStringA8[12] = "THE$EXPLORER";
-const char musicSoundTestStringA9[11] = "ACHERON$CUT";
-const char musicSoundTestStringAA[10] = "TINY$TUNES";
-const char musicSoundTestStringAB[ 8] = "TRY$THIS";
-const char musicSoundTestStringAC[11] = "DESTRUCTION";
-const char musicSoundTestStringAD[ 5] = "UNITY";
-const char musicSoundTestStringAE[13] = "FUTUREFUNKPT1";
-const char musicSoundTestStringAF[13] = "FUTUREFUNKPT2";
-const char musicSoundTestStringB0[ 4] = "RACE";
-const char musicSoundTestStringB1[ 8] = "WINDFALL";
-const char musicSoundTestStringB2[11] = "XENOGENESIS";
-const char musicSoundTestStringB3[ 7] = "TROLLED";
-const char musicSoundTestStringB4[ 6] = "ROBTOP";
-const char musicSoundTestStringB5[12] = "FOREVERBOUND";
-const char musicSoundTestStringB6[ 4] = "DJVI";
-const char musicSoundTestStringB7[ 4] = "STEP";
-const char musicSoundTestStringB8[10] = "WATERFLAME";
-const char musicSoundTestStringB9[ 7] = "DJ$NATE";
-const char musicSoundTestStringBA[ 4] = "F777";
-const char musicSoundTestStringBB[ 3] = "MDK";
-const char musicSoundTestStringBC[ 6] = "HINKIK";
-const char musicSoundTestStringBD[13] = "KEVIN$MACLEOD";
-const char musicSoundTestStringBE[12] = "OCULARNEBULA";
-const char musicSoundTestStringBF[11] = "ELITEFERREX";
-const char musicSoundTestStringC0[13] = "ACID$NOTATION";
-const char musicSoundTestStringC1[10] = "BEE$HUNTER";
-const char musicSoundTestStringC2[13] = "SEAGLOWINGPRO";
-const char musicSoundTestStringC3[ 9] = "DIMRAIN47";
-const char musicSoundTestStringC4[11] = "JAMIE$PAIGE";
-const char musicSoundTestStringC5[ 6] = "RUKKUS";
-const char musicSoundTestStringC6[11] = "MARK$HADLEY";
-const char musicSoundTestStringC7[10] = "SPAZEMUSIC";
-const char musicSoundTestStringC8[ 9] = "PARAGONX9";
-const char musicSoundTestStringC9[12] = "MADHOUSEDUDE";
-const char musicSoundTestStringCA[10] = "MEGAWOLF77";
-const char musicSoundTestStringCB[10] = "NERDBOY628";
-const char musicSoundTestStringCC[11] = "SOUNDHOLICK";
-const char musicSoundTestStringCD[ 9] = "WINDOWS96";
-const char musicSoundTestStringCE[ 9] = "LCHAVASSE";
-const char musicSoundTestStringCF[ 8] = "REINNBOW";
-const char musicSoundTestStringD0[ 7] = "JOMEKKA";
-const char musicSoundTestStringD1[ 7] = "DUOCORE";
-const char musicSoundTestStringD2[ 7] = "CLOUD54";
-const char musicSoundTestStringD3[ 7] = "VISAGER";
-const char musicSoundTestStringD4[10] = "CLOUDFIELD";
-const char musicSoundTestStringD5[ 8] = "KID2WILL";
-const char musicSoundTestStringD6[ 4] = "CREO";
-const char musicSoundTestStringD7[ 9] = "BOSSFIGHT";
-const char musicSoundTestStringD8[12] = "FYREMANMUSIC";
-const char musicSoundTestStringD9[12] = "DETIOUSMUSIC";
-const char musicSoundTestStringDA[ 8] = "GARLAGAN";
-const char musicSoundTestStringDB[ 9] = "THEFATRAT";
-const char musicSoundTestStringDC[12] = "TESSA$VIOLET";
-const char musicSoundTestStringDD[ 9] = "RYMDKRAFT";
-const char musicSoundTestStringDE[ 6] = "SHAPPY";
-const char musicSoundTestStringDF[ 8] = "KIYNARIA";
-const char musicSoundTestStringE0[ 6] = "CRIM3S";
-const char musicSoundTestStringE1[ 5] = "ROMOS";
-const char musicSoundTestStringE2[ 7] = "ACKATOS";
-const char musicSoundTestStringE3[11] = "MASTERSWORD";
-const char musicSoundTestStringE4[ 7] = "DAVINCE";
-const char musicSoundTestStringE5[10] = "DEMONICITY";
-const char musicSoundTestStringE6[12] = "CORNANDBEANS";
-const char musicSoundTestStringE7[ 8] = "MEGANEKO";
-const char musicSoundTestStringE8[13] = "COSMICSPACE33";
-const char musicSoundTestStringE9[10] = "BOOM$KITTY";
-const char musicSoundTestStringEA[ 9] = "KITSUNE²";
-const char musicSoundTestStringEB[11] = "PARRY$GRIPP";
-const char musicSoundTestStringEC[13] = "CRAFTY$JUMPER";
-const char musicSoundTestStringED[13] = "WFLAME$TEMINI";
-const char musicSoundTestStringEE[ 8] = "CAMELLIA";
-const char musicSoundTestStringEF[ 7] = "KAYOSZX";
-const char musicSoundTestStringF0[11] = "LEMON$DEMON";
-const char musicSoundTestStringF1[ 8] = "TOBY$FOX";
-const char musicSoundTestStringF2[ 8] = "XTRULLOR";
-const char musicSoundTestStringF3[13] = "PARKERMAN1700";
-const char musicSoundTestStringF4[ 6] = "CACOLA";
-const char musicSoundTestStringF5[ 9] = "FANTOMENK";
-const char musicSoundTestStringF6[14] = "PEGBOARD$NERDS";
-const char musicSoundTestStringF7[ 5] = "TMM43";
-const char musicSoundTestStringF8[ 8] = "LEMKUUJA";
-const char musicSoundTestStringF9[12] = "THECLYDECASH";
-const char musicSoundTestStringFA[ 7] = "MUDSTEP";
-const char musicSoundTestStringFB[11] = "RICK$ASTLEY";
-const char musicSoundTestStringFC[ 8] = "OK$GLASS";
-const char musicSoundTestStringFD[13] = "ANDREW$$$TOBY";
-const char musicSoundTestStringFE[ 6] = "STINGY";
-const char musicSoundTestStringFF[ 7] = "REICHUU";
-const char musicSoundTestString100[14] = "DAN$HARRISON$B";
-const char musicSoundTestString101[ 8] = "BOONEBUM";
-const char musicSoundTestString102[13] = "TE$BOOM$KITTY";
-const char musicSoundTestString103[13] = "TOBY$$$TEMMIE";
-const char musicSoundTestString104[11] = "SETH$PEELLE";
-const char musicSoundTestString105[ 9] = "ZENITH302";
-const char musicSoundTestString106[10] = "USERSNIPER";
-const char musicSoundTestString107[10] = "AQUAMARINE";
-const char musicSoundTestString108[ 8] = "VIKRINOX";
-const char musicSoundTestString109[10] = "ELANGEL378";
-const char musicSoundTestString10A[ 5] = "JAEZU";
-const char musicSoundTestString10B[ 5] = "AURIE";
-const char musicSoundTestString10C[ 5] = "KABEZ";
-const char musicSoundTestString10D[ 7] = "SUSSYSY";
-const char musicSoundTestString10E[ 6] = "JURIJK";
-const char musicSoundTestString10F[ 9] = "HATSWITCH";
-const char musicSoundTestString110[10] = "BOBAJOEJOE";
-const char musicSoundTestString111[ 6] = "KANAKO";
-const char musicSoundTestString112[ 9] = "CLICKERTY";
-const char musicSoundTestString113[ 9] = "DAJINKOSA";
-const char musicSoundTestString114[ 7] = "RANEDOM";
-const char musicSoundTestString115[ 8] = "ZUKINNYK";
-const char musicSoundTestString116[11] = "ABSTRACT$64";
-const char musicSoundTestString117[ 9] = "KETSUKANE";
-const char musicSoundTestString118[ 8] = "OKUJASSU";
+const char musicSoundTestString5B[ 9] = "C$MADNESS";
+const char musicSoundTestString5C[13] = "VICTORY$REMIX";
+const char musicSoundTestString5D[ 8] = "CARELESS";
+const char musicSoundTestString5E[13] = "CHAOZ$FANTASY";
+const char musicSoundTestString5F[12] = "CHAOZ$IMPACT";
+const char musicSoundTestString60[ 9] = "CHECK$OUT";
+const char musicSoundTestString61[ 5] = "REMIX";
+const char musicSoundTestString62[13] = "CLUTTERFUNK$2";
+const char musicSoundTestString63[14] = "COSMIC$DOLPHIN";
+const char musicSoundTestString64[ 9] = "CRYOGENIC";
+const char musicSoundTestString65[11] = "THE$VIOLINS";
+const char musicSoundTestString66[10] = "DEATH$MOON";
+const char musicSoundTestString67[ 9] = "DEEP$SWIM";
+const char musicSoundTestString68[10] = "RICHARDSON";
+const char musicSoundTestString69[ 5] = "NIGHT";
+const char musicSoundTestString6A[ 6] = "8O$CUT";
+const char musicSoundTestString6B[10] = "MY$VERSION";
+const char musicSoundTestString6C[ 7] = "ENDGAME";
+const char musicSoundTestString6D[10] = "ENDORPHINS";
+const char musicSoundTestString6E[ 6] = "PART$1";
+const char musicSoundTestString6F[ 6] = "PART$2";
+const char musicSoundTestString70[10] = "EXCITEMENT";
+const char musicSoundTestString71[12] = "FACTORY$TIME";
+const char musicSoundTestString72[ 9] = "FAIRYDUST";
+const char musicSoundTestString73[ 7] = "FANTASY";
+const char musicSoundTestString74[12] = "FINAL$BATTLE";
+const char musicSoundTestString75[ 9] = "FIRE$AURA";
+const char musicSoundTestString76[ 4] = "FLOW";
+const char musicSoundTestString77[13] = "WCROPOLIX$CUT";
+const char musicSoundTestString78[14] = "GLITCH$GREMLIN";
+const char musicSoundTestString79[ 5] = "GLORY";
+const char musicSoundTestString7A[ 3] = "CUT";
+const char musicSoundTestString7B[ 6] = "RETRAY";
+const char musicSoundTestString7C[ 5] = "SPACE";
+const char musicSoundTestString7D[13] = "HAUNTED$WOODS";
+const char musicSoundTestString7E[10] = "HOLOGRAPHY";
+const char musicSoundTestString7F[12] = "INFILTRATION";
+const char musicSoundTestString80[ 5] = "POWER";
+const char musicSoundTestString81[10] = "JAWBREAKER";
+const char musicSoundTestString82[12] = "SUNSHINE$CUT";
+const char musicSoundTestString83[ 8] = "KESOBOMB";
+const char musicSoundTestString84[ 6] = "KRATOS";
+const char musicSoundTestString85[ 4] = "LOAD";
+const char musicSoundTestString86[ 4] = "LOST";
+const char musicSoundTestString87[11] = "MAGIC$TOUCH";
+const char musicSoundTestString88[12] = "RAINBOW$ROAD";
+const char musicSoundTestString89[ 8] = "MELTDOWN";
+const char musicSoundTestString8A[ 9] = "MEOWSTUFF";
+const char musicSoundTestString8B[ 5] = "VOL$3";
+const char musicSoundTestString8C[ 8] = "MIDNIGHT";
+const char musicSoundTestString8D[13] = "NEW$DASH$CITY";
+const char musicSoundTestString8E[12] = "NINE$CIRCLES";
+const char musicSoundTestString8F[ 5] = "NINOX";
+const char musicSoundTestString90[11] = "OFF$TO$MARS";
+const char musicSoundTestString91[ 9] = "EVOLUTION";
+const char musicSoundTestString92[10] = "POWER$TRIP";
+const char musicSoundTestString93[11] = "PROBLEMATIC";
+const char musicSoundTestString94[ 7] = "PURSUIT";
+const char musicSoundTestString95[12] = "LEGACY$REMIX";
+const char musicSoundTestString96[13] = "PYROPHORIC$XL";
+const char musicSoundTestString97[ 7] = "TYLENOL";
+const char musicSoundTestString98[13] = "RAINING$TACOS";
+const char musicSoundTestString99[12] = "PAYMENT$TYPE";
+const char musicSoundTestString9A[ 7] = "INFERNO";
+const char musicSoundTestString9B[ 9] = "SLOW$DOWN";
+const char musicSoundTestString9C[ 4] = "SNOW";
+const char musicSoundTestString9D[10] = "SOLAR$WIND";
+const char musicSoundTestString9E[11] = "IN$A$FOREST";
+const char musicSoundTestString9F[13] = "SONIC$BLASTER";
+const char musicSoundTestStringA0[12] = "SPACE$BATTLE";
+const char musicSoundTestStringA1[ 9] = "GREIF$CUT";
+const char musicSoundTestStringA2[ 9] = "MADNESS$2";
+const char musicSoundTestStringA3[ 8] = "ODDITIES";
+const char musicSoundTestStringA4[10] = "SUNSLAMMER";
+const char musicSoundTestStringA5[ 9] = "SUPERNOVA";
+const char musicSoundTestStringA6[12] = "TETRIS$REMIX";
+const char musicSoundTestStringA7[ 9] = "THE$ANGEL";
+const char musicSoundTestStringA8[ 7] = "OF$TIME";
+const char musicSoundTestStringA9[12] = "THE$EXPLORER";
+const char musicSoundTestStringAA[11] = "ACHERON$CUT";
+const char musicSoundTestStringAB[10] = "TINY$TUNES";
+const char musicSoundTestStringAC[ 8] = "TRY$THIS";
+const char musicSoundTestStringAD[11] = "DESTRUCTION";
+const char musicSoundTestStringAE[ 5] = "UNITY";
+const char musicSoundTestStringAF[13] = "FUTUREFUNKPT1";
+const char musicSoundTestStringB0[13] = "FUTUREFUNKPT2";
+const char musicSoundTestStringB1[ 4] = "RACE";
+const char musicSoundTestStringB2[ 8] = "WINDFALL";
+const char musicSoundTestStringB3[11] = "XENOGENESIS";
+const char musicSoundTestStringB4[ 7] = "TROLLED";
+const char musicSoundTestStringB5[ 6] = "ROBTOP";
+const char musicSoundTestStringB6[12] = "FOREVERBOUND";
+const char musicSoundTestStringB7[ 4] = "DJVI";
+const char musicSoundTestStringB8[ 4] = "STEP";
+const char musicSoundTestStringB9[10] = "WATERFLAME";
+const char musicSoundTestStringBA[ 7] = "DJ$NATE";
+const char musicSoundTestStringBB[ 4] = "F777";
+const char musicSoundTestStringBC[ 3] = "MDK";
+const char musicSoundTestStringBD[ 6] = "HINKIK";
+const char musicSoundTestStringBE[13] = "KEVIN$MACLEOD";
+const char musicSoundTestStringBF[12] = "OCULARNEBULA";
+const char musicSoundTestStringC0[11] = "ELITEFERREX";
+const char musicSoundTestStringC1[13] = "ACID$NOTATION";
+const char musicSoundTestStringC2[10] = "BEE$HUNTER";
+const char musicSoundTestStringC3[13] = "SEAGLOWINGPRO";
+const char musicSoundTestStringC4[ 9] = "DIMRAIN47";
+const char musicSoundTestStringC5[11] = "JAMIE$PAIGE";
+const char musicSoundTestStringC6[ 6] = "RUKKUS";
+const char musicSoundTestStringC7[13] = "FBOUND$$LUNAR";
+const char musicSoundTestStringC8[11] = "MARK$HADLEY";
+const char musicSoundTestStringC9[10] = "SPAZEMUSIC";
+const char musicSoundTestStringCA[ 9] = "PARAGONX9";
+const char musicSoundTestStringCB[12] = "MADHOUSEDUDE";
+const char musicSoundTestStringCC[10] = "MEGAWOLF77";
+const char musicSoundTestStringCD[10] = "NERDBOY628";
+const char musicSoundTestStringCE[11] = "SOUNDHOLICK";
+const char musicSoundTestStringCF[ 9] = "WINDOWS96";
+const char musicSoundTestStringD0[ 9] = "LCHAVASSE";
+const char musicSoundTestStringD1[ 8] = "REINNBOW";
+const char musicSoundTestStringD2[ 7] = "JOMEKKA";
+const char musicSoundTestStringD3[ 7] = "DUOCORE";
+const char musicSoundTestStringD4[ 7] = "CLOUD54";
+const char musicSoundTestStringD5[ 7] = "VISAGER";
+const char musicSoundTestStringD6[10] = "CLOUDFIELD";
+const char musicSoundTestStringD7[ 8] = "KID2WILL";
+const char musicSoundTestStringD8[ 4] = "CREO";
+const char musicSoundTestStringD9[ 9] = "BOSSFIGHT";
+const char musicSoundTestStringDA[12] = "FYREMANMUSIC";
+const char musicSoundTestStringDB[12] = "DETIOUSMUSIC";
+const char musicSoundTestStringDC[ 8] = "GARLAGAN";
+const char musicSoundTestStringDD[ 9] = "THEFATRAT";
+const char musicSoundTestStringDE[12] = "TESSA$VIOLET";
+const char musicSoundTestStringDF[ 9] = "RYMDKRAFT";
+const char musicSoundTestStringE0[ 6] = "SHAPPY";
+const char musicSoundTestStringE1[ 8] = "KIYNARIA";
+const char musicSoundTestStringE2[ 6] = "CRIM3S";
+const char musicSoundTestStringE3[ 5] = "ROMOS";
+const char musicSoundTestStringE4[ 7] = "ACKATOS";
+const char musicSoundTestStringE5[11] = "MASTERSWORD";
+const char musicSoundTestStringE6[ 7] = "DAVINCE";
+const char musicSoundTestStringE7[10] = "DEMONICITY";
+const char musicSoundTestStringE8[12] = "CORNANDBEANS";
+const char musicSoundTestStringE9[ 8] = "MEGANEKO";
+const char musicSoundTestStringEA[13] = "COSMICSPACE33";
+const char musicSoundTestStringEB[10] = "BOOM$KITTY";
+const char musicSoundTestStringEC[ 9] = "KITSUNE²";
+const char musicSoundTestStringED[11] = "PARRY$GRIPP";
+const char musicSoundTestStringEE[13] = "CRAFTY$JUMPER";
+const char musicSoundTestStringEF[13] = "WFLAME$TEMINI";
+const char musicSoundTestStringF0[ 8] = "CAMELLIA";
+const char musicSoundTestStringF1[ 7] = "KAYOSZX";
+const char musicSoundTestStringF2[11] = "LEMON$DEMON";
+const char musicSoundTestStringF3[ 8] = "TOBY$FOX";
+const char musicSoundTestStringF4[ 8] = "XTRULLOR";
+const char musicSoundTestStringF5[13] = "PARKERMAN1700";
+const char musicSoundTestStringF6[ 6] = "CACOLA";
+const char musicSoundTestStringF7[ 9] = "FANTOMENK";
+const char musicSoundTestStringF8[14] = "PEGBOARD$NERDS";
+const char musicSoundTestStringF9[ 5] = "TMM43";
+const char musicSoundTestStringFA[ 8] = "LEMKUUJA";
+const char musicSoundTestStringFB[12] = "THECLYDECASH";
+const char musicSoundTestStringFC[ 7] = "MUDSTEP";
+const char musicSoundTestStringFD[11] = "RICK$ASTLEY";
+const char musicSoundTestStringFE[ 8] = "OK$GLASS";
+const char musicSoundTestStringFF[13] = "ANDREW$$$TOBY";
+const char musicSoundTestString100[ 6] = "STINGY";
+const char musicSoundTestString101[ 7] = "REICHUU";
+const char musicSoundTestString102[14] = "DAN$HARRISON$B";
+const char musicSoundTestString103[ 8] = "BOONEBUM";
+const char musicSoundTestString104[13] = "TE$BOOM$KITTY";
+const char musicSoundTestString105[13] = "TOBY$$$TEMMIE";
+const char musicSoundTestString106[11] = "SETH$PEELLE";
+const char musicSoundTestString107[ 9] = "ZENITH302";
+const char musicSoundTestString108[10] = "USERSNIPER";
+const char musicSoundTestString109[10] = "AQUAMARINE";
+const char musicSoundTestString10A[ 8] = "VIKRINOX";
+const char musicSoundTestString10B[10] = "ELANGEL378";
+const char musicSoundTestString10C[ 5] = "JAEZU";
+const char musicSoundTestString10D[ 5] = "AURIE";
+const char musicSoundTestString10E[ 5] = "KABEZ";
+const char musicSoundTestString10F[ 7] = "SUSSYSY";
+const char musicSoundTestString110[ 6] = "JURIJK";
+const char musicSoundTestString111[ 9] = "HATSWITCH";
+const char musicSoundTestString112[10] = "BOBAJOEJOE";
+const char musicSoundTestString113[ 6] = "KANAKO";
+const char musicSoundTestString114[ 9] = "CLICKERTY";
+const char musicSoundTestString115[ 9] = "DAJINKOSA";
+const char musicSoundTestString116[ 7] = "RANEDOM";
+const char musicSoundTestString117[ 8] = "ZUKINNYK";
+const char musicSoundTestString118[11] = "ABSTRACT$64";
+const char musicSoundTestString119[ 9] = "KETSUKANE";
+const char musicSoundTestString11A[ 8] = "OKUJASSU";
 
 extern const uint8_t xbgmtextsUpper_lo[];
 extern const uint8_t xbgmtextsUpper_hi[];
@@ -346,6 +348,7 @@ const uint8_t xbgmtextsUpperSize[] = {
 	sizeof(musicSoundTestString0D),
 	0,
 	sizeof(musicSoundTestString0E),
+	0,
 	sizeof(musicSoundTestString0F),
 	0,
 	0,
@@ -507,8 +510,8 @@ const uint8_t xbgmtextsLowerSize[] = {
 	sizeof(musicSoundTestString6C),
 	sizeof(musicSoundTestString6D),
 	sizeof(musicSoundTestString6E),
-	sizeof(musicSoundTestString35),
 	sizeof(musicSoundTestString6F),
+	sizeof(musicSoundTestString35),
 	sizeof(musicSoundTestString70),
 	sizeof(musicSoundTestString71),
 	sizeof(musicSoundTestString72),
@@ -523,8 +526,8 @@ const uint8_t xbgmtextsLowerSize[] = {
 	sizeof(musicSoundTestString7B),
 	sizeof(musicSoundTestString7C),
 	sizeof(musicSoundTestString7D),
-	sizeof(musicSoundTestString79),
 	sizeof(musicSoundTestString7E),
+	sizeof(musicSoundTestString7A),
 	sizeof(musicSoundTestString7F),
 	sizeof(musicSoundTestString80),
 	sizeof(musicSoundTestString81),
@@ -558,8 +561,8 @@ const uint8_t xbgmtextsLowerSize[] = {
 	sizeof(musicSoundTestString9D),
 	sizeof(musicSoundTestString9E),
 	sizeof(musicSoundTestString9F),
-	sizeof(musicSoundTestString26),
 	sizeof(musicSoundTestStringA0),
+	sizeof(musicSoundTestString26),
 	sizeof(musicSoundTestStringA1),
 	sizeof(musicSoundTestStringA2),
 	sizeof(musicSoundTestStringA3),
@@ -568,8 +571,8 @@ const uint8_t xbgmtextsLowerSize[] = {
 	sizeof(musicSoundTestStringA6),
 	sizeof(musicSoundTestStringA7),
 	sizeof(musicSoundTestStringA8),
-	sizeof(musicSoundTestString79),
 	sizeof(musicSoundTestStringA9),
+	sizeof(musicSoundTestString7A),
 	sizeof(musicSoundTestStringAA),
 	sizeof(musicSoundTestStringAB),
 	sizeof(musicSoundTestStringAC),
@@ -578,98 +581,98 @@ const uint8_t xbgmtextsLowerSize[] = {
 	sizeof(musicSoundTestStringAF),
 	sizeof(musicSoundTestStringB0),
 	sizeof(musicSoundTestStringB1),
-	sizeof(musicSoundTestString41),
 	sizeof(musicSoundTestStringB2),
+	sizeof(musicSoundTestString41),
 	sizeof(musicSoundTestStringB3),
+	sizeof(musicSoundTestStringB4),
 };
 
 
 const uint8_t xbgmtextsUpperOrigArtistSize[] = {
-	sizeof(musicSoundTestStringB4),
-	sizeof(musicSoundTestStringB4),
-	sizeof(musicSoundTestStringB4),
-	sizeof(musicSoundTestStringB4),
-	sizeof(musicSoundTestStringB4),
+	sizeof(musicSoundTestStringB5),
+	sizeof(musicSoundTestStringB5),
+	sizeof(musicSoundTestStringB5),
+	sizeof(musicSoundTestStringB5),
 	sizeof(musicSoundTestStringB5),
 	sizeof(musicSoundTestStringB6),
 	sizeof(musicSoundTestStringB7),
-	sizeof(musicSoundTestStringB6),
-	sizeof(musicSoundTestStringB6),
-	sizeof(musicSoundTestStringB6),
 	sizeof(musicSoundTestStringB8),
-	sizeof(musicSoundTestStringB8),
-	sizeof(musicSoundTestStringB6),
-	sizeof(musicSoundTestStringB6),
-	sizeof(musicSoundTestStringB8),
-	sizeof(musicSoundTestStringB9),
-	sizeof(musicSoundTestStringB8),
+	sizeof(musicSoundTestStringB7),
+	sizeof(musicSoundTestStringB7),
+	sizeof(musicSoundTestStringB7),
 	sizeof(musicSoundTestStringB9),
 	sizeof(musicSoundTestStringB9),
-	sizeof(musicSoundTestStringB8),
-	sizeof(musicSoundTestStringB8),
+	sizeof(musicSoundTestStringB7),
+	sizeof(musicSoundTestStringB7),
 	sizeof(musicSoundTestStringB9),
-	sizeof(musicSoundTestStringB8),
 	sizeof(musicSoundTestStringBA),
-	sizeof(musicSoundTestStringBB),
+	sizeof(musicSoundTestStringB9),
+	sizeof(musicSoundTestStringBA),
+	sizeof(musicSoundTestStringBA),
+	sizeof(musicSoundTestStringB9),
+	sizeof(musicSoundTestStringB9),
+	sizeof(musicSoundTestStringBA),
+	sizeof(musicSoundTestStringB9),
 	sizeof(musicSoundTestStringBB),
 	sizeof(musicSoundTestStringBC),
+	sizeof(musicSoundTestStringBC),
 	sizeof(musicSoundTestStringBD),
-	sizeof(musicSoundTestStringB4),
 	sizeof(musicSoundTestStringBE),
-	sizeof(musicSoundTestStringBD),
+	sizeof(musicSoundTestStringB5),
 	sizeof(musicSoundTestStringBF),
+	sizeof(musicSoundTestStringBE),
 	sizeof(musicSoundTestStringC0),
-	sizeof(musicSoundTestString3B),
 	sizeof(musicSoundTestStringC1),
+	sizeof(musicSoundTestString3B),
 	sizeof(musicSoundTestStringC2),
 	sizeof(musicSoundTestStringC3),
-	sizeof(musicSoundTestStringC3),
-	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestStringC4),
+	sizeof(musicSoundTestStringC4),
 	sizeof(musicSoundTestStringC4),
 	sizeof(musicSoundTestStringC5),
-	sizeof(musicSoundTestStringB8),
 	sizeof(musicSoundTestStringC6),
+	sizeof(musicSoundTestStringB9),
 	sizeof(musicSoundTestStringC7),
 	sizeof(musicSoundTestStringC8),
-	sizeof(musicSoundTestStringC8),
 	sizeof(musicSoundTestStringC9),
-	sizeof(musicSoundTestStringB8),
-	sizeof(musicSoundTestStringB8),
+	sizeof(musicSoundTestStringCA),
 	sizeof(musicSoundTestStringCA),
 	sizeof(musicSoundTestStringCB),
-	sizeof(musicSoundTestStringBA),
+	sizeof(musicSoundTestStringB9),
+	sizeof(musicSoundTestStringB9),
 	sizeof(musicSoundTestStringCC),
 	sizeof(musicSoundTestStringCD),
+	sizeof(musicSoundTestStringBB),
 	sizeof(musicSoundTestStringCE),
 	sizeof(musicSoundTestStringCF),
 	sizeof(musicSoundTestStringD0),
-	sizeof(musicSoundTestStringB8),
-	sizeof(musicSoundTestStringB8),
 	sizeof(musicSoundTestStringD1),
-	sizeof(musicSoundTestStringC3),
-	sizeof(musicSoundTestStringC3),
 	sizeof(musicSoundTestStringD2),
-	sizeof(musicSoundTestStringC2),
+	sizeof(musicSoundTestStringB9),
+	sizeof(musicSoundTestStringB9),
 	sizeof(musicSoundTestStringD3),
-	sizeof(musicSoundTestStringC5),
+	sizeof(musicSoundTestStringC4),
+	sizeof(musicSoundTestStringC4),
 	sizeof(musicSoundTestStringD4),
-	sizeof(musicSoundTestStringB8),
+	sizeof(musicSoundTestStringC3),
 	sizeof(musicSoundTestStringD5),
+	sizeof(musicSoundTestStringC6),
 	sizeof(musicSoundTestStringD6),
-	sizeof(musicSoundTestStringC5),
+	sizeof(musicSoundTestStringB9),
 	sizeof(musicSoundTestStringD7),
 	sizeof(musicSoundTestStringD8),
+	sizeof(musicSoundTestStringC6),
 	sizeof(musicSoundTestStringD9),
-	sizeof(musicSoundTestStringD9),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestStringB8),
 	sizeof(musicSoundTestStringDA),
-	sizeof(musicSoundTestStringC3),
-	sizeof(musicSoundTestStringC8),
 	sizeof(musicSoundTestStringDB),
-	sizeof(musicSoundTestStringC5),
+	sizeof(musicSoundTestStringDB),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestStringB9),
 	sizeof(musicSoundTestStringDC),
+	sizeof(musicSoundTestStringC4),
+	sizeof(musicSoundTestStringCA),
 	sizeof(musicSoundTestStringDD),
+	sizeof(musicSoundTestStringC6),
 	sizeof(musicSoundTestStringDE),
 	sizeof(musicSoundTestStringDF),
 	sizeof(musicSoundTestStringE0),
@@ -679,97 +682,81 @@ const uint8_t xbgmtextsUpperOrigArtistSize[] = {
 	sizeof(musicSoundTestStringE4),
 	sizeof(musicSoundTestStringE5),
 	sizeof(musicSoundTestStringE6),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestStringC5),
 	sizeof(musicSoundTestStringE7),
 	sizeof(musicSoundTestStringE8),
 	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestStringC6),
 	sizeof(musicSoundTestStringE9),
-	sizeof(musicSoundTestStringC5),
-	sizeof(musicSoundTestStringE9),
-	sizeof(musicSoundTestStringCB),
-	sizeof(musicSoundTestStringCB),
 	sizeof(musicSoundTestStringEA),
+	sizeof(musicSoundTestStringC4),
 	sizeof(musicSoundTestStringEB),
+	sizeof(musicSoundTestStringC6),
+	sizeof(musicSoundTestStringEB),
+	sizeof(musicSoundTestStringCD),
+	sizeof(musicSoundTestStringCD),
 	sizeof(musicSoundTestStringEC),
 	sizeof(musicSoundTestStringED),
-	sizeof(musicSoundTestStringD6),
-	sizeof(musicSoundTestStringB8),
-	sizeof(musicSoundTestString3B),
 	sizeof(musicSoundTestStringEE),
-	sizeof(musicSoundTestStringBA),
-	sizeof(musicSoundTestStringBA),
 	sizeof(musicSoundTestStringEF),
-	sizeof(musicSoundTestStringEF),
-	sizeof(musicSoundTestStringB5),
+	sizeof(musicSoundTestStringD8),
+	sizeof(musicSoundTestStringB9),
+	sizeof(musicSoundTestString3B),
 	sizeof(musicSoundTestStringF0),
+	sizeof(musicSoundTestStringBB),
+	sizeof(musicSoundTestStringBB),
 	sizeof(musicSoundTestStringF1),
+	sizeof(musicSoundTestStringF1),
+	sizeof(musicSoundTestStringB6),
 	sizeof(musicSoundTestStringF2),
 	sizeof(musicSoundTestStringF3),
 	sizeof(musicSoundTestStringF4),
-	sizeof(musicSoundTestStringB9),
-	sizeof(musicSoundTestStringC7),
-	sizeof(musicSoundTestStringB9),
-	sizeof(musicSoundTestStringB9),
 	sizeof(musicSoundTestStringF5),
 	sizeof(musicSoundTestStringF6),
+	sizeof(musicSoundTestStringBA),
+	sizeof(musicSoundTestStringC9),
+	sizeof(musicSoundTestStringBA),
+	sizeof(musicSoundTestStringBA),
 	sizeof(musicSoundTestStringF7),
-	sizeof(musicSoundTestStringDB),
 	sizeof(musicSoundTestStringF8),
-	sizeof(musicSoundTestStringF8),
-	sizeof(musicSoundTestStringE8),
-	sizeof(musicSoundTestStringDB),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestStringDB),
 	sizeof(musicSoundTestStringF9),
+	sizeof(musicSoundTestStringDD),
+	sizeof(musicSoundTestStringFA),
+	sizeof(musicSoundTestStringFA),
+	sizeof(musicSoundTestStringEA),
+	sizeof(musicSoundTestStringDD),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestStringDD),
+	sizeof(musicSoundTestStringFB),
 };
 
 
 const uint8_t xbgmtextsLowerOrigArtistSize[] = {
 	0,
-	sizeof(musicSoundTestStringFA),
-	0,
-	sizeof(musicSoundTestStringF1),
-	sizeof(musicSoundTestStringFB),
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
 	sizeof(musicSoundTestStringFC),
 	0,
-	0,
+	sizeof(musicSoundTestStringF3),
 	sizeof(musicSoundTestStringFD),
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
 	0,
 	0,
 	0,
@@ -787,12 +774,7 @@ const uint8_t xbgmtextsLowerOrigArtistSize[] = {
 	sizeof(musicSoundTestStringFE),
 	0,
 	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
+	sizeof(musicSoundTestStringEE),
 	sizeof(musicSoundTestStringFF),
 	0,
 	0,
@@ -801,7 +783,6 @@ const uint8_t xbgmtextsLowerOrigArtistSize[] = {
 	0,
 	0,
 	0,
-	sizeof(musicSoundTestStringC2),
 	0,
 	0,
 	0,
@@ -816,35 +797,60 @@ const uint8_t xbgmtextsLowerOrigArtistSize[] = {
 	0,
 	0,
 	0,
-	sizeof(musicSoundTestString60),
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
 	0,
 	0,
 	sizeof(musicSoundTestString101),
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	sizeof(musicSoundTestStringC3),
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
 	0,
 	sizeof(musicSoundTestString102),
 	0,
 	0,
 	0,
+	0,
+	0,
+	0,
+	sizeof(musicSoundTestString61),
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
 	sizeof(musicSoundTestString103),
 	0,
-	0,
-	0,
-	0,
-	0,
-	0,
 	sizeof(musicSoundTestString104),
+	0,
+	0,
+	0,
+	sizeof(musicSoundTestString105),
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	sizeof(musicSoundTestString106),
 	0,
 	0,
 	0,
@@ -867,179 +873,267 @@ const uint8_t xbgmtextsLowerOrigArtistSize[] = {
 
 
 const uint8_t xbgmtextsCoveringArtist1Size[] = {
-	sizeof(musicSoundTestString105),
-	sizeof(musicSoundTestString106),
-	sizeof(musicSoundTestStringEC),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestStringCB),
-	sizeof(musicSoundTestString105),
-	sizeof(musicSoundTestString107),
-	sizeof(musicSoundTestString105),
-	sizeof(musicSoundTestString106),
-	sizeof(musicSoundTestString108),
-	sizeof(musicSoundTestString106),
-	sizeof(musicSoundTestString105),
-	sizeof(musicSoundTestString105),
 	sizeof(musicSoundTestString107),
 	sizeof(musicSoundTestString108),
+	sizeof(musicSoundTestStringEE),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestStringCD),
 	sizeof(musicSoundTestString107),
 	sizeof(musicSoundTestString109),
-	sizeof(musicSoundTestStringD2),
-	sizeof(musicSoundTestStringD2),
 	sizeof(musicSoundTestString107),
 	sizeof(musicSoundTestString108),
-	sizeof(musicSoundTestString109),
-	sizeof(musicSoundTestString106),
-	sizeof(musicSoundTestStringD2),
-	sizeof(musicSoundTestString109),
-	sizeof(musicSoundTestString109),
-	sizeof(musicSoundTestStringEC),
-	sizeof(musicSoundTestStringEC),
-	sizeof(musicSoundTestStringCB),
-	sizeof(musicSoundTestStringEC),
 	sizeof(musicSoundTestString10A),
-	sizeof(musicSoundTestString106),
+	sizeof(musicSoundTestString108),
+	sizeof(musicSoundTestString107),
+	sizeof(musicSoundTestString107),
 	sizeof(musicSoundTestString109),
+	sizeof(musicSoundTestString10A),
 	sizeof(musicSoundTestString109),
 	sizeof(musicSoundTestString10B),
+	sizeof(musicSoundTestStringD4),
+	sizeof(musicSoundTestStringD4),
+	sizeof(musicSoundTestString109),
+	sizeof(musicSoundTestString10A),
+	sizeof(musicSoundTestString10B),
+	sizeof(musicSoundTestString108),
+	sizeof(musicSoundTestStringD4),
+	sizeof(musicSoundTestString10B),
+	sizeof(musicSoundTestString10B),
+	sizeof(musicSoundTestStringEE),
+	sizeof(musicSoundTestStringEE),
+	sizeof(musicSoundTestStringCD),
+	sizeof(musicSoundTestStringEE),
 	sizeof(musicSoundTestString10C),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestString109),
-	sizeof(musicSoundTestString109),
-	sizeof(musicSoundTestString109),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestStringCB),
-	sizeof(musicSoundTestString109),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestString109),
-	sizeof(musicSoundTestString106),
-	sizeof(musicSoundTestString109),
+	sizeof(musicSoundTestString108),
+	sizeof(musicSoundTestString10B),
+	sizeof(musicSoundTestString10B),
 	sizeof(musicSoundTestString10D),
 	sizeof(musicSoundTestString10E),
-	sizeof(musicSoundTestStringD2),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestStringCB),
-	sizeof(musicSoundTestString109),
-	sizeof(musicSoundTestString109),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestStringEC),
-	sizeof(musicSoundTestStringCB),
-	sizeof(musicSoundTestString10D),
-	sizeof(musicSoundTestStringC2),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestString10B),
+	sizeof(musicSoundTestString10B),
+	sizeof(musicSoundTestString10B),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestStringCD),
+	sizeof(musicSoundTestString10B),
+	sizeof(musicSoundTestString107),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestString10B),
 	sizeof(musicSoundTestString108),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestString106),
-	sizeof(musicSoundTestString106),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestStringCB),
-	sizeof(musicSoundTestString109),
-	sizeof(musicSoundTestString109),
+	sizeof(musicSoundTestString10B),
 	sizeof(musicSoundTestString10F),
-	sizeof(musicSoundTestString108),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestStringC2),
 	sizeof(musicSoundTestString110),
-	sizeof(musicSoundTestStringEC),
-	sizeof(musicSoundTestStringEC),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestString10D),
-	sizeof(musicSoundTestString10D),
-	sizeof(musicSoundTestStringD2),
-	sizeof(musicSoundTestStringD2),
-	sizeof(musicSoundTestString109),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestStringCB),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestStringEC),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestStringC2),
+	sizeof(musicSoundTestStringD4),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestStringCD),
+	sizeof(musicSoundTestString10B),
+	sizeof(musicSoundTestString10B),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestStringEE),
+	sizeof(musicSoundTestStringCD),
+	sizeof(musicSoundTestString10F),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestString10A),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestString108),
+	sizeof(musicSoundTestString108),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestStringCD),
+	sizeof(musicSoundTestString10B),
+	sizeof(musicSoundTestString10B),
 	sizeof(musicSoundTestString111),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestStringCB),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestStringD2),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestStringEC),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestStringEC),
-	sizeof(musicSoundTestString109),
-	sizeof(musicSoundTestStringEC),
-	sizeof(musicSoundTestStringCB),
-	sizeof(musicSoundTestStringCB),
+	sizeof(musicSoundTestString10A),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestStringC3),
 	sizeof(musicSoundTestString112),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestStringEC),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestString108),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestString109),
-	sizeof(musicSoundTestString10C),
-	sizeof(musicSoundTestString109),
-	sizeof(musicSoundTestString109),
-	sizeof(musicSoundTestString109),
+	sizeof(musicSoundTestStringEE),
+	sizeof(musicSoundTestStringEE),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestString10F),
+	sizeof(musicSoundTestString10F),
+	sizeof(musicSoundTestStringD4),
+	sizeof(musicSoundTestStringD4),
+	sizeof(musicSoundTestString10B),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestStringCD),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestStringEE),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestStringC3),
 	sizeof(musicSoundTestString113),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestString109),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestString109),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestStringCB),
-	sizeof(musicSoundTestString108),
-	sizeof(musicSoundTestString108),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestString109),
-	sizeof(musicSoundTestString106),
-	sizeof(musicSoundTestString109),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestStringEC),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestStringC2),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestStringCD),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestStringD4),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestStringEE),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestStringEE),
+	sizeof(musicSoundTestString10B),
+	sizeof(musicSoundTestStringEE),
+	sizeof(musicSoundTestStringCD),
+	sizeof(musicSoundTestStringCD),
 	sizeof(musicSoundTestString114),
-	sizeof(musicSoundTestStringC2),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestStringEE),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestString10A),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestString10B),
+	sizeof(musicSoundTestString10E),
+	sizeof(musicSoundTestString10B),
+	sizeof(musicSoundTestString10B),
+	sizeof(musicSoundTestString10B),
+	sizeof(musicSoundTestString115),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestString10B),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestString10B),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestStringCD),
+	sizeof(musicSoundTestString10A),
+	sizeof(musicSoundTestString10A),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestString10B),
+	sizeof(musicSoundTestString108),
+	sizeof(musicSoundTestString10B),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestStringEE),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestString116),
+	sizeof(musicSoundTestStringC3),
 };
 
 
 const uint8_t xbgmtextsCoveringArtist2Size[] = {
 	0,
+	sizeof(musicSoundTestString10C),
+	0,
+	0,
+	0,
+	sizeof(musicSoundTestString108),
+	0,
+	sizeof(musicSoundTestString108),
+	sizeof(musicSoundTestStringEE),
+	sizeof(musicSoundTestString108),
+	sizeof(musicSoundTestString115),
+	sizeof(musicSoundTestString117),
+	sizeof(musicSoundTestString10A),
+	sizeof(musicSoundTestString115),
+	sizeof(musicSoundTestString115),
+	sizeof(musicSoundTestString10A),
+	0,
+	sizeof(musicSoundTestString108),
+	0,
+	0,
+	sizeof(musicSoundTestString115),
+	sizeof(musicSoundTestStringEE),
+	sizeof(musicSoundTestString118),
 	sizeof(musicSoundTestString10A),
 	0,
 	0,
 	0,
-	sizeof(musicSoundTestString106),
 	0,
-	sizeof(musicSoundTestString106),
-	sizeof(musicSoundTestStringEC),
-	sizeof(musicSoundTestString106),
-	sizeof(musicSoundTestString113),
+	0,
+	sizeof(musicSoundTestString10B),
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	sizeof(musicSoundTestStringEE),
+	sizeof(musicSoundTestString108),
+	0,
+	0,
+	sizeof(musicSoundTestStringC3),
+	0,
+	sizeof(musicSoundTestStringC3),
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	sizeof(musicSoundTestStringC3),
+	0,
+	0,
+	0,
+	sizeof(musicSoundTestStringC3),
+	0,
+	sizeof(musicSoundTestString10B),
+	sizeof(musicSoundTestString10B),
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	sizeof(musicSoundTestStringEE),
+	0,
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestString10B),
+	0,
+	sizeof(musicSoundTestString10B),
+	0,
+	0,
+	0,
+	0,
+	sizeof(musicSoundTestStringC3),
+	0,
+	sizeof(musicSoundTestString10B),
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	sizeof(musicSoundTestString119),
+	0,
+	0,
+	0,
+	0,
+	sizeof(musicSoundTestStringC3),
+	0,
+	sizeof(musicSoundTestStringEA),
+	0,
+	0,
+	0,
+	0,
 	sizeof(musicSoundTestString115),
-	sizeof(musicSoundTestString108),
-	sizeof(musicSoundTestString113),
-	sizeof(musicSoundTestString113),
-	sizeof(musicSoundTestString108),
+	sizeof(musicSoundTestString115),
 	0,
-	sizeof(musicSoundTestString106),
 	0,
 	0,
-	sizeof(musicSoundTestString113),
-	sizeof(musicSoundTestStringEC),
-	sizeof(musicSoundTestString116),
-	sizeof(musicSoundTestString108),
 	0,
 	0,
 	0,
 	0,
 	0,
-	sizeof(musicSoundTestString109),
 	0,
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestStringC3),
 	0,
+	sizeof(musicSoundTestStringC3),
 	0,
 	0,
 	0,
@@ -1047,99 +1141,13 @@ const uint8_t xbgmtextsCoveringArtist2Size[] = {
 	0,
 	0,
 	0,
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestString10B),
 	0,
-	0,
-	0,
-	sizeof(musicSoundTestStringEC),
-	0,
-	0,
-	sizeof(musicSoundTestStringC2),
-	0,
-	sizeof(musicSoundTestStringC2),
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	sizeof(musicSoundTestStringC2),
-	0,
-	0,
-	0,
-	sizeof(musicSoundTestStringC2),
-	0,
-	sizeof(musicSoundTestString109),
-	sizeof(musicSoundTestString109),
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	sizeof(musicSoundTestStringEC),
-	0,
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestString109),
-	0,
-	sizeof(musicSoundTestString109),
-	0,
-	0,
-	0,
-	0,
-	sizeof(musicSoundTestStringC2),
-	0,
-	sizeof(musicSoundTestString109),
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	sizeof(musicSoundTestString117),
-	0,
-	0,
-	0,
-	0,
-	sizeof(musicSoundTestStringC2),
-	0,
-	sizeof(musicSoundTestStringE8),
-	0,
-	0,
-	0,
-	0,
-	sizeof(musicSoundTestString113),
-	sizeof(musicSoundTestString113),
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestStringC2),
-	0,
-	sizeof(musicSoundTestStringC2),
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestString109),
-	0,
-	sizeof(musicSoundTestString10C),
-	sizeof(musicSoundTestString118),
-	sizeof(musicSoundTestString109),
-	sizeof(musicSoundTestString109),
+	sizeof(musicSoundTestString10E),
+	sizeof(musicSoundTestString11A),
+	sizeof(musicSoundTestString10B),
+	sizeof(musicSoundTestString10B),
 	0,
 	0,
 	0,
@@ -1156,17 +1164,19 @@ const uint8_t xbgmtextsCoveringArtist3Size[] = {
 	0,
 	0,
 	0,
+	sizeof(musicSoundTestString10A),
+	0,
+	sizeof(musicSoundTestString107),
+	0,
 	sizeof(musicSoundTestString108),
+	sizeof(musicSoundTestString115),
 	0,
-	sizeof(musicSoundTestString105),
 	0,
-	sizeof(musicSoundTestString106),
-	sizeof(musicSoundTestString113),
+	sizeof(musicSoundTestString107),
 	0,
+	sizeof(musicSoundTestString115),
 	0,
-	sizeof(musicSoundTestString105),
 	0,
-	sizeof(musicSoundTestString113),
 	0,
 	0,
 	0,
@@ -1190,6 +1200,7 @@ const uint8_t xbgmtextsCoveringArtist3Size[] = {
 	0,
 	0,
 	0,
+	sizeof(musicSoundTestStringCD),
 	0,
 	0,
 	0,
@@ -1249,10 +1260,8 @@ const uint8_t xbgmtextsCoveringArtist3Size[] = {
 	0,
 	0,
 	0,
-	0,
-	0,
-	sizeof(musicSoundTestStringC2),
-	sizeof(musicSoundTestStringC2),
+	sizeof(musicSoundTestStringC3),
+	sizeof(musicSoundTestStringC3),
 	0,
 	0,
 	0,
@@ -1299,7 +1308,7 @@ const uint8_t xbgmtextsCoveringArtist4Size[] = {
 	0,
 	0,
 	0,
-	sizeof(musicSoundTestString113),
+	sizeof(musicSoundTestString115),
 	0,
 	0,
 	0,
@@ -1307,7 +1316,8 @@ const uint8_t xbgmtextsCoveringArtist4Size[] = {
 	0,
 	0,
 	0,
-	sizeof(musicSoundTestStringEC),
+	sizeof(musicSoundTestStringEE),
+	0,
 	0,
 	0,
 	0,
@@ -1509,6 +1519,7 @@ const uint8_t xbgmlookuptable[] = {
 	song_birdbrain,
 	song_blacklight,
 	song_blast_processing_alt_cut,
+	song_c_madness,
 	song_carefree_victory_remix,
 	song_careless,
 	song_chaozfantasy,

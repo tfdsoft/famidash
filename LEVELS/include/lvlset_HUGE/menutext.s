@@ -45,6 +45,7 @@ _levelTextsUpper_lo:
 .byte	0
 .byte	0
 .byte	0
+.byte	0
 .byte	<_levelText0D
 .byte	<_levelText0E
 .byte	0
@@ -216,6 +217,7 @@ _levelTextsUpper_hi:
 .byte	>_levelText0B
 .byte	0
 .byte	>_levelText0C
+.byte	0
 .byte	0
 .byte	0
 .byte	0
@@ -392,6 +394,7 @@ _levelTextsLower_lo:
 .byte	<_levelText5F
 .byte	<_levelText60
 .byte	<_levelText61
+.byte	<_levelText41
 .byte	<_levelText62
 .byte	<_levelText63
 .byte	<_levelText5C
@@ -566,6 +569,7 @@ _levelTextsLower_hi:
 .byte	>_levelText5F
 .byte	>_levelText60
 .byte	>_levelText61
+.byte	>_levelText41
 .byte	>_levelText62
 .byte	>_levelText63
 .byte	>_levelText5C

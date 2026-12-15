@@ -1871,10 +1871,9 @@
 			startingGroundColor: 0x01,
 			parallaxDisable: true
 		},
-		/*
 		{
 			level: "madness",
-			lowerText: "MADNESS^",
+			lowerText: "MADNESS",
 			decoType: "DECO1",
 			spikeSet: "A",
 			blockSet: "A",
@@ -1898,7 +1897,6 @@
 				},
 			]	
 		},
-		*/
 		{ 
             level: "feather",
             lowerText: "FEATHER",

@@ -726,7 +726,7 @@
 	.align 8192
 
 
-; Data bank 22, total bank size: 8186 bytes
+; Data bank 22, total bank size: 7982 bytes
 	.export level_data_sonicblaster
 	level_data_sonicblaster:
 	; Header
@@ -746,11 +746,6 @@
 		.byte 25 ;________________________________________ Level height
 	; Level data
 		.incbin "EXPORTS/level/sonicblaster.lz.bin" ; Size: 7968
-
-	.export level_data_windylandscape_28
-	level_data_windylandscape_28:
-	; Level data
-		.incbin "EXPORTS/level/windylandscape.lz.1.bin" ; Size: 204
 
 	.align 8192
 
@@ -992,7 +987,7 @@
 	.align 8192
 
 
-; Data bank 2D, total bank size: 8127 bytes
+; Data bank 2D, total bank size: 8187 bytes
 	.export level_data_rainingtacos
 	level_data_rainingtacos:
 	; Header
@@ -1013,8 +1008,8 @@
 	; Level data
 		.incbin "EXPORTS/level/rainingtacos.lz.bin" ; Size: 7647
 
-	sprite_data_chippe:	; Size: 466
-		.incbin "EXPORTS/sprite/chippe.bin"
+	sprite_data_madness:	; Size: 526
+		.incbin "EXPORTS/sprite/madness.bin"
 	.align 8192
 
 
@@ -1044,13 +1039,15 @@
 	.align 8192
 
 
-; Data bank 2F, total bank size: 7531 bytes
+; Data bank 2F, total bank size: 7997 bytes
 	sprite_data_astronomicalexpedition:	; Size: 7531
 		.incbin "EXPORTS/sprite/astronomicalexpedition.bin"
+	sprite_data_xmaschallenge:	; Size: 466
+		.incbin "EXPORTS/sprite/xmaschallenge.bin"
 	.align 8192
 
 
-; Data bank 30, total bank size: 7521 bytes
+; Data bank 30, total bank size: 8191 bytes
 	.export level_data_pgclubstep
 	level_data_pgclubstep:
 	; Header
@@ -1070,6 +1067,13 @@
 		.byte 50 ;______________________________________ Level height
 	; Level data
 		.incbin "EXPORTS/level/pgclubstep.lz.bin" ; Size: 7507
+
+	sprite_data_chippe:	; Size: 466
+		.incbin "EXPORTS/sprite/chippe.bin"
+	.export level_data_windylandscape_28
+	level_data_windylandscape_28:
+	; Level data
+		.incbin "EXPORTS/level/windylandscape.lz.1.bin" ; Size: 204
 
 	.align 8192
 
@@ -3774,7 +3778,7 @@
 	.align 8192
 
 
-; Data bank 94, total bank size: 8121 bytes
+; Data bank 94, total bank size: 8106 bytes
 	.export level_data_sunslammer_20
 	level_data_sunslammer_20:
 	; Level data
@@ -3785,8 +3789,8 @@
 	; Level data
 		.incbin "EXPORTS/level/rainbowtylenol.lz.1.bin" ; Size: 3680
 
-	sprite_data_trolledfix:	; Size: 726
-		.incbin "EXPORTS/sprite/trolledfix.bin"
+	sprite_data_adventurouscaver:	; Size: 711
+		.incbin "EXPORTS/sprite/adventurouscaver.bin"
 	.align 8192
 
 
@@ -4154,8 +4158,8 @@
 	; Level data
 		.incbin "EXPORTS/level/highlife.lz.1.bin" ; Size: 2552
 
-	sprite_data_xmaschallenge:	; Size: 466
-		.incbin "EXPORTS/sprite/xmaschallenge.bin"
+	sprite_data_thechallenge:	; Size: 466
+		.incbin "EXPORTS/sprite/thechallenge.bin"
 	.align 8192
 
 
@@ -4330,7 +4334,7 @@
 	.align 8192
 
 
-; Data bank A8, total bank size: 7779 bytes
+; Data bank A8, total bank size: 8146 bytes
 	sprite_data_fofii_fofii_fofii:	; Size: 2086
 		.incbin "EXPORTS/sprite/fofii_fofii_fofii.bin"
 	sprite_data_element111rg:	; Size: 2086
@@ -4339,6 +4343,11 @@
 		.incbin "EXPORTS/sprite/overawed.bin"
 	sprite_data_storymadness:	; Size: 1781
 		.incbin "EXPORTS/sprite/storymadness.bin"
+	.export level_data_astronomicalexpedition_7
+	level_data_astronomicalexpedition_7:
+	; Level data
+		.incbin "EXPORTS/level/astronomicalexpedition.lz.3.bin" ; Size: 367
+
 	.align 8192
 
 
@@ -4534,7 +4543,7 @@
 	.align 8192
 
 
-; Data bank AD, total bank size: 8102 bytes
+; Data bank AD, total bank size: 8127 bytes
 	sprite_data_jumper:	; Size: 1246
 		.incbin "EXPORTS/sprite/jumper.bin"
 	.export level_data_birdbrain_12
@@ -4548,14 +4557,34 @@
 		.incbin "EXPORTS/sprite/feather.bin"
 	sprite_data_ultiatedestruction:	; Size: 1226
 		.incbin "EXPORTS/sprite/ultiatedestruction.bin"
-	sprite_data_polargeist:	; Size: 1211
-		.incbin "EXPORTS/sprite/polargeist.bin"
-	sprite_data_adventurouscaver:	; Size: 711
-		.incbin "EXPORTS/sprite/adventurouscaver.bin"
+	.export level_data_madness
+	level_data_madness:
+	; Header
+		.byte <sprite_data_madness ;_________________ Sprite data ptr, low byte
+		.byte >(sprite_data_madness) & $1F | $A0 ;___ Sprite data ptr, high byte
+		.byte <(sprite_data_madness >> 13) ;_________ Sprite data bank
+		.byte song_c_madness ;_______________________ Song ID
+		.byte (0 << 4) | 0 ;_________________________ Starting game mode and speed
+		.byte ($B0) ;________________________________ Spawn Y Position (high byte)
+		.byte ($CF) ;________________________________ Y Scroll Position (low byte)
+		.byte (0 << 0) | (0 << 1) ;__________________ Force platformer, Disable parallax
+		.byte (1 << 7) | _DECO1 ;____________________ Max Fall Speed is 7?, Deco type
+		.byte _SPIKESA ;_____________________________ Spike set
+		.byte _BLOCKSA ;_____________________________ Block set
+		.byte $12 ;__________________________________ Starting background color
+		.byte $02 ;__________________________________ Starting ground color
+		.byte 57 ;___________________________________ Level height
+	; Level data
+		.incbin "EXPORTS/level/madness.lz.bin" ; Size: 1207
+
+	sprite_data_trolledfix:	; Size: 726
+		.incbin "EXPORTS/sprite/trolledfix.bin"
 	.align 8192
 
 
-; Data bank AE, total bank size: 8187 bytes
+; Data bank AE, total bank size: 7932 bytes
+	sprite_data_polargeist:	; Size: 1211
+		.incbin "EXPORTS/sprite/polargeist.bin"
 	sprite_data_baseafterbase:	; Size: 1146
 		.incbin "EXPORTS/sprite/baseafterbase.bin"
 	sprite_data_sonar:	; Size: 1126
@@ -4568,6 +4597,10 @@
 		.incbin "EXPORTS/sprite/firetemple.bin"
 	sprite_data_nullscapes:	; Size: 1101
 		.incbin "EXPORTS/sprite/nullscapes.bin"
+	.align 8192
+
+
+; Data bank AF, total bank size: 8102 bytes
 	.export level_data_chippe
 	level_data_chippe:
 	; Header
@@ -4588,15 +4621,6 @@
 	; Level data
 		.incbin "EXPORTS/level/chippe.lz.bin" ; Size: 1085
 
-	.export level_data_astronomicalexpedition_7
-	level_data_astronomicalexpedition_7:
-	; Level data
-		.incbin "EXPORTS/level/astronomicalexpedition.lz.3.bin" ; Size: 367
-
-	.align 8192
-
-
-; Data bank AF, total bank size: 8167 bytes
 	sprite_data_leveleasy:	; Size: 1081
 		.incbin "EXPORTS/sprite/leveleasy.bin"
 	sprite_data_kappaclysm:	; Size: 1066
@@ -4629,6 +4653,10 @@
 		.incbin "EXPORTS/sprite/denouement.bin"
 	sprite_data_cantletgo:	; Size: 856
 		.incbin "EXPORTS/sprite/cantletgo.bin"
+	.align 8192
+
+
+; Data bank B0, total bank size: 1374 bytes
 	.export level_data_luckydraw
 	level_data_luckydraw:
 	; Header
@@ -4649,12 +4677,6 @@
 	; Level data
 		.incbin "EXPORTS/level/luckydraw.lz.bin" ; Size: 684
 
-	sprite_data_thechallenge:	; Size: 466
-		.incbin "EXPORTS/sprite/thechallenge.bin"
-	.align 8192
-
-
-; Data bank B0, total bank size: 676 bytes
 	sprite_data_doubletripletrial:	; Size: 676
 		.incbin "EXPORTS/sprite/doubletripletrial.bin"
 	.align 8192

@@ -36,6 +36,7 @@ const uint8_t difficulty_list[] = {
 	EASY,	// groundtoretray
 	EASY,	// sonar
 	EASY,	// darkparadise
+	EASY,	// madness
 	EASY,	// feather
 	EASY,	// doubletripletrial
 	EASY,	// xmaschallenge
@@ -211,6 +212,7 @@ const uint8_t stars_list[] = {
 	2,	// groundtoretray
 	2,	// sonar
 	2,	// darkparadise
+	2,	// madness
 	2,	// feather
 	2,	// doubletripletrial
 	2,	// xmaschallenge
