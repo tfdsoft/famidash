@@ -32,9 +32,9 @@ void process_x_scroll() {
 	if (player0_x > curr_x_scroll_stop){ // change x scroll
 		tmp1 = MSB(player0_x - curr_x_scroll_stop);
 		scroll_x += tmp1;
-		parallax_scroll_x += tmp1 ? tmp1 - 1 : 0;
-		if (parallax_scroll_x >= 144) {
-			parallax_scroll_x -= 144;
+		parallax_scroll_x += tmp1 ? (tmp1 >> 1) : 0;
+		if (parallax_scroll_x >= 72) {
+			parallax_scroll_x -= 72;
 		}
 		high_byte(player0_x) = high_byte(player0_x) - tmp1;
 		high_byte(player1_x) = high_byte(player1_x) - tmp1;
@@ -43,7 +43,7 @@ void process_x_scroll() {
 		scroll_x = scroll_x - tmp1;
 		if (tmp1) {
 			if (tmp1 > parallax_scroll_x) {	// sorta yoda notation
-				parallax_scroll_x += 144;
+				parallax_scroll_x += 72;
 			}
 			parallax_scroll_x -= tmp1 - 1;
 		}
