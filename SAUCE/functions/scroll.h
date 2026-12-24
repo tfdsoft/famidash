@@ -32,13 +32,18 @@ void process_x_scroll() {
 	if (player0_x > curr_x_scroll_stop){ // change x scroll
 		tmp1 = MSB(player0_x - curr_x_scroll_stop);
 		scroll_x += tmp1;
-		parallax_scroll_x += tmp1 ? (tmp1 >> 1) : 0;
+		parallax_scroll_x += (player0_x >> 14);//? (tmp1 >> 1) : 0;
 		if (parallax_scroll_x >= 72) {
 			parallax_scroll_x -= 72;
 		}
 		high_byte(player0_x) = high_byte(player0_x) - tmp1;
 		high_byte(player1_x) = high_byte(player1_x) - tmp1;
-	} else if (player0_x < 0x0200){ // change x scroll
+	}
+	
+	// i'm like		99% sure this is for scrolling left
+	// which we can't do. commenting it out
+
+	/*else if (player0_x < 0x0200){ // change x scroll
 		tmp1 = MSB(player0_x + 0x0200);
 		scroll_x = scroll_x - tmp1;
 		if (tmp1) {
@@ -50,7 +55,7 @@ void process_x_scroll() {
 		
 		high_byte(player0_x) = high_byte(player0_x) + tmp1;
 		high_byte(player1_x) = high_byte(player1_x) + tmp1;
-	}
+	}*/
 }
 
 

@@ -11,7 +11,7 @@
 // Kando's Fun Stuff
 // uncomment to enable kandowontu's added features that aren't
 // in vanilla geometry dash.
-#define FLAG_KANDO_FUN_STUFF
+ #define FLAG_KANDO_FUN_STUFF
 // ============================================================
 
 
@@ -35,7 +35,7 @@
 //
 // Enable kandokidshackX Variables
 // Activated in convoluted methods
-#define KANDOKIDSHACKX_ENABLED 1
+// #define KANDOKIDSHACKX_ENABLED 1
 // ============================================================
 
 
@@ -58,11 +58,11 @@
 //
 // Minor Version Number
 // increment by 1 for officially released patches.
-#define FLAG_MIN_VER '2'
+#define FLAG_MIN_VER '3'
 //
 // Patch Version Number
 // increment by 1 for patches
-#define FLAG_PATCH_VER '9'
+#define FLAG_PATCH_VER '0'
 // ============================================================
 
 
