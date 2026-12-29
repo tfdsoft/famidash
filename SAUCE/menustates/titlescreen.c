@@ -796,14 +796,14 @@ void set_title_icon() {
 					tmp7 = newrand() & 31;
 				} while (tmp7 > MAX_ICONS);
 				titleicon = tmp7;
-				tmp7 = 40 + (tmp7 * 2);
-				mmc3_set_2kb_chr_bank_0(retro_mode ? 18 : tmp7);
+				tmp7 = FIRSTICONBANK + (tmp7 * 2);
+				mmc3_set_2kb_chr_bank_0(retro_mode ? RETROMODEICONBANK : tmp7);
 				return;
 				
 				
 			case TITLEMODE_NINJA:
 			case TITLEMODE_MINININJA:
-				mmc3_set_2kb_chr_bank_0(retro_mode == 0 ? NINJABANK : 22);	
+				mmc3_set_2kb_chr_bank_0(retro_mode == 0 ? NINJABANK : RETROMODEICONBANK);	
 				return;
 				
 			case TITLEMODE_FOOTBALL:
@@ -816,7 +816,7 @@ void set_title_icon() {
 			case TITLEMODE_BALL:
 			case TITLEMODE_MINIBALL:
 			case TITLEMODE_MINIROBOT:
-				mmc3_set_2kb_chr_bank_0(retro_mode == 0 ? 20 : 22);
+				mmc3_set_2kb_chr_bank_0(retro_mode == 0 ? 12 : 14);
 				return;
 		
 			case TITLEMODE_WAVE:
@@ -828,7 +828,7 @@ void set_title_icon() {
 			case TITLEMODE_MINIWAVE:
 			case TITLEMODE_MINIUFO:
 			case TITLEMODE_MINISWING:
-				mmc3_set_2kb_chr_bank_0(retro_mode == 0 ? 24 : 26);		
+				mmc3_set_2kb_chr_bank_0(retro_mode == 0 ? 16 : 18);		
 				return;
 		}
 }			

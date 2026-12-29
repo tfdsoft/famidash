@@ -396,7 +396,7 @@ finish:
 		.error .sprintf("First Music Bank: 0x%02X", FIRST_MUSIC_BANK)
 		.error "The banks of level and music data have collided."
 		.error "You have put too much into one ROM."
-		.error "Please, free up some space by removing something."
+		.error "Please free up some space by removing something."
 	.endif
 .endif
 
@@ -446,56 +446,56 @@ _GAME_CHR:
  ;   .incbin "GRAPHICS/famidash-parallax2.chr" ; 4kb	//theory of everything (20)
    
     .incbin "GRAPHICS/Level Tiles/SpikesA.chr" ; (0)
-    .incbin "GRAPHICS/Level Tiles/SpikesB.chr" ; (2)
-    .incbin "GRAPHICS/Level Tiles/SpikesC.chr" ; (4)
-    .incbin "GRAPHICS/Level Tiles/BlocksA.chr" ; (6)
-    .incbin "GRAPHICS/Level Tiles/BlocksB.chr" ; (8)
-    .incbin "GRAPHICS/Level Tiles/BlocksC.chr" ; (10)
-    .incbin "GRAPHICS/Level Tiles/BlocksD.chr" ; (12)
-    .incbin "GRAPHICS/Level Tiles/SawbladesA.chr" ; (14)
-    .incbin "GRAPHICS/Level Tiles/slopesA.chr" ; (16)
+    .incbin "GRAPHICS/Level Tiles/SpikesB.chr" ; (1)
+    .incbin "GRAPHICS/Level Tiles/SpikesC.chr" ; (2)
+    .incbin "GRAPHICS/Level Tiles/BlocksA.chr" ; (3)
+    .incbin "GRAPHICS/Level Tiles/BlocksB.chr" ; (4)
+    .incbin "GRAPHICS/Level Tiles/BlocksC.chr" ; (5)
+    .incbin "GRAPHICS/Level Tiles/BlocksD.chr" ; (6)
+    .incbin "GRAPHICS/Level Tiles/SawbladesA.chr" ; (7)
+    .incbin "GRAPHICS/Level Tiles/slopesA.chr" ; (9)
 
-    .incbin "GRAPHICS/Gamemode/so_retro_v2.chr" ; 1kb (18) 
-    .incbin "GRAPHICS/Level Sprites/bankportals.chr" ; 1kb
+    .incbin "GRAPHICS/Gamemode/so_retro_v2.chr" ; 1kb (10) 
+    .incbin "GRAPHICS/Level Sprites/bankportals.chr" ; 1kb (11)
 
-    .incbin "GRAPHICS/Gamemode/bankgamemodesA.chr" ; 1kb (20)
-    .incbin "GRAPHICS/Level Sprites/bankportals.chr" ; 1kb
-    .incbin "GRAPHICS/Gamemode/bankgamemodesAretro.chr" ; 1kb (22)
-    .incbin "GRAPHICS/Level Sprites/bankportals.chr" ; 1kb
-    .incbin "GRAPHICS/Gamemode/bankgamemodesB.chr" ; 1kb (24)
-    .incbin "GRAPHICS/Level Sprites/bankportals.chr" ; 1kb
-    .incbin "GRAPHICS/Gamemode/bankgamemodesBretro.chr" ; 1kb (26)
-    .incbin "GRAPHICS/Level Sprites/bankportals.chr" ; 1kb
+    .incbin "GRAPHICS/Gamemode/bankgamemodesA.chr" ; 1kb (12)
+    .incbin "GRAPHICS/Level Sprites/bankportals.chr" ; 1kb (13)
+    .incbin "GRAPHICS/Gamemode/bankgamemodesAretro.chr" ; 1kb (14)
+    .incbin "GRAPHICS/Level Sprites/bankportals.chr" ; 1kb (15)
+    .incbin "GRAPHICS/Gamemode/bankgamemodesB.chr" ; 1kb (16)
+    .incbin "GRAPHICS/Level Sprites/bankportals.chr" ; 1kb (17)
+    .incbin "GRAPHICS/Gamemode/bankgamemodesBretro.chr" ; 1kb (18)
+    .incbin "GRAPHICS/Level Sprites/bankportals.chr" ; 1kb (19)
 
-    .incbin "GRAPHICS/Level Sprites/bankmain.chr" ; 1kb (28) 
-    .incbin "GRAPHICS/Level Sprites/bankblank.chr" ; 1kb
-    .incbin "GRAPHICS/Level Sprites/bankmain.chr" ; 1kb (30) 
-    .incbin "GRAPHICS/Level Sprites/bankblank2.chr" ; 1kb
+    .incbin "GRAPHICS/Level Sprites/bankmain.chr" ; 1kb (20) 
+    .incbin "GRAPHICS/Level Sprites/bankblank.chr" ; 1kb (21)
+    .incbin "GRAPHICS/Level Sprites/bankmain.chr" ; 1kb (22) 
+    .incbin "GRAPHICS/Level Sprites/bankblank2.chr" ; 1kb (23)
 
-    .incbin "GRAPHICS/Level Sprites/bankmain.chr" ; 1kb (32) 
-    .incbin "GRAPHICS/Level Sprites/bankblankcloud.chr" ; 1kb
-    .incbin "GRAPHICS/Level Sprites/bankmain.chr" ; 1kb (34) 
-    .incbin "GRAPHICS/Level Sprites/bankblankcloud2.chr" ; 1kb
+    .incbin "GRAPHICS/Level Sprites/bankmain.chr" ; 1kb (24) 
+    .incbin "GRAPHICS/Level Sprites/bankblankcloud.chr" ; 1kb (25)
+    .incbin "GRAPHICS/Level Sprites/bankmain.chr" ; 1kb (26) 
+    .incbin "GRAPHICS/Level Sprites/bankblankcloud2.chr" ; 1kb (27)
 
     .if (_LEVELSET = 'A') || (_LEVELSET = $B16) || (_LEVELSET = $141006E)	; A or BIG or HUGE
-		.incbin "GRAPHICS/Level Sprites/bankmain.chr" ; 1kb (36) 
-		.incbin "GRAPHICS/Level Sprites/bankblankfingerdash.chr" ; 1kb
-		.incbin "GRAPHICS/Level Sprites/bankmain.chr" ; 1kb (38) 
-		.incbin "GRAPHICS/Level Sprites/bankblankfingerdash2.chr" ; 1kb
+		.incbin "GRAPHICS/Level Sprites/bankmain.chr" ; 1kb (28) 
+		.incbin "GRAPHICS/Level Sprites/bankblankfingerdash.chr" ; 1kb (29)
+		.incbin "GRAPHICS/Level Sprites/bankmain.chr" ; 1kb (30) 
+		.incbin "GRAPHICS/Level Sprites/bankblankfingerdash2.chr" ; 1kb (31)
 	.else
-		.incbin "GRAPHICS/Level Sprites/bankmain.chr" ; 1kb (36) 
-		.incbin "GRAPHICS/Level Sprites/bankblankextra.chr" ; 1kb
-		.incbin "GRAPHICS/Level Sprites/bankmain.chr" ; 1kb (38) 
-		.incbin "GRAPHICS/Level Sprites/bankblankextra2.chr" ; 1kb
+		.incbin "GRAPHICS/Level Sprites/bankmain.chr" ; 1kb (28) 
+		.incbin "GRAPHICS/Level Sprites/bankblankextra.chr" ; 1kb (29)
+		.incbin "GRAPHICS/Level Sprites/bankmain.chr" ; 1kb (30) 
+		.incbin "GRAPHICS/Level Sprites/bankblankextra2.chr" ; 1kb (31)
 	.endif
 	
-    .repeat 9, I   ; banks 40 - 57
+    .repeat 9, I   ; banks 32 - 49
         .incbin .sprintf("GRAPHICS/Icons/bankicon%02X.chr", I)  ; 1kb
         .incbin "GRAPHICS/Level Sprites/bankportals.chr" ; 1kb
     .endrepeat
 
 
-    .repeat 9, I   ; banks 58 - 75
+    .repeat 9, I   ; banks 50 - 67
         .incbin .sprintf("fan icon collection/CONTEST WINNERS/contest%1X.chr", I+1) ; 1kb
         .incbin "GRAPHICS/Level Sprites/bankportals.chr" ; 1kb
     .endrepeat
@@ -503,45 +503,42 @@ _GAME_CHR:
 
 	.if (_LEVELSET = $141006E)
 
-        .incbin "GRAPHICS/Menus/HUGE-demon.chr" ; 1kb (76)
-        .incbin "GRAPHICS/Level Sprites/bankportals.chr" ; 1kb	(77 - unused, filler)
+        .incbin "GRAPHICS/Menus/HUGE-demon.chr" ; 1kb (68)
+        .incbin "GRAPHICS/Level Sprites/bankportals.chr" ; 1kb	(69 - unused, filler)
 	.else
-        .incbin "fan icon collection/starfox.chr" ; 1kb (76)
-        .incbin "GRAPHICS/Level Sprites/bankportals.chr" ; 1kb
+        .incbin "fan icon collection/starfox.chr" ; 1kb (68)
+        .incbin "GRAPHICS/Level Sprites/bankportals.chr" ; 1kb (69)
 	.endif
 
 
-    .incbin "GRAPHICS/Level Tiles/SpikesD.chr" ; (78)
-    .incbin "GRAPHICS/Level Tiles/BlocksE.chr" ; (80)
-    .incbin "GRAPHICS/Level Tiles/BlocksF.chr" ; (82)
-    .incbin "GRAPHICS/Level Tiles/slopesE.chr" ; (84)
-    .incbin "GRAPHICS/Level Tiles/slopesF.chr" ; (86)
+    .incbin "GRAPHICS/Level Tiles/SpikesD.chr" ; (70)
+    .incbin "GRAPHICS/Level Tiles/BlocksE.chr" ; (71)
+    .incbin "GRAPHICS/Level Tiles/BlocksF.chr" ; (72)
+    .incbin "GRAPHICS/Level Tiles/slopesE.chr" ; (73)
+    .incbin "GRAPHICS/Level Tiles/slopesF.chr" ; (74)
 
+    .incbin "GRAPHICS/Level Tiles/slopesB.chr" ; (75)
 
-    .incbin "GRAPHICS/Level Tiles/slopesB.chr" ; (88)
-
-    .incbin "GRAPHICS/Level Tiles/slopesD.chr" ; (90)
-
-    .incbin "GRAPHICS/Gamemode/banktriangle.chr" ; 1kb (92)
-    .incbin "GRAPHICS/Level Sprites/bankportals.chr" ; 1kb
+    .incbin "GRAPHICS/Gamemode/banktriangle.chr" ; 1kb (76)
+    .incbin "GRAPHICS/Level Sprites/bankportals.chr" ; 1kb (77)
     
-    .incbin "GRAPHICS/Gamemode/bankfootball.chr" ; 1kb (94)
-    .incbin "GRAPHICS/Level Sprites/bankportals.chr" ; 1kb
+    .incbin "GRAPHICS/Gamemode/bankfootball.chr" ; 1kb (78)
+    .incbin "GRAPHICS/Level Sprites/bankportals.chr" ; 1kb (79)
     
-    .incbin "GRAPHICS/Menus/cursors.chr" ; 2kb (96)
+    .incbin "GRAPHICS/Menus/cursors.chr" ; 2kb (80)
 
     .if ((_LEVELSET = 'D') || (_LEVELSET = 'E'))
-		.incbin "GRAPHICS/Menus/C-menus.chr"    ; 4kb (98)
+		.incbin "GRAPHICS/Menus/C-menus.chr"    ; 4kb (82)
 	.else
-		.incbin "GRAPHICS/Menus/menus.chr"    ; 4kb (98)
+		.incbin "GRAPHICS/Menus/menus.chr"    ; 4kb (82)
 	.endif
-    .incbin "GRAPHICS/Menus/menuicons.chr"    ; 4kb (102)
-    .incbin "GRAPHICS/Menus/levelcomplete.chr"    ; 4kb (106)
-    .incbin "GRAPHICS/Menus/practicecomplete.chr"    ; 1kb (110)
-   .incbin "GRAPHICS/Level Tiles/SawbladesNone.chr" ; 1kb (111)
+    .incbin "GRAPHICS/Menus/menuicons.chr"    ; 4kb (86)
+    .incbin "GRAPHICS/Menus/levelcomplete.chr"    ; 4kb (90)
+    .incbin "GRAPHICS/Menus/practicecomplete.chr"    ; 1kb (94)
+   .incbin "GRAPHICS/Level Tiles/SawbladesNone.chr" ; 1kb (95)
 
  
-.segment "PARALLAXCHR"  ; banks 112 - 255
+.segment "PARALLAXCHR"  ; banks 184 - 255
 .export _PARALLAX_CHR
 _PARALLAX_CHR:
-	.incbin "GRAPHICS/parallax.chr" ; 144kb
+	.incbin "GRAPHICS/parallax.chr" ; 72kb

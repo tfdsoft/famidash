@@ -22,40 +22,43 @@
 #define max_loaded_sprites 16
 #define MAX_LEVEL_COMPLETE 0xFF		//256 levels max (increase if we get more)
 
-#define NINJABANK 92
-#define FOOTBALLBANK 94
-#define MOUSEBANK 96
-#define LETTERBANK 111
-#define MENUBANK 98
+#define NINJABANK 76
+#define FOOTBALLBANK 78
+#define MOUSEBANK 80
+#define LETTERBANK 96
+#define MENUBANK 82
 
-#define DIFFICULTY_FACE_BANK 100
+#define DIFFICULTY_FACE_BANK 84
 
-#define MENUICONBANK 102
-#define LEVELCOMPLETEBANK 106
-#define PRACTICECOMPLETEBANK 110
+#define MENUICONBANK 86
+#define LEVELCOMPLETEBANK 90
+#define PRACTICECOMPLETEBANK 94
+
+#define FIRSTICONBANK 32
+#define RETROMODEICONBANK 14
 
 #define DEMONFACE_HUGE_BANK 76
 
 #define SPIKESA 0
-#define SPIKESB 2
-#define SPIKESC 4
-#define SPIKESD 78
-#define BLOCKSA 6
-#define BLOCKSB 8
-#define BLOCKSC 10
-#define BLOCKSD 12
-#define BLOCKSE 80
-#define BLOCKSF 82
-#define SAWBLADESA 14
-#define SLOPESA 16
-#define SLOPESB 88
-#define SLOPESD 90
-#define SLOPESE 84
-#define SLOPESF 86
+#define SPIKESB 1
+#define SPIKESC 2
+#define SPIKESD 70
+#define BLOCKSA 3
+#define BLOCKSB 4
+#define BLOCKSC 5
+#define BLOCKSD 6
+#define BLOCKSE 71
+#define BLOCKSF 72
+#define SAWBLADESA 7
+#define SLOPESA 9
+#define SLOPESB 75
+#define SLOPESD 96
+#define SLOPESE 73
+#define SLOPESF 74
 
-#define DECO1 28
-#define DECOCLOUD 32
-#define EXTRASPRITES1 36
+#define DECO1 20
+#define DECOCLOUD 24
+#define EXTRASPRITES1 28
 
 #define FAMISTUDIO_STATE_SIZE 172
 #define FAMISTUDIO_OUTPUT_BUF_SIZE 11

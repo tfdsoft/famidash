@@ -102,7 +102,7 @@ void state_game(){
 	mmc3_set_prg_bank_1(GET_BANK(reset_level));
 	reset_level();
 
-	iconbank = (icon<<1) + 40;
+	iconbank = (icon<<1) + 32;
 
 	pal_col(0x0A,0x0F);   //palette 2 set to 0x0F for mountains
 	pal_col(0x0B,color1);   //palette 2 set to player color
@@ -274,10 +274,10 @@ void runthecolls() {
 
 void set_player_banks() {
 		if (!retro_mode) {
-			iconbank1 = 20; iconbank2 = 24; iconbank3 = iconbank;
+			iconbank1 = 12; iconbank2 = 16; iconbank3 = iconbank;
 		}
 		else {
-			iconbank1 = 22; iconbank2 = 26; iconbank3 = 18;
+			iconbank1 = 14; iconbank2 = 18; iconbank3 = 18;
 		}
 		
 		if ((gamemode == GAMEMODE_NINJA && !retro_mode) || (gamemode == GAMEMODE_SNAKE && fartmode)) mmc3_set_2kb_chr_bank_0(NINJABANK);

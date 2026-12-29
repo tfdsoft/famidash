@@ -1802,8 +1802,8 @@ MouseBoundsMax:
 @slopea:
 	lda #::_SLOPESA
 @slopcont:
-	clc
-	adc CHRBANK_TEMP
+	;clc
+	;adc CHRBANK_TEMP
 	jmp _mmc3_set_1kb_chr_bank_2
 	lda #1
 	beq @asdf
