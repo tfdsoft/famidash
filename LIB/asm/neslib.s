@@ -1745,15 +1745,19 @@ MouseBoundsMax:
 	; if no parallax is 1, then it will maybe add an offset to the chr
 	; other wise it will add 0 (effectively disabling it without branching)
 
-	lda #1
-	and FRAME_CNT
+	lda #4
+	and FRAME_CNT	; every four frames, spin the saws
+	beq :+
+		lsr
+		lsr
+	:
 	sta CHRBANK_TEMP
-	clc
+	;clc
 	lda _current_spike_set
-	adc CHRBANK_TEMP
+	;adc CHRBANK_TEMP
 	jsr _mmc3_set_1kb_chr_bank_0
 	lda _current_block_set
-	adc CHRBANK_TEMP
+	;adc CHRBANK_TEMP
 	jsr _mmc3_set_1kb_chr_bank_1
 	lda _current_saw_set
 	cmp #111
