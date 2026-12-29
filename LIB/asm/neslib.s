@@ -1746,7 +1746,7 @@ MouseBoundsMax:
 	; other wise it will add 0 (effectively disabling it without branching)
 
 	lda #1
-	and _parallax_scroll_x
+	and FRAME_CNT
 	sta CHRBANK_TEMP
 	clc
 	lda _current_spike_set

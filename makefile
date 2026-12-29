@@ -61,7 +61,7 @@ define ld65IncDir
 -L $(1) --obj-path $(1)
 endef
 
-.DEFAULT_GOAL = main
+.DEFAULT_GOAL = huge
 
 NAME := famidash
 NSF_CFG := CONFIG/nsf.cfg
