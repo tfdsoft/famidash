@@ -62,8 +62,10 @@ void state_customize() {
 	#if __VS_SYSTEM
 	menutimer = 0;
 	#endif
-	prev_icon = icon;
-
+	if(retro_mode)
+		prev_icon = 0xff;
+	else
+		prev_icon = icon;
 	ppu_on_all();
 
 	pal_fade_in();
@@ -159,7 +161,16 @@ void state_customize() {
 		}
 	#endif
 //end mouse stuff
-		if (!retro_mode) {
+		if (retro_mode) {
+			//__asm__("brk #$00");
+			if (prev_icon) {
+				one_vram_buffer(0x8e, NTADR_A(15,8));
+				one_vram_buffer(0x8f, NTADR_A(16,8));
+				one_vram_buffer(0x9e, NTADR_A(15,9));
+				one_vram_buffer(0x9f, NTADR_A(16,9));
+				prev_icon = 0;
+			}
+		} else {
 			if (icon != prev_icon) {
 				tmp1 = iconTable[icon] + 'a';
 				one_vram_buffer(tmp1, NTADR_A(15, 8));
@@ -167,14 +178,6 @@ void state_customize() {
 				one_vram_buffer((tmp1 += ('c'-'b')), NTADR_A(15, 9));
 				one_vram_buffer(++tmp1, NTADR_A(16, 9));
 				prev_icon = icon;
-			}
-		} else {
-			if (prev_icon) {
-				one_vram_buffer('a'+0x6E, NTADR_A(15,8));
-				one_vram_buffer('b'+0x6E, NTADR_A(16,8));
-				one_vram_buffer('c'+0x6E, NTADR_A(15,9));
-				one_vram_buffer('d'+0x6E, NTADR_A(16,9));
-				prev_icon = 0;
 			}
 		}
 		if (settingvalue == 3 && !retro_mode) {
