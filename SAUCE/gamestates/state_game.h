@@ -277,7 +277,7 @@ void set_player_banks() {
 			iconbank1 = 12; iconbank2 = 16; iconbank3 = iconbank;
 		}
 		else {
-			iconbank1 = 14; iconbank2 = 18; iconbank3 = 18;
+			iconbank1 = 14; iconbank2 = 18; iconbank3 = 10;
 		}
 		
 		if ((gamemode == GAMEMODE_NINJA && !retro_mode) || (gamemode == GAMEMODE_SNAKE && fartmode)) mmc3_set_2kb_chr_bank_0(NINJABANK);
