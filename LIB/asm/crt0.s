@@ -536,6 +536,7 @@ _GAME_CHR:
     .incbin "GRAPHICS/Menus/levelcomplete.chr"    ; 4kb (90)
     .incbin "GRAPHICS/Menus/practicecomplete.chr"    ; 1kb (94)
    .incbin "GRAPHICS/Level Tiles/SawbladesNone.chr" ; 1kb (95)
+    .incbin "GRAPHICS/Level Tiles/slopesD.chr" ; (96)
 
  
 .segment "PARALLAXCHR"  ; banks 184 - 255
