@@ -28,10 +28,6 @@ _level_list_lo:
 	.byte .lobyte(level_data_fingerdash)
 	.byte .lobyte(level_data_dash)
 	.byte .lobyte(level_data_explorers)
-	.byte .lobyte(level_data_thetower)
-	.byte .lobyte(level_data_thesewers)
-	.byte .lobyte(level_data_thecellar)
-	.byte .lobyte(level_data_thesecrethollow)
 	.byte .lobyte(level_data_thechallenge)
 	.byte .lobyte(level_data_bestautomaticlvl)
 	.byte .lobyte(level_data_movie)
@@ -203,10 +199,6 @@ _level_list_hi:
 	.byte .hibyte(level_data_fingerdash) & $1F | $A0
 	.byte .hibyte(level_data_dash) & $1F | $A0
 	.byte .hibyte(level_data_explorers) & $1F | $A0
-	.byte .hibyte(level_data_thetower) & $1F | $A0
-	.byte .hibyte(level_data_thesewers) & $1F | $A0
-	.byte .hibyte(level_data_thecellar) & $1F | $A0
-	.byte .hibyte(level_data_thesecrethollow) & $1F | $A0
 	.byte .hibyte(level_data_thechallenge) & $1F | $A0
 	.byte .hibyte(level_data_bestautomaticlvl) & $1F | $A0
 	.byte .hibyte(level_data_movie) & $1F | $A0
@@ -378,10 +370,6 @@ _level_list_bank:
 	.byte .lobyte(level_data_fingerdash >> 13)
 	.byte .lobyte(level_data_dash >> 13)
 	.byte .lobyte(level_data_explorers >> 13)
-	.byte .lobyte(level_data_thetower >> 13)
-	.byte .lobyte(level_data_thesewers >> 13)
-	.byte .lobyte(level_data_thecellar >> 13)
-	.byte .lobyte(level_data_thesecrethollow >> 13)
 	.byte .lobyte(level_data_thechallenge >> 13)
 	.byte .lobyte(level_data_bestautomaticlvl >> 13)
 	.byte .lobyte(level_data_movie >> 13)
@@ -661,10 +649,6 @@ _level_lengths_lo:
 	.byte .lobyte($000093)		; fingerdash
 	.byte .lobyte($0000B3)		; dash
 	.byte .lobyte($000050)		; explorers
-	.byte .lobyte($00002F)		; thetower
-	.byte .lobyte($00001B)		; thesewers
-	.byte .lobyte($000027)		; thecellar
-	.byte .lobyte($000052)		; thesecrethollow
 	.byte .lobyte($00002F)		; thechallenge
 	.byte .lobyte($00006F)		; bestautomaticlvl
 	.byte .lobyte($0000BB)		; movie
@@ -838,10 +822,6 @@ _level_lengths_md:
 	.byte .hibyte($000093)		; fingerdash
 	.byte .hibyte($0000B3)		; dash
 	.byte .hibyte($000050)		; explorers
-	.byte .hibyte($00002F)		; thetower
-	.byte .hibyte($00001B)		; thesewers
-	.byte .hibyte($000027)		; thecellar
-	.byte .hibyte($000052)		; thesecrethollow
 	.byte .hibyte($00002F)		; thechallenge
 	.byte .hibyte($00006F)		; bestautomaticlvl
 	.byte .hibyte($0000BB)		; movie
@@ -1015,10 +995,6 @@ _level_lengths_hi:
 	.byte .bankbyte($000093)		; fingerdash
 	.byte .bankbyte($0000B3)		; dash
 	.byte .bankbyte($000050)		; explorers
-	.byte .bankbyte($00002F)		; thetower
-	.byte .bankbyte($00001B)		; thesewers
-	.byte .bankbyte($000027)		; thecellar
-	.byte .bankbyte($000052)		; thesecrethollow
 	.byte .bankbyte($00002F)		; thechallenge
 	.byte .bankbyte($00006F)		; bestautomaticlvl
 	.byte .bankbyte($0000BB)		; movie

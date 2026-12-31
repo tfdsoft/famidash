@@ -5,7 +5,7 @@
 
 .export _levelTextsUpper_lo, _levelTextsUpper_hi, _levelTextsLower_lo, _levelTextsLower_hi
 
-.repeat 63, I
+.repeat 58, I
 .import .ident(.sprintf("_levelText%02X", I))
 .endrepeat
 
@@ -32,26 +32,22 @@ _levelTextsUpper_lo:
 .byte	0
 .byte	0
 .byte	0
-.byte	0
-.byte	0
-.byte	0
 .byte	<_levelText08
+.byte	0
+.byte	0
 .byte	<_levelText09
+.byte	<_levelText09
+.byte	<_levelText0A
 .byte	0
 .byte	0
-.byte	<_levelText0A
-.byte	<_levelText0A
+.byte	0
+.byte	0
 .byte	<_levelText0B
-.byte	0
-.byte	0
-.byte	0
-.byte	0
 .byte	<_levelText0C
 .byte	<_levelText0D
 .byte	<_levelText0E
 .byte	<_levelText0F
 .byte	<_levelText10
-.byte	<_levelText11
 .byte	0
 .byte	0
 .byte	0
@@ -79,31 +75,28 @@ _levelTextsUpper_hi:
 .byte	0
 .byte	0
 .byte	0
-.byte	0
-.byte	0
-.byte	0
 .byte	>_levelText08
+.byte	0
+.byte	0
 .byte	>_levelText09
+.byte	>_levelText09
+.byte	>_levelText0A
 .byte	0
 .byte	0
-.byte	>_levelText0A
-.byte	>_levelText0A
+.byte	0
+.byte	0
 .byte	>_levelText0B
-.byte	0
-.byte	0
-.byte	0
-.byte	0
 .byte	>_levelText0C
 .byte	>_levelText0D
 .byte	>_levelText0E
 .byte	>_levelText0F
 .byte	>_levelText10
-.byte	>_levelText11
 .byte	0
 .byte	0
 .byte	0
 
 _levelTextsLower_lo:
+.byte	<_levelText11
 .byte	<_levelText12
 .byte	<_levelText13
 .byte	<_levelText14
@@ -144,13 +137,9 @@ _levelTextsLower_lo:
 .byte	<_levelText37
 .byte	<_levelText38
 .byte	<_levelText39
-.byte	<_levelText3A
-.byte	<_levelText3B
-.byte	<_levelText3C
-.byte	<_levelText3D
-.byte	<_levelText3E
 
 _levelTextsLower_hi:
+.byte	>_levelText11
 .byte	>_levelText12
 .byte	>_levelText13
 .byte	>_levelText14
@@ -191,8 +180,3 @@ _levelTextsLower_hi:
 .byte	>_levelText37
 .byte	>_levelText38
 .byte	>_levelText39
-.byte	>_levelText3A
-.byte	>_levelText3B
-.byte	>_levelText3C
-.byte	>_levelText3D
-.byte	>_levelText3E

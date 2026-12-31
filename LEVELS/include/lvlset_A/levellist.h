@@ -24,10 +24,6 @@ const uint8_t difficulty_list[] = {
 	DEMON,	// deadlocked
 	INSANE,	// fingerdash
 	INSANE,	// dash
-	NORMAL,	// thetower
-	HARD,	// thesewers
-	HARDER,	// thecellar
-	HARDER,	// thesecrethollow
 	HARD,	// thechallenge
 	EASY,	// retray
 	NORMAL,	// leveleasy
@@ -72,10 +68,6 @@ const uint8_t stars_list[] = {
 	15,	// deadlocked
 	12,	// fingerdash
 	12,	// dash
-	5,	// thetower
-	6,	// thesewers
-	7,	// thecellar
-	7,	// thesecrethollow
 	3,	// thechallenge
 	2,	// retray
 	3,	// leveleasy

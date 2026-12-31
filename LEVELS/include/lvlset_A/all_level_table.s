@@ -27,10 +27,6 @@ _level_list_lo:
 	.byte .lobyte(level_data_deadlocked)
 	.byte .lobyte(level_data_fingerdash)
 	.byte .lobyte(level_data_dash)
-	.byte .lobyte(level_data_thetower)
-	.byte .lobyte(level_data_thesewers)
-	.byte .lobyte(level_data_thecellar)
-	.byte .lobyte(level_data_thesecrethollow)
 	.byte .lobyte(level_data_thechallenge)
 	.byte .lobyte(level_data_retray)
 	.byte .lobyte(level_data_leveleasy)
@@ -74,10 +70,6 @@ _level_list_hi:
 	.byte .hibyte(level_data_deadlocked) & $1F | $A0
 	.byte .hibyte(level_data_fingerdash) & $1F | $A0
 	.byte .hibyte(level_data_dash) & $1F | $A0
-	.byte .hibyte(level_data_thetower) & $1F | $A0
-	.byte .hibyte(level_data_thesewers) & $1F | $A0
-	.byte .hibyte(level_data_thecellar) & $1F | $A0
-	.byte .hibyte(level_data_thesecrethollow) & $1F | $A0
 	.byte .hibyte(level_data_thechallenge) & $1F | $A0
 	.byte .hibyte(level_data_retray) & $1F | $A0
 	.byte .hibyte(level_data_leveleasy) & $1F | $A0
@@ -121,10 +113,6 @@ _level_list_bank:
 	.byte .lobyte(level_data_deadlocked >> 13)
 	.byte .lobyte(level_data_fingerdash >> 13)
 	.byte .lobyte(level_data_dash >> 13)
-	.byte .lobyte(level_data_thetower >> 13)
-	.byte .lobyte(level_data_thesewers >> 13)
-	.byte .lobyte(level_data_thecellar >> 13)
-	.byte .lobyte(level_data_thesecrethollow >> 13)
 	.byte .lobyte(level_data_thechallenge >> 13)
 	.byte .lobyte(level_data_retray >> 13)
 	.byte .lobyte(level_data_leveleasy >> 13)
@@ -183,10 +171,6 @@ _level_lengths_lo:
 	.byte .lobyte($0000BF)		; deadlocked
 	.byte .lobyte($000093)		; fingerdash
 	.byte .lobyte($0000B3)		; dash
-	.byte .lobyte($00002F)		; thetower
-	.byte .lobyte($00001B)		; thesewers
-	.byte .lobyte($000027)		; thecellar
-	.byte .lobyte($000052)		; thesecrethollow
 	.byte .lobyte($00002F)		; thechallenge
 	.byte .lobyte($000066)		; retray
 	.byte .lobyte($000090)		; leveleasy
@@ -232,10 +216,6 @@ _level_lengths_md:
 	.byte .hibyte($0000BF)		; deadlocked
 	.byte .hibyte($000093)		; fingerdash
 	.byte .hibyte($0000B3)		; dash
-	.byte .hibyte($00002F)		; thetower
-	.byte .hibyte($00001B)		; thesewers
-	.byte .hibyte($000027)		; thecellar
-	.byte .hibyte($000052)		; thesecrethollow
 	.byte .hibyte($00002F)		; thechallenge
 	.byte .hibyte($000066)		; retray
 	.byte .hibyte($000090)		; leveleasy
@@ -281,10 +261,6 @@ _level_lengths_hi:
 	.byte .bankbyte($0000BF)		; deadlocked
 	.byte .bankbyte($000093)		; fingerdash
 	.byte .bankbyte($0000B3)		; dash
-	.byte .bankbyte($00002F)		; thetower
-	.byte .bankbyte($00001B)		; thesewers
-	.byte .bankbyte($000027)		; thecellar
-	.byte .bankbyte($000052)		; thesecrethollow
 	.byte .bankbyte($00002F)		; thechallenge
 	.byte .bankbyte($000066)		; retray
 	.byte .bankbyte($000090)		; leveleasy

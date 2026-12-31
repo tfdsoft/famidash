@@ -1456,7 +1456,7 @@
 				}
 			]
 		},
-		*/
+		// unlisted for 1.3 release
 		{
 		    level: "thetower",
             lowerText: "THE TOWER",
@@ -1633,6 +1633,7 @@
 				},
 			]
 		},
+		*/
 		{
 			level: "thechallenge",
 			upperText: "THE",

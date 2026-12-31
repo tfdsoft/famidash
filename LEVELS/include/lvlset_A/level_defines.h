@@ -3,7 +3,7 @@
 
 #define LEVELSET 'A'
 
-#define OFFICIAL_LEVEL_COUNT 27
+#define OFFICIAL_LEVEL_COUNT 23
 #define COMMUNITY_LEVEL_COUNT 18
 
 #define level_stereomadness 0
@@ -28,26 +28,22 @@
 #define level_deadlocked 19
 #define level_fingerdash 20
 #define level_dash 21
-#define level_thetower 22
-#define level_thesewers 23
-#define level_thecellar 24
-#define level_thesecrethollow 25
-#define level_thechallenge 26
-#define level_retray 27
-#define level_leveleasy 28
-#define level_dorabaebasic4 29
-#define level_dorabaebasic6 30
-#define level_groundtospace 31
-#define level_subzero 32
-#define level_kappaclysm 33
-#define level_sunshine 34
-#define level_revolution 35
-#define level_funnygameholiday 36
-#define level_lostinthewoods 37
-#define level_bloodbathbutno 38
-#define level_rainbowtylenol 39
-#define level_extraordinaryexcitement 40
-#define level_thelightningroad 41
-#define level_nightmare 42
-#define level_firetemple 43
-#define level_watertemple 44
+#define level_thechallenge 22
+#define level_retray 23
+#define level_leveleasy 24
+#define level_dorabaebasic4 25
+#define level_dorabaebasic6 26
+#define level_groundtospace 27
+#define level_subzero 28
+#define level_kappaclysm 29
+#define level_sunshine 30
+#define level_revolution 31
+#define level_funnygameholiday 32
+#define level_lostinthewoods 33
+#define level_bloodbathbutno 34
+#define level_rainbowtylenol 35
+#define level_extraordinaryexcitement 36
+#define level_thelightningroad 37
+#define level_nightmare 38
+#define level_firetemple 39
+#define level_watertemple 40
