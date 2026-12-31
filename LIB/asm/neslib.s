@@ -1760,7 +1760,7 @@ MouseBoundsMax:
 	;adc CHRBANK_TEMP
 	jsr _mmc3_set_1kb_chr_bank_1
 	lda _current_saw_set
-	cmp #111
+	cmp #95
 	beq :+
 		adc CHRBANK_TEMP
 	:
