@@ -26,7 +26,7 @@ void death_animation() {
 			dual == 1 ? oam_clear_two_players() : oam_clear_player();
 			
 			if (robotjumpframe[0] < 20) {
-				if (retro_mode && !(gamemode == GAMEMODE_ROBOT || gamemode == GAMEMODE_NINJA || gamemode == GAMEMODE_UFO || gamemode == GAMEMODE_SHIP)) mmc3_set_2kb_chr_bank_0(20);	//default set for explosion
+				if (retro_mode && !(gamemode == GAMEMODE_ROBOT || gamemode == GAMEMODE_NINJA || gamemode == GAMEMODE_UFO || gamemode == GAMEMODE_SHIP)) mmc3_set_2kb_chr_bank_0(RETROMODEICONBANK-2);	//default set for explosion
 				oam_meta_spr(
 					idx16_load_hi_NOC(player_relx, tmp2)-2,
 					idx16_load_hi_NOC(player_rely, tmp2)-2,
